@@ -20,6 +20,9 @@ import time
 import unicodedata
 import urllib.parse
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+BP = ZoneInfo("Europe/Budapest")
 
 import requests
 import yaml
@@ -73,11 +76,11 @@ def host(url: str) -> str:
 
 
 def mai_nap() -> str:
-    return dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%Y-%m-%d")
+    return dt.datetime.now(BP).strftime("%Y-%m-%d")
 
 
 def most() -> str:
-    return dt.datetime.now(dt.timezone.utc).astimezone().strftime("%Y-%m-%d %H:%M")
+    return dt.datetime.now(BP).strftime("%Y-%m-%d %H:%M")
 
 
 def betolt_json(p: Path, alap):
