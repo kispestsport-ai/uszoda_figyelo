@@ -1,0 +1,58 @@
+Bemutatkozás
+Regisztráció menete
+Sportoló rögzítésének menete
+Sportoló módosításának menete - allergiák rögzítése
+Tagdíjak befizetése
+Szülői adatok módosítása
+Testvér kedvezmények működése
+Support
+Kedves Tagok, Kedves Szülők!
+2022 szeptemberétől a BVSC-Zugló a tagdíjfizetést még kényelmesebbé és átláthatóbbá tette: a szakosztályi elbírálás után a tagdíjak online is befizethetők.
+Hogyan működik?
+A tagdíjfizetéshez először felhasználói fiókot kell létrehozni.
+Egy fiókhoz maximum
+4 sportoló
+regisztrálható.
+A tagdíj egyénileg vagy több sportoló esetén
+egy összegben
+is befizethető, ez utóbbi esetben kedvezmény vehető igénybe.
+Időszakosan
+a rendszerben
+nyári táborok
+és egyéb események is elérhetők lesznek, amelyekre szintén online lehet jelentkezni és fizetni.
+BVSC –
+A klub, ahol a sport kezdődik!
+Ugrás a Beiratkozás folyamataira
+Online tagdíj és tábor befizetés
+A LionLink-et azért fejlesztjük folyamatosan, hogy alkalmazkodjunk a modern kor világához. Igyekszünk olyan kényelmes beiratkozást és online tagdíj, illetve tábordíj foglalási és fizetési rendszert biztosítani a hozzánk járó sportolók számára, hogy a sorban állás a múlté legyen és elég legyen pár kattintás. Olyan rendszert álmodtunk meg, amellyel a sportolókat online, akár mobil eszközük segítségével is regisztrálhatják. A regisztrálás után mód lesz szakosztályt választani és nyilvántartani a tagdíjak, valamint a táborok befizetését, így mindenki számára igyekszünk könnyíteni, elérhetőbbé tenni a befizetések folyamatait.
+Tisztelettel,
+LionLink fejlesztői csapata
+Ugrás a Beiratkozás folyamataira
+Rendszer funkciói
+Felhasználói regisztráció
+Sportoló rögzítése
+Szakosztályba jelentkezés (későbbi felülbírálásra)
+Táborra jelentkezés, időpontok/hetek kiválasztása, foglalása
+Kedvezmények számolása (testvérkedvezmény, több hét vásárlása esetén kedvezmény)
+Tagdíjak befizetése
+Befizetett hónapok nyilvántartása
+Online Simple Pay bankkártyás fizetés
+Beiratkozás folyamata
+Felhasználói fiók létrehozása
+Első lépésként kérjük, hozzon létre egy felhasználói fiókot. Adja meg valós email fiókját és válasszon hozzá egy erős jelszót.
+A regisztrációval csak a rendszerbe való belépést biztosítjuk, valamint a vásárláshoz és esetleges számlázáshoz szükséges adatokat kérjük be. Későbbiekben rögzíteni szükséges még a sportoló adatait is.
+Regisztráció
+Hitelesítési email
+Sikeres regisztrációs form kitöltése után, email-ben kapnak a kedves felhasználók egy hitelesítési linket, melyre kattintva a fiókjuk aktívvá válik. Ezek után már be tudnak lépni a rendszerbe.
+Bejelentkezés
+Sportóló rögzítése
+A belépést követően megjelnik a sportolói nyilvántartó rendszer. Itt rögzíthetők a sportolók az adott szakosztályhoz az adatok megadását, valamint a szakosztály kiválasztását követően.
+Ha az adott szakosztály különbőző csoportokat megjelölt, kérjük válasszon a lehetőségek közül.
+Bővebben a sportolók rögzítéséről itt olvashat
+Várakozás szakosztályi jóváhagyásra
+Annak, hogy egy sportoló a szakosztályunk tagjává váljon az egyesületnél aláírt tagi nyilatkozattételt kell tenni.
+Amennyiben az eljárás sikererrel zárul és a szakosztály jóváhagyja a sportoló jelentkezését a klubunkba, email-ben értesítjük a felhasználót a szakosztályi jóváhagyásról.
+Tagdíjak befizetése
+Ha a szakosztály jóváhagyta a sportolót, lehetőség nyílik a termékek kiválasztására. A 'Termék választás' menüpontra kattintva megjelennek az Ön számára releváns lehetőségek. Valamelyik tagdíj hónapra kattintva foglalás jön létre, amelyet a 'Foglalás' , vagy a 'Pénztár' gombbal egyenlíthet ki.
+Bővebben a tagdíjak befizetéséről itt olvashat
+Regisztrálni szeretnék
