@@ -1,0 +1,100 @@
+# Figyelt létesítmények és beállítások.
+#
+# Egy forrás mezői:
+#   id         rövid, ékezet nélküli azonosító (ne változtasd meg utólag)
+#   nev        megjelenített név
+#   kerulet    kerület római számmal
+#   honlap     a nyitóoldal címe; üresen hagyva a forrást kihagyja a program
+#   oldalak    (nem kötelező) további figyelendő címek, pl. az árlista PDF
+#   aktiv      false esetén kimarad
+#   kizart_sorok   (nem kötelező) szabályos kifejezések, az ilyen sorok változását figyelmen kívül hagyja
+#
+# A program a nyitóoldal linkjei közül magától megkeresi az árak, akciók,
+# szolgáltatások és nyitvatartás aloldalakat.
+# A [ELLENŐRIZENDŐ] megjegyzésű honlapokat az első futás után az ALLAPOT.md alapján érdemes átnézni.
+
+beallitasok:
+  user_agent: "Kispesti Uszoda piacfigyelo/1.0 (kispestsport@gmail.com)"
+  kesleltetes_mp: 1.5          # várakozás két letöltés között
+  idotullepes_mp: 25
+  max_aloldal: 6               # forrásonként legfeljebb ennyi aloldalt figyel
+  hirfal_napok: 60             # a hírfal ennyi nap változásait mutatja
+  github_feladatkartya: true   # minden változásról GitHub issue készül
+  max_feladatkartya_futasonkent: 15
+  kizart_sorok:                # zajt okozó, gyakran változó sorok
+    - "\\b\\d{1,2}:\\d{2}:\\d{2}\\b"
+    - "cookie|süti"
+    - "©|copyright|minden jog fenntartva"
+    - "^(ma|holnap|tegnap)\\b"
+    - "látogató|megtekintés|olvasás ideje"
+    - "vízhőmérséklet|levegő hőmérséklet|°C"
+
+forrasok:
+  # BGYH Zrt. közös honlapja (hírek, akciók a 12 fürdőről)
+  - {id: bgyh, nev: "BGYH Zrt. (12 fürdő közös honlapja)", kerulet: "", honlap: "https://www.budapestgyogyfurdoi.hu/"}
+
+  - {id: rudas, nev: "Rudas Gyógyfürdő és Uszoda", kerulet: "I.", honlap: "https://www.rudasfurdo.hu/"}
+  - {id: lukacs, nev: "Lukács Gyógyfürdő és Uszoda", kerulet: "II.", honlap: "https://www.lukacsfurdo.hu/"}
+  - {id: kiraly, nev: "Király Gyógyfürdő", kerulet: "II.", honlap: "https://www.kiralyfurdo.hu/"}  # [ELLENŐRIZENDŐ] felújítás miatt zárva lehet
+  - {id: velibej, nev: "Veli Bej Fürdő", kerulet: "II.", honlap: "https://www.velibej.hu/"}
+  - {id: komjadi, nev: "Császár-Komjádi Béla Sportuszoda", kerulet: "II.", honlap: "https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
+  - {id: gyarmati, nev: "Gyarmati Dezső Uszoda", kerulet: "II.", honlap: "https://gydu.hu/"}
+  - {id: vasas, nev: "Vasas uszoda", kerulet: "II.", honlap: "https://pasaretsport.hu/"}  # Vasas Pasarét Sportcentrum
+  - {id: kulker, nev: "Külkereskedelmi Sport- és Szabadidőpark", kerulet: "II.", honlap: ""}  # honlap nem található
+  - {id: csillaghegy, nev: "Csillaghegyi Strand- és Élményfürdő", kerulet: "III.", honlap: "https://csillaghegyifurdo.hu/"}
+  - {id: romai, nev: "Római Strandfürdő", kerulet: "III.", honlap: "https://romaistrand.hu/"}
+  - {id: punkosd, nev: "Pünkösdfürdői Strand", kerulet: "III.", honlap: "https://punkosdfurdo.hu/"}
+  - {id: szeruskert, nev: "Szérűskert tanuszoda", kerulet: "III.", honlap: ""}  # saját honlap nem található
+  - {id: tve, nev: "TVE Sportuszoda", kerulet: "III.", honlap: "https://tve1887.hu/uszoda/"}
+  - {id: aquaworld, nev: "Aquaworld Resort Budapest", kerulet: "IV.", honlap: "https://www.aquaworldresort.hu/"}
+  - {id: halassy, nev: "Halassy Olivér Uszoda", kerulet: "IV.", honlap: "https://haloujpest.hu/"}  # [ELLENŐRIZENDŐ]
+  - {id: v30, nev: "V.30 Belvárosi Sportközpont", kerulet: "V.", honlap: "https://v30sportkozpont.hu/"}
+  - {id: nke, nev: "NKE Uszoda (Ludovika)", kerulet: "VIII.", honlap: "https://sportosegyetem.uni-nke.hu/letesitmenyek/uszoda"}
+  - {id: dandar, nev: "Dandár Gyógyfürdő", kerulet: "IX.", honlap: "https://dandarfurdo.hu/"}
+  - {id: lobogo, nev: "LoBoGó Tanuszoda", kerulet: "IX.", honlap: "https://lobogotanuszoda.hu/"}
+  - {id: ujhegy_strand, nev: "Újhegyi Strandfürdő", kerulet: "X.", honlap: ""}  # ld. ujhegy
+  - {id: ujhegy, nev: "Újhegyi Uszoda", kerulet: "X.", honlap: "https://kobanyasport.hu/letesitmenyek.htm"}  # Kőbányai létesítmények közös oldala (Újhegyi uszoda és strand, Úszócsarnok)
+  - {id: koer, nev: "Kőér utcai uszoda", kerulet: "X.", honlap: "https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
+  - {id: uszocsarnok_x, nev: "Úszócsarnok (Kőbánya)", kerulet: "X.", honlap: ""}  # ld. ujhegy
+  - {id: hos_utca, nev: "Hős utcai uszoda", kerulet: "X.", honlap: ""}  # honlap nem található
+  - {id: richter, nev: "Richter uszoda", kerulet: "X.", honlap: "", aktiv: false}  # vállalati uszoda
+  - {id: gellert, nev: "Gellért Gyógyfürdő és Uszoda", kerulet: "XI.", honlap: "https://www.gellertfurdo.hu/"}  # [ELLENŐRIZENDŐ] felújítás miatt zárva lehet
+  - {id: dunafurdo, nev: "Duna-fürdő (Árasztó-part)", kerulet: "XI.", honlap: ""}  # nyári szabadstrand, a BGYH hírei között jelenik meg
+  - {id: nyeki, nev: "Nyéki Imre Uszoda", kerulet: "XI.", honlap: "https://sport.ujbuda.hu/letesitmenyek/nyekiimreuszoda"}
+  - {id: tuske, nev: "Tüskecsarnok uszodakomplexum", kerulet: "XI.", honlap: "https://tuskecsarnok.hu/sportuszoda/"}
+  - {id: gazdagret, nev: "Gazdagréti Tanuszoda", kerulet: "XI.", honlap: "https://nsu.hu/letesitmeny/gazdagreti-tanuszoda/"}  # NSÜ üzemelteti
+  - {id: sport11, nev: "Sport11", kerulet: "XI.", honlap: "https://sport.ujbuda.hu/letesitmenyek/Sport11"}
+  - {id: mom, nev: "MOM Sport", kerulet: "XII.", honlap: "https://www.momsport.hu/"}
+  - {id: hegyvidek, nev: "Hegyvidéki Sport Uszoda", kerulet: "XII.", honlap: "https://hegyvideksport.hu/"}
+  - {id: hovirag, nev: "Hóvirág Klub Uszoda", kerulet: "XII.", honlap: ""}  # honlap nem található
+  - {id: oori, nev: "OORI uszoda", kerulet: "XII.", honlap: "", aktiv: false}  # rehabilitációs intézeti uszoda
+  - {id: palatinus, nev: "Palatinus Strandfürdő", kerulet: "XIII.", honlap: ""}  # a BGYH közös honlapja figyeli (bgyh)
+  - {id: dagaly, nev: "Dagály Termálfürdő, Strandfürdő és Uszoda", kerulet: "XIII.", honlap: "https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
+  - {id: hajos, nev: "Hajós Alfréd Nemzeti Sportuszoda", kerulet: "XIII.", honlap: "https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
+  - {id: dunaarena, nev: "Duna Aréna", kerulet: "XIII.", honlap: "https://nsu.hu/letesitmeny/duna-arena-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
+  - {id: honved, nev: "Honvéd uszoda", kerulet: "XIII.", honlap: "https://honved.hu/uszas/"}
+  - {id: eon, nev: "E.ON Sporttelep", kerulet: "XIII.", honlap: "https://latorcasport.hu/eon-sporttelep.html"}  # [ELLENŐRIZENDŐ] kerület és nyilvánosság
+  - {id: nover, nev: "Nővér utcai tanuszoda", kerulet: "XIII.", honlap: "https://sport13.hu/sites/nover-utcai-tanuszoda/"}
+  - {id: radnoti, nev: "Radnóti utcai tanuszoda", kerulet: "XIII.", honlap: "https://sport13.hu/sites/radnoti-utcai-tanuszoda/"}
+  - {id: szechenyi, nev: "Széchenyi Gyógyfürdő és Uszoda", kerulet: "XIV.", honlap: "https://www.szechenyifurdo.hu/"}
+  - {id: paskal, nev: "Paskál Gyógy- és Strandfürdő", kerulet: "XIV.", honlap: "https://paskalfurdo.hu/"}
+  - {id: gerevich, nev: "Gerevich Aladár Nemzeti Sportcsarnok uszoda", kerulet: "XIV.", honlap: ""}  # NSÜ, oldal címe ellenőrizendő
+  - {id: bvsc, nev: "Laky Károly Sportuszoda (BVSC-Zugló)", kerulet: "XIV.", honlap: "https://bvsc.hu/"}
+  - {id: tanuszoda_xv, nev: "Tanuszoda (csak gyerekcsoportoknak)", kerulet: "XV.", honlap: ""}  # [ELLENŐRIZENDŐ] bezárt lehet
+  - {id: erzsebetliget_strand, nev: "Erzsébetligeti Strand", kerulet: "XVI.", honlap: "https://uszodak16.hu/erzsebetligeti-strand/"}
+  - {id: ratonyi, nev: "Erzsébetligeti Rátonyi Gábor Uszoda", kerulet: "XVI.", honlap: "https://uszodak16.hu/"}
+  - {id: aranyalkony, nev: "Arany Alkony, Smile Úszóiskola", kerulet: "XVI.", honlap: "https://smileuszoiskola.hu/"}
+  - {id: ujlak_strand, nev: "Újlak utcai Strand", kerulet: "XVII.", honlap: ""}  # ld. ujlak
+  - {id: ujlak, nev: "Újlak utcai Uszoda", kerulet: "XVII.", honlap: "https://www.ujlakuszoda.hu/"}
+  - {id: bokay_strand, nev: "Bókay Strandfürdő", kerulet: "XVIII.", honlap: ""}  # ld. park_uszoda
+  - {id: bokay, nev: "Bókay Uszoda", kerulet: "XVIII.", honlap: ""}  # ld. park_uszoda
+  - {id: kastelydomb, nev: "Kastélydombi Uszoda", kerulet: "XVIII.", honlap: "https://varosgazda18.hu/kastelydombi-uszoda/"}
+  - {id: vilmosendre, nev: "Vilmos Endre Sportcentrum uszoda", kerulet: "XVIII.", honlap: "https://varosgazda18.hu/vilmos-endre-sportcentrum/"}
+  - {id: park_uszoda, nev: "Park Uszoda (Városház u. 40.)", kerulet: "XVIII.", honlap: "https://varosgazda18.hu/park-uszoda-es-strand/"}  # Bókay-kerti Park Uszoda és Strand (azonos a Bókay uszodával és stranddal)
+  - {id: kispest, nev: "Kispesti Uszoda (saját, összehasonlításhoz)", kerulet: "XIX.", honlap: "https://kispestiuszoda.hu/"}
+  - {id: pesterzsebet_furdo, nev: "Pesterzsébeti Gyógy- és Strandfürdő", kerulet: "XX.", honlap: "https://pesterzsebetifurdo.hu/"}
+  - {id: pesterzsebet, nev: "Pesterzsébeti Uszoda", kerulet: "XX.", honlap: "https://www.pesterzsebetiuszoda.hu/"}
+  - {id: csepel_strand, nev: "Csepeli Strandfürdő", kerulet: "XXI.", honlap: "https://csepelistrandfurdo.hu/"}
+  - {id: hajos_xxii, nev: "Hajós Alfréd Tanuszoda", kerulet: "XXII.", honlap: "https://hofeherfoka.hu/"}  # [ELLENŐRIZENDŐ]
+  - {id: stilianos, nev: "Stilianos Tanuszoda (babaúszás)", kerulet: "", honlap: "https://stilianos.hu/"}  # úszóiskola-hálózat, több helyszínen
+  - {id: ferihegyi, nev: "Ferihegyi úti Tanuszoda", kerulet: "XVII.", honlap: ""}  # Rákosmente (XVII.), saját honlap nem található
