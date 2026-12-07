@@ -329,21 +329,39 @@ SABLON_PATH = Path(__file__).resolve().parent / "sablon.html"
 
 
 def ar_sorok(forras_id: str, oldalak: dict) -> list[dict]:
-    """A figyelt oldalak legutóbbi pillanatképéből a forintos sorok."""
+    """A figyelt oldalak legutóbbi pillanatképéből a forintos sorok, a megnevezéssel együtt."""
     ki, latott = [], set()
     for url, meta in oldalak.items():
         fajl = snap_fajl(forras_id, url)
         if not fajl.exists():
             continue
-        for sor in fajl.read_text(encoding="utf-8").splitlines():
+        sorok = fajl.read_text(encoding="utf-8").splitlines()
+        for i, sor in enumerate(sorok):
             talalatok = list(AR_MINTA.finditer(sor))
-            if not talalatok or sor in latott or len(sor) > 220:
+            if not talalatok or len(sor) > 220:
                 continue
-            latott.add(sor)
             ar = talalatok[-1].group(0).replace("\u00a0", " ")
-            szoveg = sor if len(talalatok) > 1 else (sor[:talalatok[-1].start()] + sor[talalatok[-1].end():]).strip(" :-–.,")
-            ki.append({"sor": sor, "szoveg": szoveg or sor, "ar": ar, "url": url, "oldal": meta.get("cim", "")})
+            if len(talalatok) > 1:
+                szoveg = sor
+            else:
+                szoveg = (sor[:talalatok[-1].start()] + sor[talalatok[-1].end():]).strip(" :-–.,/|")
+            if len(szoveg) < 3:  # táblázatos oldalon a megnevezés az előző sorban áll
+                elozo = [s for s in sorok[max(0, i - 3):i] if not AR_MINTA.search(s)]
+                szoveg = elozo[-1] if elozo else ""
+            kulcs = (szoveg, ar)
+            if kulcs in latott:
+                continue
+            latott.add(kulcs)
+            ki.append({"sor": f"{szoveg} {ar}", "szoveg": szoveg or "(megnevezés nélkül)", "ar": ar,
+                       "url": url, "oldal": oldal_cim(meta.get("cim", ""), url)})
     return ki
+
+
+def oldal_cim(cim: str, url: str) -> str:
+    if cim and not cim.startswith(("http", "file")):
+        return cim[:40]
+    resz = [r for r in urllib.parse.urlparse(url).path.split("/") if r]
+    return (resz[-1].replace("-", " ").replace("_", " ").capitalize() if resz else "Nyitóoldal")[:40]
 
 
 def index_html(esemenyek: list[dict], napok: int, allapot: dict, forrasok: list[dict]) -> str:
@@ -362,7 +380,7 @@ def index_html(esemenyek: list[dict], napok: int, allapot: dict, forrasok: list[
             "id": f["id"], "nev": f["nev"], "kerulet": f.get("kerulet", ""), "honlap": f.get("honlap") or "",
             "sajat": f["id"] == "kispest", "hiba": st.get("hiba", "") if f.get("honlap") else "",
             "oldalszam": len(oldalak),
-            "oldalak": [{"url": u, "cim": (m.get("cim") or "")[:40], "kategoria": m.get("kategoria", "egyeb")}
+            "oldalak": [{"url": u, "cim": oldal_cim(m.get("cim") or "", u), "kategoria": m.get("kategoria", "egyeb")}
                         for u, m in oldalak.items() if m.get("kategoria") != "egyeb"],
             "arak": ar_sorok(f["id"], oldalak),
             "utolso_valtozas": max((e["datum"] for e in sajat_ev), default=""),
