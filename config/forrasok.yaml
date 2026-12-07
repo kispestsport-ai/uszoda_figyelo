@@ -53,7 +53,7 @@ forrasok:
   - {id: dandar, nev: "Dandár Gyógyfürdő", kerulet: "IX.", honlap: "https://dandarfurdo.hu/"}
   - {id: lobogo, nev: "LoBoGó Tanuszoda", kerulet: "IX.", honlap: "https://lobogotanuszoda.hu/"}
   - {id: ujhegy_strand, nev: "Újhegyi Strandfürdő", kerulet: "X.", honlap: ""}  # ld. ujhegy
-  - {id: ujhegy, nev: "Újhegyi Uszoda", kerulet: "X.", honlap: "https://kobanyasport.hu/letesitmenyek.htm"}  # Kőbányai létesítmények közös oldala (Újhegyi uszoda és strand, Úszócsarnok)
+  - {id: ujhegy, nev: "Újhegyi Uszoda", kerulet: "X.", honlap: "https://kobanyasport.hu/ujhegyi-uszoda-es-strandfurdo/"}  # Újhegyi uszoda és strand közös oldala
   - {id: koer, nev: "Kőér utcai uszoda", kerulet: "X.", honlap: "https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/"}  # NSÜ üzemelteti
   - {id: uszocsarnok_x, nev: "Úszócsarnok (Kőbánya)", kerulet: "X.", honlap: ""}  # ld. ujhegy
   - {id: hos_utca, nev: "Hős utcai uszoda", kerulet: "X.", honlap: ""}  # honlap nem található
