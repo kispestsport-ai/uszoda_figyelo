@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 5 * * *"   # minden nap 6:17 (télen) / 7:17 (nyáron) budapesti idő szerint
   workflow_dispatch:        # kézi indítás az Actions fülön
+    inputs:
+      csak_oldal:
+        description: "Csak a weboldal újragenerálása, letöltés nélkül"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,7 +32,7 @@ jobs:
       - name: Figyelő futtatása
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python figyelo/main.py
+        run: python figyelo/main.py ${{ inputs.csak_oldal && '--csak-oldal' || '' }}
       - name: Eredmény mentése
         run: |
           git config user.name "piacfigyelo"
