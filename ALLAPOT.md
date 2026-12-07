@@ -1,6 +1,6 @@
 # Források állapota
 
-Utolsó futás: 2026-12-07 11:06
+Utolsó futás: 2026-12-07 11:10
 
 | Létesítmény | Kerület | Honlap | Figyelt oldalak | Utolsó sikeres letöltés | Hiba |
 |---|---|---|---|---|---|
