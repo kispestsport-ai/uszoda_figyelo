@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piacfigyelő · Kispesti Uszoda és Sportközpont</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Ubuntu:wght@400;500;700&display=swap">
+<style>
+:root{
+  --paper:#ffffff; --paper-2:#f4f7fa; --paper-3:#e9eff5;
+  --ink:#231F20; --ink-2:#4a5560; --ink-3:#7b8792; --line:#d4dee7;
+  --blue-l:#4193CD; --blue-m:#2082C1; --blue-d:#005797;
+  --green:#42913A; --alert:#ED1C24; --sun:#FAA436; --purple:#6a4fb0;
+  --display:"Big Shoulders Display","Arial Narrow",sans-serif;
+  --text:"Ubuntu","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper-2);color:var(--ink);font-family:var(--text);font-size:15px;line-height:1.5}
+a{color:var(--blue-d)}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin:0}
+
+/* fejléc */
+.hero{background:var(--blue-d);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-80px;top:-60px;width:420px;height:260px;border-radius:50%;
+  background:radial-gradient(circle at 30% 70%,var(--blue-l) 0,transparent 60%);opacity:.45}
+.hero .wrap{position:relative;z-index:1;padding:26px 24px 22px}
+.kicker{font-family:var(--display);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px;opacity:.85}
+.hero h1{font-size:clamp(30px,5vw,46px);font-weight:800;margin-top:2px}
+.hero .meta{margin-top:6px;font-size:13px;opacity:.85}
+.wrap{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+
+/* fülek és kereső */
+.bar{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.tabs{display:flex;gap:4px;margin-right:auto}
+.tab{border:0;background:none;font:600 15px var(--text);color:var(--ink-2);padding:8px 14px;border-radius:8px;cursor:pointer}
+.tab:hover{background:var(--paper-3)}
+.tab.on{background:var(--blue-d);color:#fff}
+.tab .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:10px;background:var(--paper-3);color:var(--ink-2);font-size:12px}
+.tab.on .n{background:rgba(255,255,255,.22);color:#fff}
+.bar input,.bar select{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.bar input{min-width:260px}
+main{padding-top:22px;padding-bottom:50px}
+
+/* mutatók */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;border-top:4px solid var(--blue-m)}
+.kpi .v{font-family:var(--display);font-weight:800;font-size:38px;line-height:1;color:var(--blue-d)}
+.kpi .l{color:var(--ink-2);font-size:13px;margin-top:4px}
+.kpi.warn{border-top-color:var(--sun)} .kpi.warn .v{color:#b8650c}
+.kpi.red{border-top-color:var(--alert)} .kpi.red .v{color:#b3121a}
+
+.sec{display:flex;align-items:baseline;gap:10px;margin:26px 0 12px}
+.sec h2{font-size:24px;font-weight:700;color:var(--blue-d);padding-left:12px;border-left:5px solid var(--blue-m)}
+.sec .s{color:var(--ink-3);font-size:13px}
+
+/* esemény kártyák */
+.ev{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--blue-m);border-radius:10px;padding:12px 16px;margin:8px 0}
+.ev.ar{border-left-color:var(--alert)} .ev.akcio{border-left-color:var(--green)} .ev.nyitvatartas{border-left-color:var(--sun)} .ev.uj_oldal{border-left-color:var(--purple)}
+.ev .top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ev .nm{font-weight:700}
+.ev .d{margin-left:auto;color:var(--ink-3);font-size:13px}
+.ev .det{margin-top:8px;font-size:14px;color:var(--ink-2)}
+.ev .det div{padding:1px 0}
+.plus{color:var(--green)} .minus{color:#b3121a;text-decoration:line-through;opacity:.8}
+.chip{display:inline-block;font-size:12px;font-weight:500;padding:2px 9px;border-radius:20px;background:var(--paper-3);color:var(--ink-2);white-space:nowrap}
+.chip.k-ar{background:#fde3e4;color:#a3141b} .chip.k-akcio{background:#e2f2df;color:#2c6a25}
+.chip.k-szolgaltatas{background:#e1eefa;color:var(--blue-d)} .chip.k-nyitvatartas{background:#fff0d9;color:#9a560b}
+.chip.k-uj_oldal{background:#ece6f8;color:var(--purple)} .chip.ker{background:var(--blue-d);color:#fff}
+
+/* létesítmény kártyák */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.card.sajat{border:2px solid var(--blue-m);box-shadow:0 0 0 4px rgba(32,130,193,.08)}
+.card .h{display:flex;gap:10px;align-items:flex-start}
+.card h3{font-size:21px;font-weight:700;color:var(--ink);flex:1}
+.dot{width:11px;height:11px;border-radius:50%;margin-top:6px;flex:none}
+.dot.ok{background:var(--green)} .dot.hiba{background:var(--alert)} .dot.nincs{background:#b9c4ce}
+.card .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--ink-2)}
+.card .err{font-size:13px;color:#a3141b;background:#fdecec;border-radius:8px;padding:6px 10px}
+.prices{border-top:1px dashed var(--line);padding-top:8px}
+.prices summary{cursor:pointer;font-weight:500;color:var(--blue-d);font-size:14px}
+.prices ul{margin:8px 0 0;padding:0;list-style:none;max-height:260px;overflow:auto}
+.prices li{font-size:13px;padding:4px 0;border-bottom:1px solid var(--paper-3);display:flex;justify-content:space-between;gap:10px}
+.prices li b{white-space:nowrap;color:var(--ink)}
+.pages{font-size:13px;color:var(--ink-2)}
+.pages a{margin-right:8px}
+
+/* ártábla */
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th{background:var(--blue-d);color:#fff;text-align:left;font-weight:500;font-size:13px;padding:9px 12px}
+td{padding:8px 12px;border-top:1px solid var(--paper-3);font-size:14px;vertical-align:top}
+td.ar{white-space:nowrap;font-weight:700;text-align:right}
+tr:hover td{background:var(--paper-2)}
+
+.empty{background:var(--paper);border:1px dashed var(--line);border-radius:12px;padding:22px;color:var(--ink-2);text-align:center}
+.empty b{display:block;font-family:var(--display);font-size:22px;text-transform:uppercase;color:var(--blue-d);margin-bottom:4px}
+footer{color:var(--ink-3);font-size:12px;text-align:center;padding:20px}
+@media (max-width:640px){.bar input{min-width:0;flex:1}.tabs{width:100%;overflow:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">Kispesti Uszoda és Sportközpont</div>
+  <h1>Budapesti uszodák és fürdők piacfigyelője</h1>
+  <div class="meta">Frissítve: __FRISS__ · naponta automatikusan</div>
+</div></header>
+
+<div class="bar"><div class="wrap">
+  <nav class="tabs">
+    <button class="tab on" data-t="attekintes">Áttekintés</button>
+    <button class="tab" data-t="letesitmenyek">Létesítmények<span class="n" id="n-l"></span></button>
+    <button class="tab" data-t="valtozasok">Változások<span class="n" id="n-v"></span></button>
+    <button class="tab" data-t="arak">Árak<span class="n" id="n-a"></span></button>
+  </nav>
+  <input id="q" type="search" placeholder="Keresés: név, kerület, ár, szöveg">
+  <select id="ker"><option value="">Minden kerület</option></select>
+  <select id="kat"><option value="">Minden változásfajta</option></select>
+</div></div>
+
+<main class="wrap" id="app"></main>
+<footer>Az adatok a létesítmények nyilvános honlapjairól származnak, automatikus kinyeréssel. Döntés előtt az eredeti oldalon ellenőrizendők.</footer>
+
+<script>
+const D = __ADAT__;
+const KAT = D.kategoriak;
+const ROMAI = ["I.","II.","III.","IV.","V.","VI.","VII.","VIII.","IX.","X.","XI.","XII.","XIII.","XIV.","XV.","XVI.","XVII.","XVIII.","XIX.","XX.","XXI.","XXII.","XXIII."];
+let tab = "attekintes";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+const kerSet = [...new Set(D.letesitmenyek.map(l => l.kerulet).filter(Boolean))].sort((a,b) => ROMAI.indexOf(a) - ROMAI.indexOf(b));
+$("#ker").innerHTML += kerSet.map(k => `<option>${k}</option>`).join("");
+$("#kat").innerHTML += Object.entries(KAT).map(([k,v]) => `<option value="${k}">${v}</option>`).join("");
+
+function szur(lista, mezok) {
+  const q = norm($("#q").value.trim()), ke = $("#ker").value;
+  return lista.filter(x => (!ke || x.kerulet === ke) && (!q || norm(mezok(x)).includes(q)));
+}
+function evSzur() {
+  const k = $("#kat").value;
+  return szur(D.esemenyek, e => [e.nev, e.kerulet, e.oldal, ...e.uj_sorok, ...e.torolt_sorok].join(" ")).filter(e => !k || e.kategoria === k);
+}
+function letSzur() { return szur(D.letesitmenyek, l => [l.nev, l.kerulet, l.honlap, ...l.arak.map(a => a.sor)].join(" ")); }
+function arSzur() {
+  const sorok = D.letesitmenyek.flatMap(l => l.arak.map(a => ({...a, nev: l.nev, kerulet: l.kerulet, sajat: l.sajat})));
+  return szur(sorok, a => [a.nev, a.kerulet, a.sor].join(" "));
+}
+
+function evKartya(e) {
+  const ar = new Set([...e.uj_arak, ...e.torolt_arak]);
+  const det = [
+    ...e.uj_arak.map(s => `<div class="plus">Új: ${esc(s)}</div>`),
+    ...e.torolt_arak.map(s => `<div class="minus">${esc(s)}</div>`),
+    ...e.uj_sorok.filter(s => !ar.has(s)).slice(0, 6).map(s => `<div class="plus">+ ${esc(s)}</div>`),
+    ...e.torolt_sorok.filter(s => !ar.has(s)).slice(0, 6).map(s => `<div class="minus">${esc(s)}</div>`)
+  ].join("");
+  return `<div class="ev ${e.kategoria}"><div class="top">
+    <span class="chip k-${e.kategoria}">${esc(KAT[e.kategoria] || e.kategoria)}</span>
+    <span class="nm">${esc(e.nev)}</span>${e.kerulet ? `<span class="chip ker">${esc(e.kerulet)}</span>` : ""}
+    <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.oldal)}</a><span class="d">${esc(e.datum)}</span></div>
+    ${det ? `<div class="det">${det}</div>` : ""}</div>`;
+}
+
+function letKartya(l) {
+  const allapot = !l.honlap ? "nincs" : (l.hiba && !l.oldalszam ? "hiba" : "ok");
+  const arak = l.arak.slice(0, 40).map(a => `<li><span>${esc(a.szoveg)}</span><b>${esc(a.ar)}</b></li>`).join("");
+  return `<div class="card${l.sajat ? " sajat" : ""}">
+    <div class="h"><span class="dot ${allapot}" title="${allapot === "ok" ? "Figyelés működik" : allapot === "hiba" ? "Hiba" : "Nincs honlap"}"></span>
+      <h3>${esc(l.nev)}</h3>${l.kerulet ? `<span class="chip ker">${esc(l.kerulet)}</span>` : ""}</div>
+    <div class="row">${(l.honlap ? [`<a href="${esc(l.honlap)}" target="_blank" rel="noopener">Honlap</a>`, `${l.oldalszam} figyelt oldal`,
+      `${l.valtozas30} változás / 30 nap`, l.utolso_valtozas ? `utolsó: ${esc(l.utolso_valtozas)}` : ""].filter(Boolean) : ["Nincs megadott honlap"]).map(x => `<span>${x}</span>`).join('<span>·</span>')}</div>
+    ${l.hiba ? `<div class="err">${esc(l.hiba)}</div>` : ""}
+    ${l.oldalak.length ? `<div class="pages">${l.oldalak.map(o => `<a href="${esc(o.url)}" target="_blank" rel="noopener"><span class="chip k-${o.kategoria}">${esc(o.cim)}</span></a>`).join("")}</div>` : ""}
+    ${l.arak.length ? `<details class="prices"><summary>Árak a honlapon (${l.arak.length})</summary><ul>${arak}</ul></details>` : ""}
+  </div>`;
+}
+
+const ures = (cim, szoveg) => `<div class="empty"><b>${cim}</b>${szoveg}</div>`;
+
+function rajz() {
+  const ev = evSzur(), le = letSzur(), ar = arSzur();
+  $("#n-l").textContent = le.length; $("#n-v").textContent = ev.length; $("#n-a").textContent = ar.length;
+  let h = "";
+  if (tab === "attekintes") {
+    const m = D.mutatok;
+    h += `<div class="kpis">
+      <div class="kpi"><div class="v">${m.letesitmeny}</div><div class="l">figyelt létesítmény</div></div>
+      <div class="kpi"><div class="v">${m.mukodo}</div><div class="l">működő forrás</div></div>
+      <div class="kpi"><div class="v">${m.oldal}</div><div class="l">figyelt aloldal</div></div>
+      <div class="kpi"><div class="v">${m.arsor}</div><div class="l">kinyert ársor</div></div>
+      <div class="kpi warn"><div class="v">${m.valtozas7}</div><div class="l">változás az elmúlt 7 napban</div></div>
+      <div class="kpi red"><div class="v">${m.arvaltozas30}</div><div class="l">árváltozás 30 nap alatt</div></div>
+    </div>`;
+    h += `<div class="sec"><h2>Legutóbbi változások</h2><span class="s">a legfrissebb elöl</span></div>`;
+    h += ev.length ? ev.slice(0, 8).map(evKartya).join("") :
+      ures("Még nincs változás", "Az első futás a kiinduló állapotot rögzítette. A napi ellenőrzés reggel fut, a változások itt jelennek meg.");
+    const sajat = le.filter(l => l.sajat);
+    if (sajat.length) { h += `<div class="sec"><h2>Saját intézmény</h2><span class="s">összehasonlításhoz</span></div><div class="grid">${sajat.map(letKartya).join("")}</div>`; }
+    h += `<div class="sec"><h2>Létesítmények kerületenként</h2><span class="s">${le.length} találat</span></div><div class="grid">${le.filter(l => !l.sajat).map(letKartya).join("")}</div>`;
+  } else if (tab === "letesitmenyek") {
+    h += `<div class="sec"><h2>Létesítmények</h2><span class="s">zöld: figyelés működik · piros: hiba · szürke: nincs honlap</span></div>`;
+    h += le.length ? `<div class="grid">${le.map(letKartya).join("")}</div>` : ures("Nincs találat", "Módosítsd a keresést vagy a kerületszűrőt.");
+  } else if (tab === "valtozasok") {
+    h += `<div class="sec"><h2>Változások</h2><span class="s">az elmúlt ${D.napok} nap</span></div>`;
+    h += ev.length ? ev.map(evKartya).join("") : ures("Nincs változás", "A szűrésnek megfelelő változás még nem történt.");
+  } else {
+    h += `<div class="sec"><h2>Árak a honlapokon</h2><span class="s">a figyelt oldalakon talált forintos sorok, a legutóbbi letöltés szerint</span></div>`;
+    h += ar.length ? `<table><thead><tr><th>Létesítmény</th><th>Ker.</th><th>Tétel</th><th style="text-align:right">Ár</th><th>Oldal</th></tr></thead><tbody>${
+      ar.slice(0, 1500).map(a => `<tr><td>${a.sajat ? "<b>" : ""}${esc(a.nev)}${a.sajat ? "</b>" : ""}</td><td>${esc(a.kerulet)}</td><td>${esc(a.szoveg)}</td><td class="ar">${esc(a.ar)}</td><td><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.oldal)}</a></td></tr>`).join("")
+    }</tbody></table>` : ures("Nincs találat", "Módosítsd a keresést vagy a kerületszűrőt.");
+  }
+  $("#app").innerHTML = h;
+}
+
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  tab = b.dataset.t; katLathato(); rajz(); window.scrollTo({top: 0});
+}));
+["q", "ker", "kat"].forEach(i => $("#" + i).addEventListener("input", rajz));
+function katLathato() { const on = tab === "valtozasok"; $("#kat").style.display = on ? "" : "none"; if (!on) $("#kat").value = ""; }
+katLathato(); rajz();
+</script>
+</body>
+</html>

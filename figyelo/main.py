@@ -325,52 +325,62 @@ def allapot_md(allapot: dict, forrasok: list[dict]) -> str:
     return "\n".join(ki) + "\n"
 
 
-HTML_SABLON = """<!DOCTYPE html>
-<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uszoda piacfigyelő</title>
-<style>
-body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f7fb;color:#1c2b3a}
-header{background:#0b4f8a;color:#fff;padding:18px 24px}
-header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.85;font-size:13px}
-.szuro{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px;background:#fff;border-bottom:1px solid #dde5ee;position:sticky;top:0}
-.szuro input,.szuro select{padding:7px 10px;border:1px solid #c4d1de;border-radius:6px;font:inherit}
-main{max-width:980px;margin:0 auto;padding:16px 24px 40px}
-h2{font-size:15px;color:#0b4f8a;margin:22px 0 8px;border-bottom:1px solid #dde5ee;padding-bottom:4px}
-.k{background:#fff;border:1px solid #dde5ee;border-radius:8px;padding:10px 14px;margin:8px 0}
-.c{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:#e3eefa;color:#0b4f8a;margin-right:6px}
-.c.ar{background:#fde8e1;color:#a33b16}.c.akcio{background:#e6f5e9;color:#256b35}.c.uj_oldal{background:#f1e8fb;color:#6a3aa0}
-.k a{color:#0b4f8a}.r{font-size:13px;color:#4a5a6a;margin-top:6px;white-space:pre-wrap}
-.ures{color:#6a7a8a;font-style:italic}
-</style></head><body>
-<header><h1>Budapesti uszodák és fürdők: piacfigyelő</h1><p>Frissítve: __FRISS__</p></header>
-<div class="szuro"><input id="q" placeholder="Keresés (név, szöveg)"><select id="kat"><option value="">Minden kategória</option>__OPCIOK__</select>
-<select id="ker"><option value="">Minden kerület</option>__KERULETEK__</select></div>
-<main id="lista"></main>
-<script>
-const E=__ADAT__;const N=__NEVEK__;
-function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function rajz(){const q=document.getElementById('q').value.toLowerCase(),k=document.getElementById('kat').value,ke=document.getElementById('ker').value;
-let h='',nap='';const L=E.filter(e=>(!k||e.kategoria===k)&&(!ke||e.kerulet===ke)&&(!q||JSON.stringify(e).toLowerCase().includes(q)));
-if(!L.length)h='<p class="ures">Nincs a szűrésnek megfelelő változás.</p>';
-for(const e of L){if(e.datum!==nap){nap=e.datum;h+='<h2>'+nap+'</h2>'}
-const r=[...e.uj_arak.map(s=>'Új ár: '+s),...e.torolt_arak.map(s=>'Megszűnt ár: '+s),...e.uj_sorok.slice(0,8).filter(s=>!e.uj_arak.includes(s)).map(s=>'+ '+s),...e.torolt_sorok.slice(0,8).filter(s=>!e.torolt_arak.includes(s)).map(s=>'- '+s)];
-h+='<div class="k"><span class="c '+e.kategoria+'">'+esc(N[e.kategoria]||e.kategoria)+'</span><b>'+esc(e.nev)+'</b> ('+esc(e.kerulet)+') · <a href="'+esc(e.url)+'" target="_blank">'+esc(e.oldal)+'</a>'+(r.length?'<div class="r">'+esc(r.join('\\n'))+'</div>':'')+'</div>'}
-document.getElementById('lista').innerHTML=h}
-['q','kat','ker'].forEach(i=>document.getElementById(i).addEventListener('input',rajz));rajz();
-</script></body></html>
-"""
+SABLON_PATH = Path(__file__).resolve().parent / "sablon.html"
 
 
-def index_html(esemenyek: list[dict], napok: int) -> str:
-    hatar = (dt.date.today() - dt.timedelta(days=napok)).isoformat()
+def ar_sorok(forras_id: str, oldalak: dict) -> list[dict]:
+    """A figyelt oldalak legutóbbi pillanatképéből a forintos sorok."""
+    ki, latott = [], set()
+    for url, meta in oldalak.items():
+        fajl = snap_fajl(forras_id, url)
+        if not fajl.exists():
+            continue
+        for sor in fajl.read_text(encoding="utf-8").splitlines():
+            talalatok = list(AR_MINTA.finditer(sor))
+            if not talalatok or sor in latott or len(sor) > 220:
+                continue
+            latott.add(sor)
+            ar = talalatok[-1].group(0).replace("\u00a0", " ")
+            szoveg = sor if len(talalatok) > 1 else (sor[:talalatok[-1].start()] + sor[talalatok[-1].end():]).strip(" :-–.,")
+            ki.append({"sor": sor, "szoveg": szoveg or sor, "ar": ar, "url": url, "oldal": meta.get("cim", "")})
+    return ki
+
+
+def index_html(esemenyek: list[dict], napok: int, allapot: dict, forrasok: list[dict]) -> str:
+    ma = dt.datetime.now(BP).date()
+    hatar = (ma - dt.timedelta(days=napok)).isoformat()
+    h7, h30 = (ma - dt.timedelta(days=7)).isoformat(), (ma - dt.timedelta(days=30)).isoformat()
     friss = sorted([e for e in esemenyek if e["datum"] >= hatar], key=lambda e: e["datum"], reverse=True)
-    keruletek = sorted({e["kerulet"] for e in friss if e["kerulet"]})
-    return (HTML_SABLON
+    letesitmenyek = []
+    for f in forrasok:
+        if not f.get("aktiv", True) :
+            continue
+        st = allapot.get(f["id"], {})
+        oldalak = st.get("oldalak", {}) if f.get("honlap") else {}
+        sajat_ev = [e for e in esemenyek if e["forras"] == f["id"]]
+        letesitmenyek.append({
+            "id": f["id"], "nev": f["nev"], "kerulet": f.get("kerulet", ""), "honlap": f.get("honlap") or "",
+            "sajat": f["id"] == "kispest", "hiba": st.get("hiba", "") if f.get("honlap") else "",
+            "oldalszam": len(oldalak),
+            "oldalak": [{"url": u, "cim": (m.get("cim") or "")[:40], "kategoria": m.get("kategoria", "egyeb")}
+                        for u, m in oldalak.items() if m.get("kategoria") != "egyeb"],
+            "arak": ar_sorok(f["id"], oldalak),
+            "utolso_valtozas": max((e["datum"] for e in sajat_ev), default=""),
+            "valtozas30": sum(1 for e in sajat_ev if e["datum"] >= h30),
+        })
+    mutatok = {
+        "letesitmeny": len(letesitmenyek),
+        "mukodo": sum(1 for l in letesitmenyek if l["oldalszam"]),
+        "oldal": sum(l["oldalszam"] for l in letesitmenyek),
+        "arsor": sum(len(l["arak"]) for l in letesitmenyek),
+        "valtozas7": sum(1 for e in esemenyek if e["datum"] >= h7),
+        "arvaltozas30": sum(1 for e in esemenyek if e["datum"] >= h30 and e["kategoria"] == "ar"),
+    }
+    adat = {"esemenyek": friss, "letesitmenyek": letesitmenyek, "mutatok": mutatok,
+            "kategoriak": KAT_NEVEK, "napok": napok}
+    return (SABLON_PATH.read_text(encoding="utf-8")
             .replace("__FRISS__", most())
-            .replace("__OPCIOK__", "".join(f'<option value="{k}">{v}</option>' for k, v in KAT_NEVEK.items()))
-            .replace("__KERULETEK__", "".join(f'<option>{html.escape(k)}</option>' for k in keruletek))
-            .replace("__ADAT__", json.dumps(friss, ensure_ascii=False).replace("</", "<\\/"))
-            .replace("__NEVEK__", json.dumps(KAT_NEVEK, ensure_ascii=False)))
+            .replace("__ADAT__", json.dumps(adat, ensure_ascii=False).replace("</", "<\\/")))
 
 
 # ---------------------------------------------------------------- GitHub feladatkártyák
@@ -411,6 +421,8 @@ def main() -> int:
     esemenyek = betolt_json(EVENTS_PATH, [])
     nap = mai_nap()
     uj: list[dict] = []
+    if "--csak-oldal" in sys.argv:  # letöltés nélkül csak a megjelenítést frissíti
+        forrasok = []
     for i, f in enumerate(forrasok, 1):
         print(f"[{i}/{len(forrasok)}] {f['nev']}", flush=True)
         fkizar = kizar + [re.compile(m, re.IGNORECASE) for m in f.get("kizart_sorok", [])]
@@ -422,7 +434,7 @@ def main() -> int:
     (ROOT / "HIREK.md").write_text(hirek_md(esemenyek, napok), encoding="utf-8")
     (ROOT / "ALLAPOT.md").write_text(allapot_md(allapot, cfg.get("forrasok", [])), encoding="utf-8")
     (ROOT / "docs").mkdir(exist_ok=True)
-    (ROOT / "docs" / "index.html").write_text(index_html(esemenyek, napok), encoding="utf-8")
+    (ROOT / "docs" / "index.html").write_text(index_html(esemenyek, napok, allapot, cfg.get("forrasok", [])), encoding="utf-8")
     issue_letrehoz(uj, beall)
     print(f"Kész: {len(uj)} új esemény.")
     return 0
