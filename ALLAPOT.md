@@ -1,6 +1,6 @@
 # Források állapota
 
-Utolsó futás: 2026-12-07 09:35
+Utolsó futás: 2026-12-07 11:06
 
 | Létesítmény | Kerület | Honlap | Figyelt oldalak | Utolsó sikeres letöltés | Hiba |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Utolsó futás: 2026-12-07 09:35
 | Dandár Gyógyfürdő | IX. | [link](https://dandarfurdo.hu/) | 7 | 2026-12-07 09:27 |  |
 | LoBoGó Tanuszoda | IX. | [link](https://lobogotanuszoda.hu/) | 0 |  | Nyitóoldal nem érhető el: SSLError: HTTPSConnectionPool(host='lobogotanuszoda.hu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVe |
 | Újhegyi Strandfürdő | X. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Újhegyi Uszoda | X. | [link](https://kobanyasport.hu/letesitmenyek.htm) | 0 |  | Nyitóoldal nem érhető el: HTTPError: 404 Client Error: Not Found for url: https://kobanyasport.hu/letesitmenyek.htm |
+| Újhegyi Uszoda | X. | [link](https://kobanyasport.hu/ujhegyi-uszoda-es-strandfurdo/) | 0 |  | Nyitóoldal nem érhető el: HTTPError: 404 Client Error: Not Found for url: https://kobanyasport.hu/letesitmenyek.htm |
 | Kőér utcai uszoda | X. | [link](https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 6 | 2026-12-07 09:28 |  |
 | Úszócsarnok (Kőbánya) | X. | nincs megadva | 0 |  | Nincs megadva honlap |
 | Hős utcai uszoda | X. | nincs megadva | 0 |  | Nincs megadva honlap |
