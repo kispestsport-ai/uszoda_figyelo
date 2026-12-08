@@ -1,6 +1,86 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-07 11:10. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-08 07:22. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
-_Nincs rögzített változás ebben az időszakban._
+
+## 2026-12-08
+
+- **[Egyéb változás] Rudas Gyógyfürdő és Uszoda** (I.): [Nyitóoldal](https://www.rudasfurdo.hu/)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány<br>- Fürdőzés este 10 óráig<br>- Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig!</details>
+- **[Ár] Rudas Gyógyfürdő és Uszoda** (I.): [Indítsd az évet stílusosan! Január elsején különleges élménnyel várja vendégeit ](https://www.rudasfurdo.hu/ajanlataink/hangover-jegy-inditsd-az-evet-stilusosan)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Akció, hír] Rudas Gyógyfürdő és Uszoda** (I.): [Ajánlataink](https://www.rudasfurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány</details>
+- **[Akció, hír] Rudas Gyógyfürdő és Uszoda** (I.): [Szilveszter a fürdőben](https://www.rudasfurdo.hu/ajanlataink/szilveszter-a-rudas-furdoben)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Akció, hír] Rudas Gyógyfürdő és Uszoda** (I.): [Éjszaka a város felett](https://www.rudasfurdo.hu/ajanlataink/ejszaka-a-varos-felett)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Akció, hír] Rudas Gyógyfürdő és Uszoda** (I.): [Zsigmondy Klubkártya](https://www.rudasfurdo.hu/ajanlataink/zsigmondy-klubkartya)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ hétfő<br>- szerda</details>
+- **[Egyéb változás] Csillaghegyi Strand- és Élményfürdő** (III.): [Nyitóoldal](https://csillaghegyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány<br>- Őszi aquamaze edzésprogramok<br>- Víz. Mozgás. Egészség. Közösség.</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajánlataink](https://csillaghegyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Privát fürdőzés](https://csillaghegyifurdo.hu/ajanlataink/privat-furdozes)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Új oldal] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajándékozz egészséget! Ajándékkártya és utalvány](https://csillaghegyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Akció, hír)</details>
+- **[Akció, hír] TVE Sportuszoda** (III.): [Hírek](https://tve1887.hu/hirek/)
+  <details><summary>Részletek</summary>+ Vízilabda utánpótlás körkép – évzáró a Honvéd Érd ellen<br>+ A Honvéd Érd ellen játszotta idei utolsó mérkőzését Illés Henrietta csapata a Budapesti Markovits Kálmán Gyermek III. Fiú Bajnokságban. A...<br>+ 2026. december 07., 09:58<br>- A Győr ellen javítanánk hazai medencében<br>- 2026. november 09., 11:28</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_07_-2.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Nyéki Imre Uszoda** (XI.): [Híreink](https://sport.ujbuda.hu/Hireink)
+  <details><summary>Részletek</summary>+ Galéria: Tovább hódít az utcai kosárlabda teremben is - ilyen volt a X. Újbuda Streetball Fesztivál<br>- 16 éremmel tértek haza az újbudai Zen Power versenyzői az Eagles Cup-ról</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Sport11** (XI.): [Híreink](https://sport.ujbuda.hu/Hireink)
+  <details><summary>Részletek</summary>+ Galéria: Tovább hódít az utcai kosárlabda teremben is - ilyen volt a X. Újbuda Streetball Fesztivál<br>- 16 éremmel tértek haza az újbudai Zen Power versenyzői az Eagles Cup-ról</details>
+- **[Egyéb változás] Paskál Gyógy- és Strandfürdő** (XIV.): [Nyitóoldal](https://paskalfurdo.hu/)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány<br>- Budapest Spas kiegészítők<br>- A fürdőzés szerelmeseinek.</details>
+- **[Akció, hír] Paskál Gyógy- és Strandfürdő** (XIV.): [Ajánlataink](https://paskalfurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!<br>+ Ajándékkártya és utalvány</details>
+- **[Akció, hír] Paskál Gyógy- és Strandfürdő** (XIV.): [Budapest Spas Pestemál](https://paskalfurdo.hu/ajanlataink/budapest-spas-pestemal)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Akció, hír] Paskál Gyógy- és Strandfürdő** (XIV.): [Budapest Spas kiegészítők](https://paskalfurdo.hu/ajanlataink/budapest-spas-kiegeszitok)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Akció, hír] Paskál Gyógy- és Strandfürdő** (XIV.): [Kolopi iszap](https://paskalfurdo.hu/ajanlataink/budapest-spas-kolopi-iszap)
+  <details><summary>Részletek</summary>+ Ajándékozz egészséget!</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2607<br>+ Találatok: 2607<br>+ Találatok: 2607<br>- Találatok: 2599<br>- Találatok: 2599<br>- Találatok: 2599</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3149<br>+ Találatok: 3149<br>+ Találatok: 3149<br>- Találatok: 3141<br>- Találatok: 3141<br>- Találatok: 3141</details>
+- **[Ár] Újlak utcai Uszoda** (XVII.): [Nyitóoldal](https://www.ujlakuszoda.hu/)
+  <details><summary>Részletek</summary>+ Karácsonyi bérlet akció<br>+ Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez<br>- Gyermek tábor<br>- Csütörtökönként a táborozóké a strand</details>
+- **[Új oldal] Újlak utcai Uszoda** (XVII.): [Karácsonyi bérlet akció Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez](https://www.ujlakuszoda.hu/hirek/karacsonyi-berlet-akcio)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Nyitvatartás] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/vilmos-endre-sportcentrum/)
+  <details><summary>Részletek</summary>+ Tájékoztatjuk Önöket, hogy a Vilmos Endre (Malév) Uszoda az alábbi időpontokban:<br>+ 2026 december 12. / szombat / 16:00-19:00 óra között<br>+ 2026 december 18. / péntek / 18:00-20:00 óra között<br>+ zártkörű rendezvény miatt a lakosság részére<br>+ ZÁRVA<br>+ tart.<br>+ Megértésüket köszönjük!<br>- Tájékoztatjuk Önöket, hogy 2026 október 23 / péntek/ és 2026 november 1 / vasárnap / a<br>- Malév uszoda<br>- 06:00-19:00 óráig ünnepi nyitvatartás szerint üzemel.<br>- Kastélydombi uszoda<br>- ezeken a napokon ZÁRVA tart.<br>- Park uszoda<br>- karbantartás miatt ZÁRVA.</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Nyitvatartás] Pesterzsébeti Uszoda** (XX.): [Nyitóoldal](https://www.pesterzsebetiuszoda.hu/)
+  <details><summary>Részletek</summary>+ TISZTELT VENDÉGEINK! 2026.12.13-án vasárnap úszóverseny lesz. Az uszoda a verseny ideje alatt zárva tart, a versenyt követően 15.00-18.00-ig nyitva lesz a közönség részére.<br>+ 2026.12.07.<br>+ 2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30.<br>+ 2026.12.07.<br>- A tavaszi szünetben a tanmedencét korlátozás nélkül lehet használni. 2026.04.03. PÉNTEK – 6.00-19.00 2026.04.04. SZOMBAT -6.00-18.00 2026.04.05. VASÁRNAP – ZÁRVA 2026.04.06. HÉTFŐ – ZÁRVA<br>- 2026.03.26.<br>- Tisztelt Vendégeink! 2026.03.28-án szombaton 13.00 órától vízilabda bajnoki forduló lesz.Az uszoda 12.00 óráig van nyitva.A medenceteret 11.45-ig kell elhagyni.<br>- 2026.02.18.</details>
+- **[Akció, hír] Pesterzsébeti Uszoda** (XX.): [Hírek](https://pesterzsebetiuszoda.hu)
+  <details><summary>Részletek</summary>+ TISZTELT VENDÉGEINK! 2026.12.13-án vasárnap úszóverseny lesz. Az uszoda a verseny ideje alatt zárva tart, a versenyt követően 15.00-18.00-ig nyitva lesz a közönség részére.<br>+ 2026.12.07.<br>+ 2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30.<br>+ 2026.12.07.<br>- A tavaszi szünetben a tanmedencét korlátozás nélkül lehet használni. 2026.04.03. PÉNTEK – 6.00-19.00 2026.04.04. SZOMBAT -6.00-18.00 2026.04.05. VASÁRNAP – ZÁRVA 2026.04.06. HÉTFŐ – ZÁRVA<br>- 2026.03.26.<br>- Tisztelt Vendégeink! 2026.03.28-án szombaton 13.00 órától vízilabda bajnoki forduló lesz.Az uszoda 12.00 óráig van nyitva.A medenceteret 11.45-ig kell elhagyni.<br>- 2026.02.18.</details>
+- **[Új oldal] Pesterzsébeti Uszoda** (XX.): [https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/](https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Nyitvatartás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Győr<br>+ Budapest XVI. kerület<br>+ Biatorbágy<br>- Ecser<br>- Tura<br>- Budapest III. ker., Táborhegy</details>

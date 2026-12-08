@@ -1,1 +1,665 @@
-[]
+[
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.rudasfurdo.hu/",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [
+   "Fürdőzés este 10 óráig",
+   "Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "ar",
+  "oldal": "Indítsd az évet stílusosan! Január elsején különleges élménnyel várja vendégeit ",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/hangover-jegy-inditsd-az-evet-stilusosan",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Ajánlataink",
+  "url": "https://www.rudasfurdo.hu/ajanlataink",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Szilveszter a fürdőben",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/szilveszter-a-rudas-furdoben",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Éjszaka a város felett",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/ejszaka-a-varos-felett",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Zsigmondy Klubkártya",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/zsigmondy-klubkartya",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "vasas",
+  "nev": "Vasas uszoda",
+  "kerulet": "II.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://pasaretsport.hu/",
+  "uj_sorok": [
+   "hétfő"
+  ],
+  "torolt_sorok": [
+   "szerda"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "csillaghegy",
+  "nev": "Csillaghegyi Strand- és Élményfürdő",
+  "kerulet": "III.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://csillaghegyifurdo.hu/",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [
+   "Őszi aquamaze edzésprogramok",
+   "Víz. Mozgás. Egészség. Közösség."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "csillaghegy",
+  "nev": "Csillaghegyi Strand- és Élményfürdő",
+  "kerulet": "III.",
+  "kategoria": "akcio",
+  "oldal": "Ajánlataink",
+  "url": "https://csillaghegyifurdo.hu/ajanlataink",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "csillaghegy",
+  "nev": "Csillaghegyi Strand- és Élményfürdő",
+  "kerulet": "III.",
+  "kategoria": "akcio",
+  "oldal": "Privát fürdőzés",
+  "url": "https://csillaghegyifurdo.hu/ajanlataink/privat-furdozes",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "csillaghegy",
+  "nev": "Csillaghegyi Strand- és Élményfürdő",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Ajándékozz egészséget! Ajándékkártya és utalvány",
+  "url": "https://csillaghegyifurdo.hu/ajanlataink/ajandekozz-egeszseget",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Akció, hír)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "akcio",
+  "oldal": "Hírek",
+  "url": "https://tve1887.hu/hirek/",
+  "uj_sorok": [
+   "Vízilabda utánpótlás körkép – évzáró a Honvéd Érd ellen",
+   "A Honvéd Érd ellen játszotta idei utolsó mérkőzését Illés Henrietta csapata a Budapesti Markovits Kálmán Gyermek III. Fiú Bajnokságban. A...",
+   "2026. december 07., 09:58"
+  ],
+  "torolt_sorok": [
+   "A Győr ellen javítanánk hazai medencében",
+   "2026. november 09., 11:28"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Heti program",
+  "url": "https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_07_-2.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Öltözői házirend",
+  "url": "https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Pályázati felhívás Megyery Tamás Emlékdíjra",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Testnevelési és Küzdősportok Tanszék munkatársai",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgyi követelmények",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgy pótlása",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "nyeki",
+  "nev": "Nyéki Imre Uszoda",
+  "kerulet": "XI.",
+  "kategoria": "akcio",
+  "oldal": "Híreink",
+  "url": "https://sport.ujbuda.hu/Hireink",
+  "uj_sorok": [
+   "Galéria: Tovább hódít az utcai kosárlabda teremben is - ilyen volt a X. Újbuda Streetball Fesztivál"
+  ],
+  "torolt_sorok": [
+   "16 éremmel tértek haza az újbudai Zen Power versenyzői az Eagles Cup-ról"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Órarend",
+  "url": "https://tuskecsarnok.hu/fitness/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Foglalkozások",
+  "url": "https://tuskecsarnok.hu/fitness/foglalkozasok/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "sport11",
+  "nev": "Sport11",
+  "kerulet": "XI.",
+  "kategoria": "akcio",
+  "oldal": "Híreink",
+  "url": "https://sport.ujbuda.hu/Hireink",
+  "uj_sorok": [
+   "Galéria: Tovább hódít az utcai kosárlabda teremben is - ilyen volt a X. Újbuda Streetball Fesztivál"
+  ],
+  "torolt_sorok": [
+   "16 éremmel tértek haza az újbudai Zen Power versenyzői az Eagles Cup-ról"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://paskalfurdo.hu/",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [
+   "Budapest Spas kiegészítők",
+   "A fürdőzés szerelmeseinek."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Ajánlataink",
+  "url": "https://paskalfurdo.hu/ajanlataink",
+  "uj_sorok": [
+   "Ajándékozz egészséget!",
+   "Ajándékkártya és utalvány"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Budapest Spas Pestemál",
+  "url": "https://paskalfurdo.hu/ajanlataink/budapest-spas-pestemal",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Budapest Spas kiegészítők",
+  "url": "https://paskalfurdo.hu/ajanlataink/budapest-spas-kiegeszitok",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Kolopi iszap",
+  "url": "https://paskalfurdo.hu/ajanlataink/budapest-spas-kolopi-iszap",
+  "uj_sorok": [
+   "Ajándékozz egészséget!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Átvettük a legeredményesebb egyesületnek járó díjat",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat",
+  "uj_sorok": [
+   "Találatok: 2607",
+   "Találatok: 2607",
+   "Találatok: 2607"
+  ],
+  "torolt_sorok": [
+   "Találatok: 2599",
+   "Találatok: 2599",
+   "Találatok: 2599"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Díjat kapott a BVSC",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc",
+  "uj_sorok": [
+   "Találatok: 3149",
+   "Találatok: 3149",
+   "Találatok: 3149"
+  ],
+  "torolt_sorok": [
+   "Találatok: 3141",
+   "Találatok: 3141",
+   "Találatok: 3141"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "ujlak",
+  "nev": "Újlak utcai Uszoda",
+  "kerulet": "XVII.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.ujlakuszoda.hu/",
+  "uj_sorok": [
+   "Karácsonyi bérlet akció",
+   "Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez"
+  ],
+  "torolt_sorok": [
+   "Gyermek tábor",
+   "Csütörtökönként a táborozóké a strand"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "ujlak",
+  "nev": "Újlak utcai Uszoda",
+  "kerulet": "XVII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Karácsonyi bérlet akció Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez",
+  "url": "https://www.ujlakuszoda.hu/hirek/karacsonyi-berlet-akcio",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "kastelydomb",
+  "nev": "Kastélydombi Uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "vilmosendre",
+  "nev": "Vilmos Endre Sportcentrum uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "nyitvatartas",
+  "oldal": "Nyitóoldal",
+  "url": "https://varosgazda18.hu/vilmos-endre-sportcentrum/",
+  "uj_sorok": [
+   "Tájékoztatjuk Önöket, hogy a Vilmos Endre (Malév) Uszoda az alábbi időpontokban:",
+   "2026 december 12. / szombat / 16:00-19:00 óra között",
+   "2026 december 18. / péntek / 18:00-20:00 óra között",
+   "zártkörű rendezvény miatt a lakosság részére",
+   "ZÁRVA",
+   "tart.",
+   "Megértésüket köszönjük!"
+  ],
+  "torolt_sorok": [
+   "Tájékoztatjuk Önöket, hogy 2026 október 23 / péntek/ és 2026 november 1 / vasárnap / a",
+   "Malév uszoda",
+   "06:00-19:00 óráig ünnepi nyitvatartás szerint üzemel.",
+   "Kastélydombi uszoda",
+   "ezeken a napokon ZÁRVA tart.",
+   "Park uszoda",
+   "karbantartás miatt ZÁRVA."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "vilmosendre",
+  "nev": "Vilmos Endre Sportcentrum uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "park_uszoda",
+  "nev": "Park Uszoda (Városház u. 40.)",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "nyitvatartas",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.pesterzsebetiuszoda.hu/",
+  "uj_sorok": [
+   "TISZTELT VENDÉGEINK! 2026.12.13-án vasárnap úszóverseny lesz. Az uszoda a verseny ideje alatt zárva tart, a versenyt követően 15.00-18.00-ig nyitva lesz a közönség részére.",
+   "2026.12.07.",
+   "2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30.",
+   "2026.12.07."
+  ],
+  "torolt_sorok": [
+   "A tavaszi szünetben a tanmedencét korlátozás nélkül lehet használni. 2026.04.03. PÉNTEK – 6.00-19.00 2026.04.04. SZOMBAT -6.00-18.00 2026.04.05. VASÁRNAP – ZÁRVA 2026.04.06. HÉTFŐ – ZÁRVA",
+   "2026.03.26.",
+   "Tisztelt Vendégeink! 2026.03.28-án szombaton 13.00 órától vízilabda bajnoki forduló lesz.Az uszoda 12.00 óráig van nyitva.A medenceteret 11.45-ig kell elhagyni.",
+   "2026.02.18."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "akcio",
+  "oldal": "Hírek",
+  "url": "https://pesterzsebetiuszoda.hu",
+  "uj_sorok": [
+   "TISZTELT VENDÉGEINK! 2026.12.13-án vasárnap úszóverseny lesz. Az uszoda a verseny ideje alatt zárva tart, a versenyt követően 15.00-18.00-ig nyitva lesz a közönség részére.",
+   "2026.12.07.",
+   "2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30.",
+   "2026.12.07."
+  ],
+  "torolt_sorok": [
+   "A tavaszi szünetben a tanmedencét korlátozás nélkül lehet használni. 2026.04.03. PÉNTEK – 6.00-19.00 2026.04.04. SZOMBAT -6.00-18.00 2026.04.05. VASÁRNAP – ZÁRVA 2026.04.06. HÉTFŐ – ZÁRVA",
+   "2026.03.26.",
+   "Tisztelt Vendégeink! 2026.03.28-án szombaton 13.00 órától vízilabda bajnoki forduló lesz.Az uszoda 12.00 óráig van nyitva.A medenceteret 11.45-ig kell elhagyni.",
+   "2026.02.18."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "uj_oldal",
+  "oldal": "https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/",
+  "url": "https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Nyitvatartás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-08",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://stilianos.hu/",
+  "uj_sorok": [
+   "Győr",
+   "Budapest XVI. kerület",
+   "Biatorbágy"
+  ],
+  "torolt_sorok": [
+   "Ecser",
+   "Tura",
+   "Budapest III. ker., Táborhegy"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ }
+]
