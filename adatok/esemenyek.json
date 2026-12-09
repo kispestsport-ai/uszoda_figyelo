@@ -661,5 +661,458 @@
   ],
   "uj_arak": [],
   "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "lukacs",
+  "nev": "Lukács Gyógyfürdő és Uszoda",
+  "kerulet": "II.",
+  "kategoria": "ar",
+  "oldal": "Árak",
+  "url": "https://www.lukacsfurdo.hu/arak-2026",
+  "uj_sorok": [
+   "HOZZÁJÁRULÓ NYILATKOZAT a bérletvásárló személyes adatainak kezeléséhez"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "gyarmati",
+  "nev": "Gyarmati Dezső Uszoda",
+  "kerulet": "II.",
+  "kategoria": "nyitvatartas",
+  "oldal": "Nyitóoldal",
+  "url": "https://gydu.hu/",
+  "uj_sorok": [
+   "Kedves Vendégeink!",
+   "A Gyarmati Dezső Uszodában 2026. december 19. és 2027. január 1. között átfogó, a teljes létesítményt érintő karbantartási munkálatokat végzünk, ezért uszodánk ezen időszak alatt zárva tart. A munkálatok során elvégezzük az uszoda gépészeti és műszaki berendezéseinek, többek között a szivattyúk, kazánok, vegyszeradagoló rendszerek és csőhálózatok szükséges ellenőrzését, karbantartását és javítását, annak érdekében, hogy a következő évben is biztonságos, zavartalan és magas színvonalú szolgáltatást biztosíthassunk Vendégeink számára.",
+   "Köszönjük megértésüket és türelmüket!"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "vasas",
+  "nev": "Vasas uszoda",
+  "kerulet": "II.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://pasaretsport.hu/",
+  "uj_sorok": [
+   "kedd"
+  ],
+  "torolt_sorok": [
+   "csütörtök"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "akcio",
+  "oldal": "Hírek",
+  "url": "https://tve1887.hu/hirek/",
+  "uj_sorok": [
+   "Utánpótlás labdarúgó körkép: emlékezetes fordítással zárták az őszt U16-osaink",
+   "Szoros kupamérkőzéssel indult az elmúlt hét: U17-es csapatunk december 1-jén a kiemelt bajnokság listavezetőjét, a DVTK-t fogadta, és egygólos vereséggel...",
+   "2026. december 08., 14:52",
+   "Vízilabda utánpótlás körkép – hétgólos győzelem az ELTE-BEAC ellen",
+   "18–11-re legyőztük az ELTE-BEAC-ot a Budapesti Gyarmati Dezső Felnőtt Férfi Bajnokság kilencedik fordulójában. A december 6-án, a TVE uszodában rendezett...",
+   "2026. december 08., 11:43"
+  ],
+  "torolt_sorok": [
+   "U19-es és U14-es csapatunk egyaránt négy góllal nyert, U17-eseink pedig három találattal múlták felül a Szolnokot. Második csapatunk emberhátrányban szerzett...",
+   "Régi rivális otthonában javítanánk: vasárnap az ESMTK-val játszunk",
+   "2026. november 04., 10:04",
+   "Négy másodperccel a vége előtt kapott góllal szenvedett 10–9-es vereséget juniorcsapatunk a MAFC ellen a budapesti felnőttbajnokság B csoportjának nyolcadik...",
+   "Vízilabda utánpótlás körkép – juniorgyőzelem és két fájó vereség",
+   "2026. november 11., 11:01"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Heti program",
+  "url": "https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_07_-2.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Öltözői házirend",
+  "url": "https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Pályázati felhívás Megyery Tamás Emlékdíjra",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Testnevelési és Küzdősportok Tanszék munkatársai",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgyi követelmények",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgy pótlása",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nyeki",
+  "nev": "Nyéki Imre Uszoda",
+  "kerulet": "XI.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://sport.ujbuda.hu/letesitmenyek/nyekiimreuszoda",
+  "uj_sorok": [
+   "----------",
+   "Korábbi zárás vasárnap!",
+   "Tájékoztatjuk kedves vendégeinket, hogy",
+   "2026. december 13-án, vasárnap vízilabda-mérkőzés miatt a Nyéki Imre Uszoda 15:30-kor bezár.",
+   "Köszönjük megértésüket!",
+   "----------"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Órarend",
+  "url": "https://tuskecsarnok.hu/fitness/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Foglalkozások",
+  "url": "https://tuskecsarnok.hu/fitness/foglalkozasok/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "gazdagret",
+  "nev": "Gazdagréti Tanuszoda",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Ár-és díjszabás",
+  "url": "https://nsu.hu/wp-content/uploads/2026/12/26.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "nover",
+  "nev": "Nővér utcai tanuszoda",
+  "kerulet": "XIII.",
+  "kategoria": "szolgaltatas",
+  "oldal": "programnaptár",
+  "url": "https://sport13.hu/programnaptar",
+  "uj_sorok": [
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "radnoti",
+  "nev": "Radnóti utcai tanuszoda",
+  "kerulet": "XIII.",
+  "kategoria": "szolgaltatas",
+  "oldal": "programnaptár",
+  "url": "https://sport13.hu/programnaptar",
+  "uj_sorok": [
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15",
+   "18:15"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://bvsc.hu/",
+  "uj_sorok": [
+   "K1-MMA",
+   "Eredményes őszt zárt K1-MMA szakosztályunk",
+   "dec. 08, 2026",
+   "K1-MMA",
+   "Eredményes őszt zárt K1-MMA szakosztályunk",
+   "dec. 08, 2026",
+   "Műfüves foci pálya beosztás"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Átvettük a legeredményesebb egyesületnek járó díjat",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat",
+  "uj_sorok": [
+   "Találatok: 2613",
+   "Találatok: 2613",
+   "Találatok: 2613"
+  ],
+  "torolt_sorok": [
+   "Találatok: 2607",
+   "Találatok: 2607",
+   "Találatok: 2607"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Díjat kapott a BVSC",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc",
+  "uj_sorok": [
+   "Találatok: 3157",
+   "Találatok: 3157",
+   "Találatok: 3157"
+  ],
+  "torolt_sorok": [
+   "Találatok: 3149",
+   "Találatok: 3149",
+   "Találatok: 3149"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Híreink",
+  "url": "https://bvsc.hu/hireink",
+  "uj_sorok": [
+   "K1-MMA",
+   "2026. december 08.",
+   "Eredményes őszt zárt K1-MMA szakosztályunk",
+   "Mozgalmas és eredményekben gazdag őszi időszakon van túl a BVSC K1-MMA szakosztálya. A zuglói versenyzők három jelentős nemzetközi és hazai megméretésen is tatamira léptek és számos dobogós helyezéssel, valamint bajnoki címmel öregbítették klubunk hírnevét. Az European Fight Games VI. és az XX. Eger-kupa után az UWSKF Sport Kempo-világbajnokságon is remekeltek sportolóink. Verebes Miklós edzővel értékeltük az őszi versenyeket.",
+   "K1-MMA",
+   "2026. december 08."
+  ],
+  "torolt_sorok": [
+   "Nem tudtuk megszorongatni a címvédőt",
+   "Bár az első negyed még szorosan alakult, aztán a Ferencváros meglépett és magabiztosan nyerte meg a női vízilabda OB I 9. fordulójának fővárosi rangadóját a BVSC-Manna ABC ellen. A lányok egy percig nem adták fel és az utolsó negyedet megnyerték riválisuk ellen.",
+   "2026. november 25."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "ujlak",
+  "nev": "Újlak utcai Uszoda",
+  "kerulet": "XVII.",
+  "kategoria": "akcio",
+  "oldal": "Hírek",
+  "url": "https://www.ujlakuszoda.hu/hirek",
+  "uj_sorok": [
+   "Karácsonyi bérlet akció",
+   "Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "kastelydomb",
+  "nev": "Kastélydombi Uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "vilmosendre",
+  "nev": "Vilmos Endre Sportcentrum uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "park_uszoda",
+  "nev": "Park Uszoda (Városház u. 40.)",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://stilianos.hu/",
+  "uj_sorok": [
+   "Erdőkertes",
+   "Debrecen"
+  ],
+  "torolt_sorok": [
+   "Budapest XVI. kerület",
+   "Biatorbágy"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-09",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "uj_oldal",
+  "oldal": "Vízhez szoktatás képességfejlesztés | 1-3 év |",
+  "url": "https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
  }
 ]

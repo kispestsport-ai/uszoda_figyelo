@@ -1,8 +1,63 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-08 07:22. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-09 08:01. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-09
+
+- **[Ár] Lukács Gyógyfürdő és Uszoda** (II.): [Árak](https://www.lukacsfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ HOZZÁJÁRULÓ NYILATKOZAT a bérletvásárló személyes adatainak kezeléséhez</details>
+- **[Nyitvatartás] Gyarmati Dezső Uszoda** (II.): [Nyitóoldal](https://gydu.hu/)
+  <details><summary>Részletek</summary>+ Kedves Vendégeink!<br>+ A Gyarmati Dezső Uszodában 2026. december 19. és 2027. január 1. között átfogó, a teljes létesítményt érintő karbantartási munkálatokat végzünk, ezért uszodánk ezen időszak alatt zárva tart. A munkálatok során elvégezzük az uszoda gépészeti és műszaki berendezéseinek, többek között a szivattyúk, kazánok, vegyszeradagoló rendszerek és csőhálózatok szükséges ellenőrzését, karbantartását és javítását, annak érdekében, hogy a következő évben is biztonságos, zavartalan és magas színvonalú szolgáltatást biztosíthassunk Vendégeink számára.<br>+ Köszönjük megértésüket és türelmüket!</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ kedd<br>- csütörtök</details>
+- **[Akció, hír] TVE Sportuszoda** (III.): [Hírek](https://tve1887.hu/hirek/)
+  <details><summary>Részletek</summary>+ Utánpótlás labdarúgó körkép: emlékezetes fordítással zárták az őszt U16-osaink<br>+ Szoros kupamérkőzéssel indult az elmúlt hét: U17-es csapatunk december 1-jén a kiemelt bajnokság listavezetőjét, a DVTK-t fogadta, és egygólos vereséggel...<br>+ 2026. december 08., 14:52<br>+ Vízilabda utánpótlás körkép – hétgólos győzelem az ELTE-BEAC ellen<br>+ 18–11-re legyőztük az ELTE-BEAC-ot a Budapesti Gyarmati Dezső Felnőtt Férfi Bajnokság kilencedik fordulójában. A december 6-án, a TVE uszodában rendezett...<br>+ 2026. december 08., 11:43<br>- U19-es és U14-es csapatunk egyaránt négy góllal nyert, U17-eseink pedig három találattal múlták felül a Szolnokot. Második csapatunk emberhátrányban szerzett...<br>- Régi rivális otthonában javítanánk: vasárnap az ESMTK-val játszunk<br>- 2026. november 04., 10:04<br>- Négy másodperccel a vége előtt kapott góllal szenvedett 10–9-es vereséget juniorcsapatunk a MAFC ellen a budapesti felnőttbajnokság B csoportjának nyolcadik...<br>- Vízilabda utánpótlás körkép – juniorgyőzelem és két fájó vereség<br>- 2026. november 11., 11:01</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_07_-2.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Nyéki Imre Uszoda** (XI.): [Nyitóoldal](https://sport.ujbuda.hu/letesitmenyek/nyekiimreuszoda)
+  <details><summary>Részletek</summary>+ ----------<br>+ Korábbi zárás vasárnap!<br>+ Tájékoztatjuk kedves vendégeinket, hogy<br>+ 2026. december 13-án, vasárnap vízilabda-mérkőzés miatt a Nyéki Imre Uszoda 15:30-kor bezár.<br>+ Köszönjük megértésüket!<br>+ ----------</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Gazdagréti Tanuszoda** (XI.): [Ár-és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/26.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Szolgáltatás] Nővér utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15</details>
+- **[Szolgáltatás] Radnóti utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15<br>+ 18:15</details>
+- **[Egyéb változás] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ K1-MMA<br>+ Eredményes őszt zárt K1-MMA szakosztályunk<br>+ dec. 08, 2026<br>+ K1-MMA<br>+ Eredményes őszt zárt K1-MMA szakosztályunk<br>+ dec. 08, 2026<br>+ Műfüves foci pálya beosztás</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2613<br>+ Találatok: 2613<br>+ Találatok: 2613<br>- Találatok: 2607<br>- Találatok: 2607<br>- Találatok: 2607</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3157<br>+ Találatok: 3157<br>+ Találatok: 3157<br>- Találatok: 3149<br>- Találatok: 3149<br>- Találatok: 3149</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Híreink](https://bvsc.hu/hireink)
+  <details><summary>Részletek</summary>+ K1-MMA<br>+ 2026. december 08.<br>+ Eredményes őszt zárt K1-MMA szakosztályunk<br>+ Mozgalmas és eredményekben gazdag őszi időszakon van túl a BVSC K1-MMA szakosztálya. A zuglói versenyzők három jelentős nemzetközi és hazai megméretésen is tatamira léptek és számos dobogós helyezéssel, valamint bajnoki címmel öregbítették klubunk hírnevét. Az European Fight Games VI. és az XX. Eger-kupa után az UWSKF Sport Kempo-világbajnokságon is remekeltek sportolóink. Verebes Miklós edzővel értékeltük az őszi versenyeket.<br>+ K1-MMA<br>+ 2026. december 08.<br>- Nem tudtuk megszorongatni a címvédőt<br>- Bár az első negyed még szorosan alakult, aztán a Ferencváros meglépett és magabiztosan nyerte meg a női vízilabda OB I 9. fordulójának fővárosi rangadóját a BVSC-Manna ABC ellen. A lányok egy percig nem adták fel és az utolsó negyedet megnyerték riválisuk ellen.<br>- 2026. november 25.</details>
+- **[Akció, hír] Újlak utcai Uszoda** (XVII.): [Hírek](https://www.ujlakuszoda.hu/hirek)
+  <details><summary>Részletek</summary>+ Karácsonyi bérlet akció<br>+ Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Erdőkertes<br>+ Debrecen<br>- Budapest XVI. kerület<br>- Biatorbágy</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-08
 

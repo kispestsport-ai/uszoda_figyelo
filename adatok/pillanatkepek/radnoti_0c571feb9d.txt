@@ -13,9 +13,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -24,18 +21,21 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 13:00
 XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes
@@ -104,9 +104,6 @@ ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -116,6 +113,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -126,21 +129,15 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
@@ -201,6 +198,9 @@ ASK – füves pálya
 18:30
 ATTE Floorball edzés
 ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
 11:00
 Nyugdíjas torna
@@ -212,9 +212,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -223,18 +220,21 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 15:00
 RUS RG edzés
@@ -300,9 +300,6 @@ ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -312,6 +309,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -322,21 +325,15 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
@@ -391,6 +388,9 @@ ASK – füves pálya
 18:30
 ATTE Floorball edzés
 ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
 11:00
 Nyugdíjas torna
@@ -402,9 +402,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -413,15 +410,18 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 15:00
 RUS RG edzés
@@ -475,15 +475,15 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+Eötvös SE labdarúgó edzés
+ASK – füves pálya
 16:30
 ASI kézilabda edzés
 ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -493,6 +493,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -503,33 +509,57 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
 Szombat
 Vasárnap
 Hétfő
+15:00
+RUS RG edzés
+ASK – B csarnok
+15:45
+Freestyle Dance Factory
+Újpalotai úti Sporttelep
+16:00
+ASI Kézilabda edzés
+ASK – A csarnok
 16:30
 Eötvös labdarúgó edzés
 ASK – műfüves pálya
+16:30
+ASI kézilabda edzés
+ASK – B csarnok
+17:30
+Max Aerobik
+Újpalotai úti Sporttelep
+18:00
+BHSE labdarúgó edzés
+ASK – műfüves pálya
+18:30
+ATTE Floorball edzés
+ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 Szerda
 Csütörtök
+12:00
+Nyugdíjas torna
+ASK – B csarnok
 Péntek
 Szombat
 Vasárnap
@@ -548,9 +578,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -559,18 +586,21 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 13:00
 XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes
@@ -639,9 +669,6 @@ ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -651,6 +678,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -661,21 +694,15 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
@@ -736,6 +763,9 @@ ASK – füves pálya
 18:30
 ATTE Floorball edzés
 ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
 11:00
 Nyugdíjas torna
@@ -747,9 +777,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -758,18 +785,21 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 15:00
 RUS RG edzés
@@ -835,9 +865,6 @@ ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -847,6 +874,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -857,21 +890,15 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
@@ -926,6 +953,9 @@ ASK – füves pálya
 18:30
 ATTE Floorball edzés
 ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
 11:00
 Nyugdíjas torna
@@ -937,9 +967,6 @@ ASK – A csarnok
 RUS RG edzés
 ASK – B csarnok
 15:00
-ASI kézilabda edzés
-ASK – B csarnok
-15:00
 RÉV SC Kézilabda edzés
 ASK – A csarnok
 16:00
@@ -948,15 +975,18 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
+18:15
+Salsation - Táncos Fitnesz óra
+Újpalotai úti Sporttelep
 18:30
 Alakreform Rubint Rékával
 ASK
 19:00
 Budapest Wolves amerikai futball edzés
 ASK – műfüves pálya
-19:00
-Salsation - Táncos Fitnesz óra
-Újpalotai úti Sporttelep
 Szerda
 15:00
 RUS RG edzés
@@ -1010,15 +1040,15 @@ ASK – műfüves pálya
 16:00
 ASI Kézilabda edzés
 ASK – A csarnok
+16:00
+Eötvös SE labdarúgó edzés
+ASK – füves pálya
 16:30
 ASI kézilabda edzés
 ASK – B csarnok
 17:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-18:00
-Piloxing Renivel
-Újpalotai úti Sporttelep
 19:00
 Óbudai Ultimate frizbi edzés
 ASK – műfüves pálya
@@ -1028,6 +1058,12 @@ ASK – A csarnok
 19:00
 Budapest Wolves Flag foci edzés
 ASK – füves pálya
+19:00
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
+19:00
+Piloxing Renivel
+Újpalotai úti Sporttelep
 19:30
 Rubeola Futsal edzés
 ASK – B csarnok
@@ -1038,33 +1074,57 @@ Péntek
 15:00
 RUS RG edzés
 ASK – B csarnok
+15:00
+ASI Kézilabda edzés
+ASK – A csarnok
 15:30
 ASI Labdarúgás
 ASK – műfüves pálya
-15:30
-ASI Kézilabda edzés
-ASK – A csarnok
 16:30
 Budapesti Honvéd labdarúgó edzés
 ASK – füves pálya
-17:00
-ASI kézilabda edzés
-ASK – B csarnok
-18:30
-Budapest Wolves amerikai futball edzés
-ASK – műfüves pálya
 19:00
 UTE Futsal edzés
 ASK – B csarnok
 Szombat
 Vasárnap
 Hétfő
+15:00
+RUS RG edzés
+ASK – B csarnok
+15:45
+Freestyle Dance Factory
+Újpalotai úti Sporttelep
+16:00
+ASI Kézilabda edzés
+ASK – A csarnok
 16:30
 Eötvös labdarúgó edzés
 ASK – műfüves pálya
+16:30
+ASI kézilabda edzés
+ASK – B csarnok
+17:30
+Max Aerobik
+Újpalotai úti Sporttelep
+18:00
+BHSE labdarúgó edzés
+ASK – műfüves pálya
+18:30
+ATTE Floorball edzés
+ASK – A csarnok
+19:30
+Budapest Wolves amerikai futball edzés
+ASK – műfüves pálya
 Kedd
+16:00
+ASI kézilabda edzés
+ASK – B csarnok
 Szerda
 Csütörtök
+12:00
+Nyugdíjas torna
+ASK – B csarnok
 Péntek
 Szombat
 Vasárnap
