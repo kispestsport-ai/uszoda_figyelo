@@ -1,72 +1,72 @@
 # Források állapota
 
-Utolsó futás: 2026-12-09 08:01
+Utolsó futás: 2026-12-10 08:08
 
 | Létesítmény | Kerület | Honlap | Figyelt oldalak | Utolsó sikeres letöltés | Hiba |
 |---|---|---|---|---|---|
-| BGYH Zrt. (12 fürdő közös honlapja) |  | [link](https://www.budapestgyogyfurdoi.hu/) | 7 | 2026-12-09 07:50 |  |
-| Rudas Gyógyfürdő és Uszoda | I. | [link](https://www.rudasfurdo.hu/) | 7 | 2026-12-09 07:50 |  |
-| Lukács Gyógyfürdő és Uszoda | II. | [link](https://www.lukacsfurdo.hu/) | 7 | 2026-12-09 07:51 |  |
-| Király Gyógyfürdő | II. | [link](https://www.kiralyfurdo.hu/) | 3 | 2026-12-09 07:51 |  |
+| BGYH Zrt. (12 fürdő közös honlapja) |  | [link](https://www.budapestgyogyfurdoi.hu/) | 7 | 2026-12-10 07:56 |  |
+| Rudas Gyógyfürdő és Uszoda | I. | [link](https://www.rudasfurdo.hu/) | 7 | 2026-12-10 07:56 |  |
+| Lukács Gyógyfürdő és Uszoda | II. | [link](https://www.lukacsfurdo.hu/) | 7 | 2026-12-10 07:56 |  |
+| Király Gyógyfürdő | II. | [link](https://www.kiralyfurdo.hu/) | 3 | 2026-12-10 07:56 |  |
 | Veli Bej Fürdő | II. | [link](https://www.velibej.hu/) | 0 |  | Nyitóoldal nem érhető el: ConnectTimeout: HTTPSConnectionPool(host='www.velibej.hu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<H |
-| Császár-Komjádi Béla Sportuszoda | II. | [link](https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 6 | 2026-12-09 07:52 |  |
-| Gyarmati Dezső Uszoda | II. | [link](https://gydu.hu/) | 4 | 2026-12-09 07:52 |  |
-| Vasas uszoda | II. | [link](https://pasaretsport.hu/) | 7 | 2026-12-09 07:52 |  |
+| Császár-Komjádi Béla Sportuszoda | II. | [link](https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 6 | 2026-12-10 07:57 |  |
+| Gyarmati Dezső Uszoda | II. | [link](https://gydu.hu/) | 4 | 2026-12-10 07:57 |  |
+| Vasas uszoda | II. | [link](https://pasaretsport.hu/) | 7 | 2026-12-10 07:58 |  |
 | Külkereskedelmi Sport- és Szabadidőpark | II. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Csillaghegyi Strand- és Élményfürdő | III. | [link](https://csillaghegyifurdo.hu/) | 7 | 2026-12-09 07:52 |  |
-| Római Strandfürdő | III. | [link](https://romaistrand.hu/) | 7 | 2026-12-09 07:52 |  |
-| Pünkösdfürdői Strand | III. | [link](https://punkosdfurdo.hu/) | 7 | 2026-12-09 07:53 |  |
+| Csillaghegyi Strand- és Élményfürdő | III. | [link](https://csillaghegyifurdo.hu/) | 7 | 2026-12-10 07:58 |  |
+| Római Strandfürdő | III. | [link](https://romaistrand.hu/) | 7 | 2026-12-10 07:58 |  |
+| Pünkösdfürdői Strand | III. | [link](https://punkosdfurdo.hu/) | 7 | 2026-12-10 07:58 |  |
 | Szérűskert tanuszoda | III. | nincs megadva | 0 |  | Nincs megadva honlap |
-| TVE Sportuszoda | III. | [link](https://tve1887.hu/uszoda/) | 5 | 2026-12-09 07:53 | Öltözői házirend: HTTPError; Jelentkezési lap egyesületi tagok részére: ConnectionError |
-| Aquaworld Resort Budapest | IV. | [link](https://www.aquaworldresort.hu/) | 7 | 2026-12-09 07:53 |  |
+| TVE Sportuszoda | III. | [link](https://tve1887.hu/uszoda/) | 5 | 2026-12-10 07:59 | Heti program: ConnectionError; Öltözői házirend: HTTPError |
+| Aquaworld Resort Budapest | IV. | [link](https://www.aquaworldresort.hu/) | 7 | 2026-12-10 07:59 |  |
 | Halassy Olivér Uszoda | IV. | [link](https://haloujpest.hu/) | 0 |  | Nyitóoldal nem érhető el: HTTPError: 403 Client Error: Forbidden for url: https://haloujpest.hu/ |
-| V.30 Belvárosi Sportközpont | V. | [link](https://v30sportkozpont.hu/) | 7 | 2026-12-09 07:54 |  |
-| NKE Uszoda (Ludovika) | VIII. | [link](https://sportosegyetem.uni-nke.hu/letesitmenyek/uszoda) | 1 | 2026-12-09 07:54 | Pályázati felhívás Megyery Tamás Emlékdíjra: HTTPError; Testnevelési és Küzdősportok Tanszék munkatársai: HTTPError; Tantárgyi követelmények: HTTPError; Tantárgy pótlása: HTTPError |
-| Dandár Gyógyfürdő | IX. | [link](https://dandarfurdo.hu/) | 7 | 2026-12-09 07:54 |  |
+| V.30 Belvárosi Sportközpont | V. | [link](https://v30sportkozpont.hu/) | 7 | 2026-12-10 07:59 |  |
+| NKE Uszoda (Ludovika) | VIII. | [link](https://sportosegyetem.uni-nke.hu/letesitmenyek/uszoda) | 1 | 2026-12-10 07:59 | Pályázati felhívás Megyery Tamás Emlékdíjra: HTTPError; Testnevelési és Küzdősportok Tanszék munkatársai: HTTPError; Tantárgyi követelmények: HTTPError; Tantárgy pótlása: HTTPError |
+| Dandár Gyógyfürdő | IX. | [link](https://dandarfurdo.hu/) | 7 | 2026-12-10 08:00 |  |
 | LoBoGó Tanuszoda | IX. | [link](https://lobogotanuszoda.hu/) | 0 |  | Nyitóoldal nem érhető el: SSLError: HTTPSConnectionPool(host='lobogotanuszoda.hu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVe |
 | Újhegyi Strandfürdő | X. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Újhegyi Uszoda | X. | [link](https://kobanyasport.hu/ujhegyi-uszoda-es-strandfurdo/) | 3 | 2026-12-09 07:54 |  |
-| Kőér utcai uszoda | X. | [link](https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 6 | 2026-12-09 07:55 |  |
+| Újhegyi Uszoda | X. | [link](https://kobanyasport.hu/ujhegyi-uszoda-es-strandfurdo/) | 3 | 2026-12-10 08:00 |  |
+| Kőér utcai uszoda | X. | [link](https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 6 | 2026-12-10 08:00 |  |
 | Úszócsarnok (Kőbánya) | X. | nincs megadva | 0 |  | Nincs megadva honlap |
 | Hős utcai uszoda | X. | nincs megadva | 0 |  | Nincs megadva honlap |
 | Richter uszoda | X. | nincs megadva | 0 |  |  |
-| Gellért Gyógyfürdő és Uszoda | XI. | [link](https://www.gellertfurdo.hu/) | 4 | 2026-12-09 07:55 |  |
+| Gellért Gyógyfürdő és Uszoda | XI. | [link](https://www.gellertfurdo.hu/) | 4 | 2026-12-10 08:00 |  |
 | Duna-fürdő (Árasztó-part) | XI. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Nyéki Imre Uszoda | XI. | [link](https://sport.ujbuda.hu/letesitmenyek/nyekiimreuszoda) | 3 | 2026-12-09 07:55 |  |
-| Tüskecsarnok uszodakomplexum | XI. | [link](https://tuskecsarnok.hu/sportuszoda/) | 5 | 2026-12-09 07:55 | Órarend: HTTPError; Foglalkozások: HTTPError |
-| Gazdagréti Tanuszoda | XI. | [link](https://nsu.hu/letesitmeny/gazdagreti-tanuszoda/) | 7 | 2026-12-09 07:55 |  |
-| Sport11 | XI. | [link](https://sport.ujbuda.hu/letesitmenyek/Sport11) | 3 | 2026-12-09 07:55 |  |
-| MOM Sport | XII. | [link](https://www.momsport.hu/) | 7 | 2026-12-09 07:56 |  |
-| Hegyvidéki Sport Uszoda | XII. | [link](https://hegyvideksport.hu/) | 7 | 2026-12-09 07:56 |  |
+| Nyéki Imre Uszoda | XI. | [link](https://sport.ujbuda.hu/letesitmenyek/nyekiimreuszoda) | 3 | 2026-12-10 08:01 |  |
+| Tüskecsarnok uszodakomplexum | XI. | [link](https://tuskecsarnok.hu/sportuszoda/) | 5 | 2026-12-10 08:01 | Órarend: HTTPError; Foglalkozások: HTTPError |
+| Gazdagréti Tanuszoda | XI. | [link](https://nsu.hu/letesitmeny/gazdagreti-tanuszoda/) | 7 | 2026-12-10 08:01 |  |
+| Sport11 | XI. | [link](https://sport.ujbuda.hu/letesitmenyek/Sport11) | 3 | 2026-12-10 08:01 |  |
+| MOM Sport | XII. | [link](https://www.momsport.hu/) | 7 | 2026-12-10 08:02 |  |
+| Hegyvidéki Sport Uszoda | XII. | [link](https://hegyvideksport.hu/) | 7 | 2026-12-10 08:02 |  |
 | Hóvirág Klub Uszoda | XII. | nincs megadva | 0 |  | Nincs megadva honlap |
 | OORI uszoda | XII. | nincs megadva | 0 |  |  |
 | Palatinus Strandfürdő | XIII. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Dagály Termálfürdő, Strandfürdő és Uszoda | XIII. | [link](https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-09 07:56 |  |
-| Hajós Alfréd Nemzeti Sportuszoda | XIII. | [link](https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-09 07:57 |  |
-| Duna Aréna | XIII. | [link](https://nsu.hu/letesitmeny/duna-arena-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-09 07:57 |  |
+| Dagály Termálfürdő, Strandfürdő és Uszoda | XIII. | [link](https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-10 08:02 |  |
+| Hajós Alfréd Nemzeti Sportuszoda | XIII. | [link](https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-10 08:03 |  |
+| Duna Aréna | XIII. | [link](https://nsu.hu/letesitmeny/duna-arena-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/) | 7 | 2026-12-10 08:03 |  |
 | Honvéd uszoda | XIII. | [link](https://honved.hu/uszas/) | 0 |  | Nyitóoldal nem érhető el: HTTPError: 403 Client Error: Forbidden for url: https://honved.hu/uszas/ |
-| E.ON Sporttelep | XIII. | [link](https://latorcasport.hu/eon-sporttelep.html) | 1 | 2026-12-09 07:57 |  |
-| Nővér utcai tanuszoda | XIII. | [link](https://sport13.hu/sites/nover-utcai-tanuszoda/) | 4 | 2026-12-09 07:57 |  |
-| Radnóti utcai tanuszoda | XIII. | [link](https://sport13.hu/sites/radnoti-utcai-tanuszoda/) | 4 | 2026-12-09 07:57 |  |
-| Széchenyi Gyógyfürdő és Uszoda | XIV. | [link](https://www.szechenyifurdo.hu/) | 7 | 2026-12-09 07:58 |  |
-| Paskál Gyógy- és Strandfürdő | XIV. | [link](https://paskalfurdo.hu/) | 7 | 2026-12-09 07:58 |  |
+| E.ON Sporttelep | XIII. | [link](https://latorcasport.hu/eon-sporttelep.html) | 1 | 2026-12-10 08:03 |  |
+| Nővér utcai tanuszoda | XIII. | [link](https://sport13.hu/sites/nover-utcai-tanuszoda/) | 4 | 2026-12-10 08:03 |  |
+| Radnóti utcai tanuszoda | XIII. | [link](https://sport13.hu/sites/radnoti-utcai-tanuszoda/) | 4 | 2026-12-10 08:04 |  |
+| Széchenyi Gyógyfürdő és Uszoda | XIV. | [link](https://www.szechenyifurdo.hu/) | 7 | 2026-12-10 08:04 |  |
+| Paskál Gyógy- és Strandfürdő | XIV. | [link](https://paskalfurdo.hu/) | 7 | 2026-12-10 08:04 |  |
 | Gerevich Aladár Nemzeti Sportcsarnok uszoda | XIV. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Laky Károly Sportuszoda (BVSC-Zugló) | XIV. | [link](https://bvsc.hu/) | 7 | 2026-12-09 07:58 |  |
+| Laky Károly Sportuszoda (BVSC-Zugló) | XIV. | [link](https://bvsc.hu/) | 7 | 2026-12-10 08:04 |  |
 | Tanuszoda (csak gyerekcsoportoknak) | XV. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Erzsébetligeti Strand | XVI. | [link](https://uszodak16.hu/erzsebetligeti-strand/) | 3 | 2026-12-09 07:58 |  |
-| Erzsébetligeti Rátonyi Gábor Uszoda | XVI. | [link](https://uszodak16.hu/) | 1 | 2026-12-09 07:58 |  |
-| Arany Alkony, Smile Úszóiskola | XVI. | [link](https://smileuszoiskola.hu/) | 7 | 2026-12-09 07:59 |  |
+| Erzsébetligeti Strand | XVI. | [link](https://uszodak16.hu/erzsebetligeti-strand/) | 3 | 2026-12-10 08:04 |  |
+| Erzsébetligeti Rátonyi Gábor Uszoda | XVI. | [link](https://uszodak16.hu/) | 1 | 2026-12-10 08:04 |  |
+| Arany Alkony, Smile Úszóiskola | XVI. | [link](https://smileuszoiskola.hu/) | 7 | 2026-12-10 08:05 |  |
 | Újlak utcai Strand | XVII. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Újlak utcai Uszoda | XVII. | [link](https://www.ujlakuszoda.hu/) | 7 | 2026-12-09 07:59 |  |
+| Újlak utcai Uszoda | XVII. | [link](https://www.ujlakuszoda.hu/) | 7 | 2026-12-10 08:05 |  |
 | Bókay Strandfürdő | XVIII. | nincs megadva | 0 |  | Nincs megadva honlap |
 | Bókay Uszoda | XVIII. | nincs megadva | 0 |  | Nincs megadva honlap |
-| Kastélydombi Uszoda | XVIII. | [link](https://varosgazda18.hu/kastelydombi-uszoda/) | 5 | 2026-12-09 07:59 | Úszásoktatás: HTTPError |
-| Vilmos Endre Sportcentrum uszoda | XVIII. | [link](https://varosgazda18.hu/vilmos-endre-sportcentrum/) | 5 | 2026-12-09 07:59 | Úszásoktatás: HTTPError |
-| Park Uszoda (Városház u. 40.) | XVIII. | [link](https://varosgazda18.hu/park-uszoda-es-strand/) | 5 | 2026-12-09 08:00 | Úszásoktatás: HTTPError |
-| Kispesti Uszoda (saját, összehasonlításhoz) | XIX. | [link](https://kispestiuszoda.hu/) | 7 | 2026-12-09 08:00 |  |
-| Pesterzsébeti Gyógy- és Strandfürdő | XX. | [link](https://pesterzsebetifurdo.hu/) | 7 | 2026-12-09 08:00 |  |
-| Pesterzsébeti Uszoda | XX. | [link](https://www.pesterzsebetiuszoda.hu/) | 4 | 2026-12-09 08:00 |  |
-| Csepeli Strandfürdő | XXI. | [link](https://csepelistrandfurdo.hu/) | 7 | 2026-12-09 08:01 |  |
-| Hajós Alfréd Tanuszoda | XXII. | [link](https://hofeherfoka.hu/) | 4 | 2026-12-09 08:01 |  |
-| Stilianos Tanuszoda (babaúszás) |  | [link](https://stilianos.hu/) | 6 | 2026-12-09 08:01 |  |
+| Kastélydombi Uszoda | XVIII. | [link](https://varosgazda18.hu/kastelydombi-uszoda/) | 5 | 2026-12-10 08:05 | Úszásoktatás: HTTPError |
+| Vilmos Endre Sportcentrum uszoda | XVIII. | [link](https://varosgazda18.hu/vilmos-endre-sportcentrum/) | 5 | 2026-12-10 08:06 | Úszásoktatás: HTTPError |
+| Park Uszoda (Városház u. 40.) | XVIII. | [link](https://varosgazda18.hu/park-uszoda-es-strand/) | 5 | 2026-12-10 08:06 | Úszásoktatás: HTTPError |
+| Kispesti Uszoda (saját, összehasonlításhoz) | XIX. | [link](https://kispestiuszoda.hu/) | 7 | 2026-12-10 08:06 |  |
+| Pesterzsébeti Gyógy- és Strandfürdő | XX. | [link](https://pesterzsebetifurdo.hu/) | 7 | 2026-12-10 08:06 |  |
+| Pesterzsébeti Uszoda | XX. | [link](https://www.pesterzsebetiuszoda.hu/) | 4 | 2026-12-10 08:07 |  |
+| Csepeli Strandfürdő | XXI. | [link](https://csepelistrandfurdo.hu/) | 7 | 2026-12-10 08:07 |  |
+| Hajós Alfréd Tanuszoda | XXII. | [link](https://hofeherfoka.hu/) | 4 | 2026-12-10 08:07 |  |
+| Stilianos Tanuszoda (babaúszás) |  | [link](https://stilianos.hu/) | 6 | 2026-12-10 08:08 |  |
 | Ferihegyi úti Tanuszoda | XVII. | nincs megadva | 0 |  | Nincs megadva honlap |

@@ -1114,5 +1114,654 @@
   "torolt_sorok": [],
   "uj_arak": [],
   "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "lukacs",
+  "nev": "Lukács Gyógyfürdő és Uszoda",
+  "kerulet": "II.",
+  "kategoria": "ar",
+  "oldal": "Árak",
+  "url": "https://www.lukacsfurdo.hu/arak-2026",
+  "uj_sorok": [
+   "Hozzájáruló nyilatkozat a bérletvásárló személyes adatainak kezeléséhez",
+   "Hozzájáruló nyilatkozat a bérletvásárló személyes adatainak kezeléséhez"
+  ],
+  "torolt_sorok": [
+   "HOZZÁJÁRULÓ NYILATKOZAT a bérletvásárló személyes adatainak kezeléséhez"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "vasas",
+  "nev": "Vasas uszoda",
+  "kerulet": "II.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://pasaretsport.hu/",
+  "uj_sorok": [
+   "szerda"
+  ],
+  "torolt_sorok": [
+   "péntek"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Öltözői házirend",
+  "url": "https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Jelentkezési lap egyesületi tagok részére",
+  "url": "https://tve1887.hu/wp-content/uploads/2026/03/Jelentkezesi-lap-Egyesuleti-Tagok-reszere_uszotabor_2026.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aquaworld",
+  "nev": "Aquaworld Resort Budapest",
+  "kerulet": "IV.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.aquaworldresort.hu/",
+  "uj_sorok": [
+   "75.735 HUF fő/éjszakától"
+  ],
+  "torolt_sorok": [
+   "53.400 HUF fő/éjszakától"
+  ],
+  "uj_arak": [
+   "75.735 HUF fő/éjszakától"
+  ],
+  "torolt_arak": [
+   "53.400 HUF fő/éjszakától"
+  ]
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Pályázati felhívás Megyery Tamás Emlékdíjra",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Testnevelési és Küzdősportok Tanszék munkatársai",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgyi követelmények",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgy pótlása",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Órarend",
+  "url": "https://tuskecsarnok.hu/fitness/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Foglalkozások",
+  "url": "https://tuskecsarnok.hu/fitness/foglalkozasok/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "paskal",
+  "nev": "Paskál Gyógy- és Strandfürdő",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Árak",
+  "url": "https://paskalfurdo.hu/arak-2026",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "A fürdő 2026. december 8-án 16 óráig tart nyitva."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://bvsc.hu/",
+  "uj_sorok": [
+   "Béres Gergely: \"Az ősz végére kovácsolódott össze igazán a csapat\"",
+   "dec. 09, 2026",
+   "Kós Hubert: Sok szép pillanat volt, de nyilván a 200 méter hát volt a legszebb",
+   "dec. 09, 2026",
+   "Béres Gergely: \"Az ősz végére kovácsolódott össze igazán a csapat\"",
+   "dec. 09, 2026",
+   "Kós Hubert: Sok szép pillanat volt, de nyilván a 200 méter hát volt a legszebb",
+   "dec. 09, 2026",
+   "Béres Gergely: \"Az ősz végére kovácsolódott össze igazán a csapat\"",
+   "dec. 09, 2026",
+   "Kós Hubert: Sok szép pillanat volt, de nyilván a 200 méter hát volt a legszebb",
+   "dec. 09, 2026"
+  ],
+  "torolt_sorok": [
+   "Kozármislenyben jön az év utolsó tétmérkőzése",
+   "nov. 27, 2026",
+   "Ugrai Panna: Örülök az eredményeknek, de már a hazai vb-re fókuszálunk",
+   "nov. 10, 2026"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Átvettük a legeredményesebb egyesületnek járó díjat",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat",
+  "uj_sorok": [
+   "Találatok: 2620",
+   "Találatok: 2620",
+   "Találatok: 2620"
+  ],
+  "torolt_sorok": [
+   "Találatok: 2613",
+   "Találatok: 2613",
+   "Találatok: 2613"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Díjat kapott a BVSC",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc",
+  "uj_sorok": [
+   "Találatok: 3165",
+   "Találatok: 3165",
+   "Találatok: 3165"
+  ],
+  "torolt_sorok": [
+   "Találatok: 3157",
+   "Találatok: 3157",
+   "Találatok: 3157"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "akcio",
+  "oldal": "Híreink",
+  "url": "https://bvsc.hu/hireink",
+  "uj_sorok": [
+   "2026. december 09.",
+   "Béres Gergely: \"Az ősz végére kovácsolódott össze igazán a csapat\"",
+   "A BVSC-Manna ABC női vízilabdacsapata számára is lezárult a 2026-os naptári év, ebből az alkalomból pedig az együttes vezetőedzőjével, Béres Gergellyel tekintünk vissza az őszi szereplésre. A hazai élvonalban a csapat a tabella negyedik helyéről várja a folytatást, kilenc mérkőzésből hatot sikerült megnyerni, a Ferencváros, az UVSE és a Dunaújváros elleni rangadókon azonban nem jött össze a pontszerzés, igaz utóbbi két ellenféllel idegenben játszottunk. Az együttes ebben a szezonban visszatért a nemzetközi porond legmagasabb polcára is, a Bajnokok Ligájában három találkozó után két győzelemmel a továbbjutást érő második helyen áll a Zugló, külön öröm, hogy a bajnoki vereség mellett, a BL-csoportunkban sikerült a fővárosi rivális Újpest fölé kerekedni. Ez az ősz a számok tükrében, lássuk Béres Gergely hogyan értékelt!",
+   "2026. december 09.",
+   "Kós Hubert: Sok szép pillanat volt, de nyilván a 200 méter hát volt a legszebb",
+   "Miután hazaért Pekingből, Kós Hubert villáminterjút adott még a repülőtéren stábunknak, amelyben kicsit értékelte a vb-t, de azt is elárulta, hogy az edzések vagy egy kis pihenés vár rá a közeljövőben. Továbbá kiderült, hogy ki főzi náluk a karácsonyi ünnepi ebédet idén!",
+   "2026. december 09."
+  ],
+  "torolt_sorok": [
+   "Hat éremmel zártuk az U17-es és U19-es ökölvívó magyar bajnokságot",
+   "Két magyar bajnoki címet és négy bronzérmet szereztek ökölvívóink a Bükön megrendezett U17-es és U19-es országos bajnokságon.",
+   "Ökölvívás",
+   "Álom maradt a negyeddöntő - búcsúztunk a Magyar Kupától",
+   "Női röplabdázóink ugyan az első szettben felülmúlták a Fatum Nyíregyháza együttesét, a jóval esélyesebb Extraligás csapat fordított és 3:1-re nyert a Magyar Kupa nyolcaddöntőjében. A szabolcsiak bejutottak a legjobb nyolc közé, Daróczi Gergely tanítványai pedig búcsúztak a sorozattól. Az összecsapás után liberónk, Kucsera Jázmin és vezetőedzőnk értékelt.",
+   "2026. november 26."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://smileuszoiskola.hu/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "akcio",
+  "oldal": "Friss hírek",
+  "url": "https://smileuszoiskola.hu/friss-hirek/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak.",
+   "Jelentkezz"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "szolgaltatas",
+  "oldal": "Babaúszás és lubickoló csoport",
+  "url": "https://smileuszoiskola.hu/babauszas-es-lubickolo-csoport/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "szolgaltatas",
+  "oldal": "Gyermek csoportos és magán úszásoktatás",
+  "url": "https://smileuszoiskola.hu/gyermek-csoportos-es-magan-uszasoktatas/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "szolgaltatas",
+  "oldal": "Felnőtt csoportos és magán úszásoktatás",
+  "url": "https://smileuszoiskola.hu/felnott-csoportos-es-magan-uszasoktatas/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "szolgaltatas",
+  "oldal": "Óvodai és iskolai úszásoktatás",
+  "url": "https://smileuszoiskola.hu/ovodai-es-iskolai-uszasoktatas/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "szolgaltatas",
+  "oldal": "Aquafitness",
+  "url": "https://smileuszoiskola.hu/aquafitness/",
+  "uj_sorok": [
+   "Kezdés: január 11.",
+   "Téli szünet",
+   "December 12. és január 10. között",
+   "Áldott karácsonyi ünnepeket és boldog új esztendőt kívánunk!",
+   "Ebben az időszakban nem tartunk foglalkozásokat.",
+   "Január 11-én, hétfőn újra várunk Benneteket!",
+   "Jelentkezz most!"
+  ],
+  "torolt_sorok": [
+   "Tanfolyamkezdés:",
+   "szeptember 08.",
+   "Szeptemberi tanfolyamkezdés",
+   "2025. Szeptember 8.",
+   "NE MARADJ LE!",
+   "Jelentkezz a weboldalon, hogy a helyed biztosítva legyen!",
+   "Jelentkezések feldolgozása",
+   "telefonok és e-mailek kezelése,",
+   "szeptember 1-től indul",
+   ", addig kollégáink szabadságon vannak."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "kastelydomb",
+  "nev": "Kastélydombi Uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "vilmosendre",
+  "nev": "Vilmos Endre Sportcentrum uszoda",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "park_uszoda",
+  "nev": "Park Uszoda (Városház u. 40.)",
+  "kerulet": "XVIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Úszásoktatás",
+  "url": "https://varosgazda18.hu/uszasoktatas/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "nyitvatartas",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.pesterzsebetiuszoda.hu/",
+  "uj_sorok": [
+   "2026.DECEMBER 19-25-ig KARBANTARTÁS MIATT ZÁRVA. 2026. DECEMBER 25. 6.00-14.00 2026. DECEMBER 26. 6.00-14.00 2026.DECEMBER 27. ÉS 30. KÖZÖTT SZOKOTT NYITVA TARTÁS 2026. DECEMBER 31.- 6.00-14.00"
+  ],
+  "torolt_sorok": [
+   "2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "akcio",
+  "oldal": "Hírek",
+  "url": "https://pesterzsebetiuszoda.hu",
+  "uj_sorok": [
+   "2026.DECEMBER 19-25-ig KARBANTARTÁS MIATT ZÁRVA. 2026. DECEMBER 25. 6.00-14.00 2026. DECEMBER 26. 6.00-14.00 2026.DECEMBER 27. ÉS 30. KÖZÖTT SZOKOTT NYITVA TARTÁS 2026. DECEMBER 31.- 6.00-14.00"
+  ],
+  "torolt_sorok": [
+   "2025.DECEMBER 22. HÉTFŐ 6.00-19.00 2025.DECEMBER 23. KEDD 6.00-18.00 2025.DECEMBER 24. SZERDA- ZÁRVA DECEMBER 25. CSÜTÖTÖK – ZÁRVA DECEMBER 26.- PÉNTEK 6.00-12.00 2025.DECEMBER 27. ÉS 30."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "nyitvatartas",
+  "oldal": "https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/",
+  "url": "https://www.pesterzsebetiuszoda.hu/unnepi-nyitvatartas-6/",
+  "uj_sorok": [
+   "2026.DECEMBER 19-25-ig KARBANTARTÁS MIATT ZÁRVA.",
+   "2026. DECEMBER 25. 6.00-14.00",
+   "2026. DECEMBER 26. 6.00-14.00",
+   "2026.DECEMBER 27. ÉS 30. KÖZÖTT",
+   "2026. DECEMBER 31.- 6.00-14.00",
+   "2026. JANUÁR 1. – ZÁRVA",
+   "2027. JANUÁR 2-TŐL A SZOKOTT NYITVA TARTÁS"
+  ],
+  "torolt_sorok": [
+   "2025.DECEMBER 22. HÉTFŐ 6.00-19.00",
+   "2025.DECEMBER 23. KEDD 6.00-18.00",
+   "2025.DECEMBER 24. SZERDA- ZÁRVA",
+   "DECEMBER 25. CSÜTÖTÖK – ZÁRVA",
+   "DECEMBER 26.- PÉNTEK 6.00-12.00",
+   "2025.DECEMBER 27. ÉS 30. KÖZÖTT",
+   "DECEMBER 31.-SZERDA 8.00-14.00",
+   "JANUÁR 1. CSÜTÖRTÖK – ZÁRVA",
+   "JANUÁR 2. PÉNTEK – ZÁRVA",
+   "JANUÁR 3-TÓL A SZOKOTT NYITVA TARTÁS"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2026-12-10",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "szolgaltatas",
+  "oldal": "Nyitóoldal",
+  "url": "https://stilianos.hu/",
+  "uj_sorok": [
+   "Kecskemét",
+   "Budapest III. ker., Táborhegy",
+   "Budapest XV. kerület"
+  ],
+  "torolt_sorok": [
+   "Erdőkertes",
+   "Győr",
+   "Debrecen"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
  }
 ]
