@@ -1,8 +1,67 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-10 08:08. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-11 07:58. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-11
+
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ csütörtök<br>- szombat</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_07_-2.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Nyitóoldal](https://www.aquaworldresort.hu/)
+  <details><summary>Részletek</summary>Új ár: 112.450 HUF fő / éjtől<br>Új ár: 27.500 HUF fő/éjszakától TÖRZSVENDÉG KEDVEZMÉNNYEL<br>Új ár: 36.875 HUF fő/éjtől<br>Megszűnt ár: 108.900 HUF fő / éjtől<br>Megszűnt ár: 123.815 HUF fő / éjtől<br>Megszűnt ár: 35.640 HUF fő/éjtől<br>+ 2+1 Helló Tél - 1 éjszaka ajándék<br>+ 4 nap / 3 éjszaka<br>+ ✓ 1 éjszaka ajándék<br>- Exclusive gálavacsorás szilveszter<br>- ✓ Gálavacsora</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Szolgáltatás] Nővér utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés</details>
+- **[Szolgáltatás] Radnóti utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés<br>+ Harcművészet<br>+ ASI Futsal edzés</details>
+- **[Ár] Paskál Gyógy- és Strandfürdő** (XIV.): [Árak](https://paskalfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>- Az aroma gőzkabin 2026. december 9-én felújítás miatt nem üzemel.</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2629<br>+ Találatok: 2629<br>+ Találatok: 2629<br>- Találatok: 2620<br>- Találatok: 2620<br>- Találatok: 2620</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3175<br>+ Találatok: 3175<br>+ Találatok: 3175<br>- Találatok: 3165<br>- Találatok: 3165<br>- Találatok: 3165</details>
+- **[Egyéb változás] Arany Alkony, Smile Úszóiskola** (XVI.): [Nyitóoldal](https://smileuszoiskola.hu/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Akció, hír] Arany Alkony, Smile Úszóiskola** (XVI.): [Friss hírek](https://smileuszoiskola.hu/friss-hirek/)
+  <details><summary>Részletek</summary>+ Januári turnus<br>+ január 11. –<br>+ február 5. (4 hét)<br>+ Fizetési időszak:<br>+ január 11. – 15<br>+ . között<br>+ Határidő:<br>+ január 15. (utána az időpontot kiadjuk másnak!)<br>- Utolsó turnus az évben:<br>- november 9. – december 11. (5 hét)<br>- December 8-án (kedd) a Paskál fürdő zárva tart, az úszásoktatás elmarad! A kedden (is) járó úszóknak ezt az alkalmat a bérletbe nem számoljuk.<br>- Fizetési időszak: november 2. – november 6. között<br>- Határidő: november 6. (utána az időpontot kiadjuk másnak!)<br>- 👉 Ha nem történik meg a befizetés időben, a helyet másnak adjuk.<br>- előre jelezzétek SMS-ben<br>- úszó</details>
+- **[Szolgáltatás] Arany Alkony, Smile Úszóiskola** (XVI.): [Babaúszás és lubickoló csoport](https://smileuszoiskola.hu/babauszas-es-lubickolo-csoport/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Szolgáltatás] Arany Alkony, Smile Úszóiskola** (XVI.): [Gyermek csoportos és magán úszásoktatás](https://smileuszoiskola.hu/gyermek-csoportos-es-magan-uszasoktatas/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Szolgáltatás] Arany Alkony, Smile Úszóiskola** (XVI.): [Felnőtt csoportos és magán úszásoktatás](https://smileuszoiskola.hu/felnott-csoportos-es-magan-uszasoktatas/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Szolgáltatás] Arany Alkony, Smile Úszóiskola** (XVI.): [Óvodai és iskolai úszásoktatás](https://smileuszoiskola.hu/ovodai-es-iskolai-uszasoktatas/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Szolgáltatás] Arany Alkony, Smile Úszóiskola** (XVI.): [Aquafitness](https://smileuszoiskola.hu/aquafitness/)
+  <details><summary>Részletek</summary>+ Január 11-től, hétfőtől újra várunk Benneteket!<br>+ Kollégánk hamarosan felveszi Veled a kapcsolatot.<br>- Január 11-én, hétfőn újra várunk Benneteket!<br>- Kollégánk szeptember 1-től felveszi Veled a kapcsolatot.</details>
+- **[Nyitvatartás] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [Nyitóoldal](https://kispestiuszoda.hu/)
+  <details><summary>Részletek</summary>+ Még nincs ajándékod? Nálunk van!<br>+ Ajándékutalvány karácsonyra: uszoda, úszótanfolyam és Káptalanfüredi Tábor. Kapható a Kispesti Uszoda pénztárában.<br>+ Zártkörű rendezvény – 2026. december 18.<br>+ december 18-án pénteken, 15:00-17:30 óra között, zártkörű rendezvény miatt az uszoda zárva tart.<br>+ Me...<br>+ Zártkörű rendezvény – 2026. december 16. szerda<br>+ december 16-án szerdán, 8:30-12:00 óra között, zártkörű rendezvény miatt az uszoda zárva tart.<br>+ Meden...<br>- Őszi úszóverseny<br>- 2026. november 21-én szombaton, úszóverseny miatt, az uszoda 07:00 - 13:00 óra között zárva tart.<br>- ...<br>- okt<br>- Őszi ünnepi nyitvatartás<br>- Kedves Vendégeink!<br>- Az őszi ünnepi időszakban az uszoda nyitva tartása az alábbiak szerint alakul:<br>- 2026. 10. 23. péntek:...</details>
+- **[Akció, hír] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [Hírek](https://kispestiuszoda.hu/category/kispesti-uszoda-hirek/)
+  <details><summary>Részletek</summary>+ Még nincs ajándékod? Nálunk van!<br>+ Ajándékutalvány karácsonyra: uszoda, úszótanfolyam és Káptalanfüredi Tábor. Kapható a Kispesti Uszoda pénztárában.<br>+ Zártkörű rendezvény – 2026. december 18.<br>+ december 18-án pénteken, 15:00-17:30 óra között, zártkörű rendezvény miatt az uszoda zárva tart.<br>+ Me...<br>+ Zártkörű rendezvény – 2026. december 16. szerda<br>+ december 16-án szerdán, 8:30-12:00 óra között, zártkörű rendezvény miatt az uszoda zárva tart.<br>+ Meden...<br>- Szauna Nyitás 2026.08.12.<br>- Szaunáinkat ideiglenesen, az esetleges újbóli energiakorlátozási intézkedések bevezetéséig, 2026.08.12. reggelt...<br>- Kültéri medence nyitvatartás 2026.08.03-2026.08.09. közötti héten<br>- 2026.08.10- 08.16. közötti időszakban az uszoda kültéri medence nyitvatartása az alábbiak szerint alakul:<br>- 2026...<br>- KÖZLEMÉNY</details>
+- **[Szolgáltatás] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [https://kispestiuszoda.hu/tanfolyamos-uszofesztival-12-18/](https://kispestiuszoda.hu/tanfolyamos-uszofesztival-12-18/)
+  <details><summary>Részletek</summary>+ Következő<br>+ Zártkörű rendezvény – 2026. december 16. szerda</details>
+- **[Új oldal] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [https://kispestiuszoda.hu/magan-uszasoktatas/](https://kispestiuszoda.hu/magan-uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [https://kispestiuszoda.hu/uszotanfolyamok/](https://kispestiuszoda.hu/uszotanfolyamok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Budapest XI. ker., Citadella<br>+ Biatorbágy<br>- Kecskemét<br>- Budapest III. ker., Táborhegy</details>
 
 ## 2026-12-10
 
