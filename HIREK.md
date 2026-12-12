@@ -1,8 +1,69 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-11 07:58. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-12 07:46. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-12
+
+- **[Ár] Császár-Komjádi Béla Sportuszoda** (II.): [Nyitóoldal](https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>Megszűnt ár: 1.000 Ft<br>Megszűnt ár: 1.200 Ft<br>Megszűnt ár: 1.400 Ft<br>Megszűnt ár: 1.500 Ft<br>Megszűnt ár: 11.500 Ft<br>Megszűnt ár: 13.000 Ft<br>Megszűnt ár: 19.000 Ft<br>Megszűnt ár: 2.200 Ft<br>Megszűnt ár: 2.700 Ft<br>Megszűnt ár: 37.000 Ft<br>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Császár – Komjádi Sportuszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ<br>- Kedves Vendégeink!<br>- Az Uszoda az ünnepek alatt az alábbi napokon<br>- zárva<br>- tart.</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ péntek<br>- Tomorrow</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Jelentkezési lap egyesületi tagok részére](https://tve1887.hu/wp-content/uploads/2026/03/Jelentkezesi-lap-Egyesuleti-Tagok-reszere_uszotabor_2026.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Árak, nyitvatartás](https://www.aquaworldresort.hu/hu/hotel/oriental_spa/arak_nyitvatartas)
+  <details><summary>Részletek</summary>+ 19:30<br>+ 19:30</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Árak, nyitvatartás](https://www.aquaworldresort.hu/hu/oriental_spa/oriental_spa_informaciok)
+  <details><summary>Részletek</summary>+ 19:30<br>+ 19:30</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Belépők, nyitvatartás](https://www.aquaworldresort.hu/hu/oriental_spa/oriental_spa_informaciok/belepok_nyitvatartas)
+  <details><summary>Részletek</summary>+ 19:30<br>+ 19:30</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Kőér utcai uszoda** (X.): [Nyitóoldal](https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Kőér utcai uszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ<br>- Név:<br>- Kőér utcai uszoda<br>- Építés/átadás éve:<br>- 1983</details>
+- **[Ár] Tüskecsarnok uszodakomplexum** (XI.): [Nyitóoldal](https://tuskecsarnok.hu/sportuszoda/)
+  <details><summary>Részletek</summary>Megszűnt ár: 1 350 Ft<br>Megszűnt ár: 1 350 HUF<br>Megszűnt ár: 1 650 Ft<br>Megszűnt ár: 1 650 HUF<br>Megszűnt ár: 107 700 Ft<br>Megszűnt ár: 107 700 HUF<br>Megszűnt ár: 11 900 Ft<br>Megszűnt ár: 11 900 HUF<br>Megszűnt ár: 14 900 Ft<br>Megszűnt ár: 14 900 HUF<br>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- KEDVES VENDÉGEINK!<br>- FELHÍVJUK SZÍVES FIGYELMÜKET, HOGY AZ ÚSZÓMEDENCÉINKBEN<br>- ÚSZÓSAPKA HASZNÁLATA KÖTELEZŐ!<br>- MEGÉRTÉSÜKET KÖSZÖNJÜK!<br>- DEAR GUESTS! WE WOULD LIKE TO INFORM YOU THAT THE USE OF<br>- A SWIMMING CAP IS MANDATORY<br>- IN OUR SWIMMING POOLS! THANK YOU FOR YOUR UNDERSTANDING!<br>- Lakossági szabad vízfelületek</details>
+- **[Egyéb változás] Gazdagréti Tanuszoda** (XI.): [Nyitóoldal](https://nsu.hu/letesitmeny/gazdagreti-tanuszoda/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Gazdagréti Tanuszoda<br>- Név:<br>- Gazdagréti Tanuszoda<br>- Építés/átadás éve:<br>- 2021.</details>
+- **[Egyéb változás] MOM Sport** (XII.): [Nyitóoldal](https://www.momsport.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Olvassa el új<br>- adatvédelmi tájékoztatónkat!<br>- MOM SPORT<br>- MINT<br>- SPORT<br>- KÖZPONT<br>- Ismerje meg!<br>- Úszás, wellness, oktatás az egész</details>
+- **[Ár] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>Megszűnt ár: (2 óra időtartamban + 900 Ft letéti díj)<br>Megszűnt ár: 1 000 Ft<br>Megszűnt ár: 11 000 Ft<br>Megszűnt ár: 126 000 Ft<br>Megszűnt ár: 138 000 Ft<br>Megszűnt ár: 2 300 Ft<br>Megszűnt ár: 2 500 Ft<br>Megszűnt ár: 2 900 Ft<br>Megszűnt ár: 230 000 Ft<br>Megszűnt ár: 3 400 Ft<br>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Dagály gyógyfürdő strandfürdő és uszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ<br>- Dagály Gyógyfürdő, Strandfürdő és Uszoda<br>- 1138 Budapest, Népfürdő u. 28-30.<br>- Átadva:<br>- 1948 (felújítva 2017-2018)</details>
+- **[Ár] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>Megszűnt ár: 1 000 Ft<br>Megszűnt ár: 1 200 Ft<br>Megszűnt ár: 1 400 Ft<br>Megszűnt ár: 1 500 Ft<br>Megszűnt ár: 11 500 Ft<br>Megszűnt ár: 13 000 Ft<br>Megszűnt ár: 19 000 Ft<br>Megszűnt ár: 2 200 Ft<br>Megszűnt ár: 2 700 Ft<br>Megszűnt ár: 22 000 Ft<br>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Hajós Alfréd Nemzeti Sportuszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ<br>- FIGYELEM!<br>- Műszaki okok miatt 2026. november 25-én (szerda) 8:00 – 10:00 között a női oldali zuhanyzóban és a mosdókban átmenetileg nem lesz melegvíz szolgáltatás.<br>- Kérjük, ennek ismeretében vásárolják meg ill. használják fel belépőjegyüket!<br>- Megértésüket köszönjük!</details>
+- **[Ár] Duna Aréna** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/duna-arena-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>Megszűnt ár: 1 000 Ft<br>Megszűnt ár: 1 300 Ft<br>Megszűnt ár: 10 000 Ft<br>Megszűnt ár: 19 500 Ft<br>Megszűnt ár: 23 000 Ft<br>Megszűnt ár: 450 Ft<br>Megszűnt ár: 6 500 Ft<br>Megszűnt ár: 650 Ft<br>Megszűnt ár: 750 Ft<br>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Skip to content<br>- Facebook<br>- Instagram<br>- Duna Aréna – Nemzeti Úszó és Vízilabda Olimpiai Központ<br>- Duna Aréna<br>- 1138 Budapest, Népfürdő utca 28-30.<br>- Átadva:<br>- 2017</details>
+- **[Egyéb változás] E.ON Sporttelep** (XIII.): [Nyitóoldal](https://latorcasport.hu/eon-sporttelep.html)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Főoldalra<br>- Általános házirend<br>- Adatkezelési tájékoztató<br>- Sportcsarnok házirend<br>- Konditerem házirend<br>- Uszoda házirend</details>
+- **[Egyéb változás] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Kiemelt híreink<br>- Csapatsportok<br>- Egyéni sportágak<br>- Egyesületi hírek<br>- Vízilabda<br>- Béres Gergely: &quot;Az ősz végére kovácsolódott össze igazán a csapat&quot;<br>- dec. 09, 2026<br>- Úszás</details>
+- **[Nyitvatartás] Kastélydombi Uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/kastelydombi-uszoda/)
+  <details><summary>Részletek</summary>+ Tájékoztatjuk Önöket, hogy az uszoda 2026. december 21. és 2027. január 3. között karbantartási munkálatok miatt a lakosság részére ZÁRVA tart.<br>+ Várható nyitás: 2027. január 4.<br>+ Megértésüket köszönjük!<br>- Tájékoztatjuk Önöket, hogy az uszoda<br>- 2026 november 30-án 19:00 – 21:00 óra között<br>- zártkörű sportrendezvény miatt a lakosság részére<br>- ZÁRVA<br>- tart.</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/vilmos-endre-sportcentrum/)
+  <details><summary>Részletek</summary>+ Tájékoztatjuk Önöket, hogy az uszoda<br>+ 2026. december 19–29.<br>+ között garanciális munkálatok miatt a lakosság részére<br>+ Várható nyitás: 2026. december 30.</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Kispesti Uszoda (saját, összehasonlításhoz)** (XIX.): [Nyitóoldal](https://kispestiuszoda.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Tel / Fax : +36 1 280-6095 | Uszoda Tel : +36 20 317 2014<br>- Főoldal<br>- Szolgáltatásaink<br>- Tanfolyamaink<br>- Sávbeosztás<br>- Hírek<br>- Kapcsolat<br>- Áraink</details>
+- **[Egyéb változás] Pesterzsébeti Uszoda** (XX.): [Nyitóoldal](https://www.pesterzsebetiuszoda.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Cím: 1203 Budapest, Zodony utca 1.<br>- Telefonszám: 06-1-920-01-55<br>- Mobil: 06-20-352-76-55<br>- E-mail cím: esmtk.uszoda@gmail.com<br>- Hétfő - Szerda - Péntek: 6:00 - 19:00<br>- Kedd - Csütörtök: 6:00 - 18:00<br>- Szombat: 6:00 - 18.00<br>- Vasárnap: 8:00 - 18.00</details>
+- **[Egyéb változás] Hajós Alfréd Tanuszoda** (XXII.): [Nyitóoldal](https://hofeherfoka.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- Köszöntjük a Hajós Alfréd Tanuszoda oldalán!<br>- Áraink<br>- Pályabeosztás<br>- Aquafitness<br>- Buszbérlés</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Kérjük, várjon, amíg a kérésének ellenőrzése folyik…<br>- AHOL AZ ÉLMÉNY<br>- FEJLŐDÉSSÉ VÁLIK<br>- AHOL AZ ÉLMÉNY<br>- FEJLŐDÉSSÉ VÁLIK<br>- Több mint babaúszás – közös élmények, vízhez szoktatás és játékos fejlődés már az első hónapoktól.<br>- Foglalkozásaink<br>- Helyszínek<br>- Ismerd meg foglalkozásainkat</details>
 
 ## 2026-12-11
 

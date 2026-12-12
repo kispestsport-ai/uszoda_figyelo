@@ -39,18 +39,12 @@ részletek
 ÓRAREND
 - Aerobik órarendünk napi bontásban -
 Today
-Tomorrow
 vasárnap
 hétfő
 kedd
 szerda
 csütörtök
-08:00 - 09:00
-Alakformáló
-With Ottília
-09:00 - 10:00
-Bodyreform
-With Szabó Péter
+péntek
 09:00 - 10:00
 Zsírégető
 With Ottília
@@ -84,6 +78,12 @@ With Ross Andi
 18:00 - 19:00
 Zsírégető
 With Miski Vanessa
+08:00 - 09:00
+Alakformáló
+With Ottília
+09:00 - 10:00
+Bodyreform
+With Szabó Péter
 AKTUALITÁSOK
 hírek, információk, akciók
 Hip-Hop órák szeptembertől
