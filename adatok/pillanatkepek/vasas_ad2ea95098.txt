@@ -40,14 +40,11 @@ részletek
 - Aerobik órarendünk napi bontásban -
 Today
 Tomorrow
-kedd
 szerda
 csütörtök
 péntek
 szombat
-09:00 - 10:00
-Alakformáló
-With Ottília
+vasárnap
 08:00 - 09:00
 Zsírégető
 With Ottília
@@ -83,6 +80,9 @@ Bodyreform
 With Szabó Péter
 09:00 - 10:00
 Zsírégető
+With Ottília
+09:00 - 10:00
+Alakformáló
 With Ottília
 AKTUALITÁSOK
 hírek, információk, akciók
