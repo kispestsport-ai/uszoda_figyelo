@@ -40,17 +40,11 @@ részletek
 - Aerobik órarendünk napi bontásban -
 Today
 Tomorrow
-szerda
 csütörtök
 péntek
 szombat
 vasárnap
-08:00 - 09:00
-Zsírégető
-With Ottília
-18:00 - 19:00
-Zsírégető
-With Ottília
+hétfő
 08:00 - 09:00
 Zsírégető
 With Miski Vanessa
@@ -83,6 +77,12 @@ Zsírégető
 With Ottília
 09:00 - 10:00
 Alakformáló
+With Ottília
+08:00 - 09:00
+Zsírégető
+With Ottília
+18:00 - 19:00
+Zsírégető
 With Ottília
 AKTUALITÁSOK
 hírek, információk, akciók
