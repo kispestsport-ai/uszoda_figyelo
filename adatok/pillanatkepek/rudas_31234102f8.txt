@@ -6,8 +6,8 @@ Főoldal
 Árak 2026
 Látogass el fürdőnkbe az alábbi, aktuális 2026-os árakon.
 Jegyvásárlás
-Belépők
-Fürdő árak
+Komplex fürdőbelépők
+Zónabelépők
 Ajándékkártya
 Budapesti kedvezmények
 Budapest Spas Gold bérletek (kabinos)
@@ -22,7 +22,7 @@ Szolgáltatások
 Termékek
 Budapest Spas termékek
 Ivókút
-Belépők
+Komplex fürdőbelépők
 Árak 2027. január 7-től
 Hétfő- csütörtök
 Péntek - Vasárnap
@@ -43,7 +43,7 @@ Fast track idősávos belépő (kizárólag online vásárolható)
 Reggeli fast track idősávos belépő (kizárólag online vásárolható)
 14 000 Ft
 15 000 Ft
-Fürdő árak
+Zónabelépők
 Hétfő - csütörtök
 Péntek - vasárnap
 Török fürdő (hétfőn, csütörtökön és pénteken 10.45 óráig)
@@ -265,19 +265,12 @@ Iratkozz fel hírlevelünkre és elsőként értesülhetsz különleges programj
 Szolgáltatások
 Medencék és szaunák
 Klasszikus masszázsok
+Gyógykezelések
 Prémium masszázsok
+Gasztronómia
 Páros masszázsok
 Rudas vizes rituálé
-Rudas Bistro
-Rudas Café
 Ivócsarnok
-Gyógykezelések
-Gyógyvizes gyógymedence
-Gyógyvizes kádfürdő
-Szénsavas fürdő
-Orvosi gyógymasszázs
-Víz alatti vízsugármasszázs
-Betegtájékoztató
 Ajánlataink
 Szilveszter a fürdőben
 Éjszaka a város felett

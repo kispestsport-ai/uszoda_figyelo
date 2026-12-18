@@ -1,8 +1,51 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-17 07:01. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-18 07:01. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-18
+
+- **[Egyéb változás] Rudas Gyógyfürdő és Uszoda** (I.): [Nyitóoldal](https://www.rudasfurdo.hu/)
+  <details><summary>Részletek</summary>- Rudas Bistro<br>- Rudas Café</details>
+- **[Ár] Rudas Gyógyfürdő és Uszoda** (I.): [Árak](https://www.rudasfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ Komplex fürdőbelépők<br>+ Zónabelépők<br>+ Komplex fürdőbelépők<br>+ Zónabelépők<br>+ Gasztronómia<br>- Belépők<br>- Fürdő árak<br>- Belépők<br>- Fürdő árak<br>- Rudas Bistro<br>- Rudas Café<br>- Gyógyvizes gyógymedence<br>- Szénsavas fürdő</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ csütörtök<br>- szombat</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] V.30 Belvárosi Sportközpont** (V.): [Árlista](https://www.v30sportkozpont.hu/arlista/)
+  <details><summary>Részletek</summary>+ TRAIN &amp; GO EDZŐTEREM, FITNESZ, PRAMA, CSOPORTOS ÓRA BEVEZETŐ ÁRLISTA<br>+ WELLNESS &amp; GO BEVEZETŐ ÁRLISTA<br>+ A wellness részlegben 14 éves kor alatti vendégek nem tartózkodhatnak, 16 éves kor alatti vendégek pedig szülői felügyelettel vehetik igénybe.<br>+ SWIM &amp; GO USZODA, ÚSZÁSOKTATÁS, BABAÚSZÁS, AQUAFITNESZ BEVEZETŐ ÁRLISTA<br>+ ¹Láncbérlet: Azon vendégek számára, akik rendelkeznek érvényes csoportos úszásoktatás bérlettel.<br>+ TRAIN &amp; GO GYM, FITNESS, PRAMA, GROUP TRAINING INTRODUCTORY PRICELIST<br>+ *For visitors holding a registered permanent address from district V. exclusively.<br>+ The price are in HUF and include the respective VAT. There is no possibility of accepting claims related to payment or invoicing once the visitor has left the cash desk.<br>- TRAIN &amp; GO ÁRLISTA<br>- MASSZÁZS ÁRLISTA<br>- MASSAGE PRICELIST<br>- SWIM &amp; GO USZODA, ÚSZÁSOKTATÁS, BABAÚSZÁS, AQUAFITNESZ ÁRLISTA<br>- Érdekel a falmászás is!<br>- A wellnessrészlegben 14 éves kor alatti vendégek nem tartózkodhatnak, 16 éves kor alatti vendégek pedig szülői felügyelettel vehetik igénybe.<br>- Érdekel a falmászás is!<br>- TRAIN &amp; GO EDZŐTEREM, FITNESZ, PRAMA, KISCSOPORTOS ÓRA ÁRLISTA</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ Egy héttel korábban volt karácsony a Szőnyi úton<br>+ dec. 17, 2026<br>+ A Folyondár utcában zárjuk 2026-ot<br>+ dec. 17, 2026<br>+ Egy héttel korábban volt karácsony a Szőnyi úton<br>+ dec. 17, 2026<br>+ A Folyondár utcában zárjuk 2026-ot<br>+ dec. 17, 2026<br>- K1-MMA<br>- Eredményes őszt zárt K1-MMA szakosztályunk<br>- dec. 08, 2026<br>- Saját kezünkben a sorsunk<br>- Kincses Ádám: &quot;Megmutatta a tartását a csapat&quot;<br>- K1-MMA<br>- Eredményes őszt zárt K1-MMA szakosztályunk<br>- dec. 08, 2026</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2686<br>+ Találatok: 2686<br>+ Találatok: 2686<br>- Találatok: 2679<br>- Találatok: 2679<br>- Találatok: 2679</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3233<br>+ Találatok: 3233<br>+ Találatok: 3233<br>- Találatok: 3226<br>- Találatok: 3226<br>- Találatok: 3226</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Híreink](https://bvsc.hu/hireink)
+  <details><summary>Részletek</summary>+ 2026. december 17.<br>+ Egy héttel korábban volt karácsony a Szőnyi úton<br>+ Csoportelsőként jutott tovább a BVSC-Manna ABC a férfi vízilabda Eurokupa csoportköréből! Varga Dániel együttese nagyszerű játékkal, esélyt sem adott a Posillipo csapatának és megérdemelten diadalmaskodtunk 17-13-ra!<br>+ 2026. december 17.<br>+ A Folyondár utcában zárjuk 2026-ot<br>+ Női röplabdázóink számára az év utolsó mérkőzése következik: a női NB I Liga 8. fordulójában a Vasas vendégei lesznek a BVSC-s lányok. A péntek esti találkozó előtt vezetőedzőnk, Daróczi Gergely mellett feladóátlónk, Puskás Sára nyilatkozott.<br>+ 2026. december 17.<br>- Kincses Ádám: &quot;Megmutatta a tartását a csapat&quot;<br>- Emlékezetes mérkőzéssel búcsúztatta az őszi szezont labdarúgócsapatunk! Kincses Ádám együttese a Merkantil Bank Liga őszi szezonját lezáró 15. fordulóban, hátrányból fordítva, egy utolsó perces tizenegyesgóllal, 2–1-re győzte le idegenben a Kozármislenyt, így három ponttal gazdagodva vonulhatunk a téli szünetre. A BVSC-Zugló így a 16 csapatos NB II 8. helyén tölti a téli pihenőt és győztes szájízzel várhatja az ünnepi időszakot is!<br>- Ezüstös rajt, csúcsokkal<br>- Kós Hubert rögtön a pekingi rövid pályás úszó-világbajnokság első napján letette névjegyét, hiszen előbb 200 méter vegyesen országos csúccsal lett ezüstérmes, majd nem sok pihenővel, 100 háton a második helyen jutott be a fináléba!<br>- 2026. december 01.</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Erdőkertes<br>+ Diósd<br>+ Ecser<br>- Budapest XVI. kerület<br>- Dunakeszi<br>- Budapest XI. ker., Citadella</details>
 
 ## 2026-12-17
 
