@@ -1,8 +1,105 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-18 07:01. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-19 06:55. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-19
+
+- **[Nyitvatartás] Rudas Gyógyfürdő és Uszoda** (I.): [Nyitóoldal](https://www.rudasfurdo.hu/)
+  <details><summary>Részletek</summary>+ Törökfürdő<br>+ Wellness és panorámamedence<br>+ Uszoda<br>+ Masszázsok<br>+ Gasztronómia<br>+ A TÖRÖKFÜRDŐ HÉTKÖZNAP NEM KOEDUKÁLT. NÉZD MEG A RÉSZLETES NYITVATARTÁST!<br>- Medencék és szaunák<br>- Klasszikus masszázsok<br>- Prémium masszázsok<br>- Páros masszázsok<br>- A TÖRÖK FÜRDŐ HÉTKÖZNAP NEM KOEDUKÁLT. NÉZD MEG A RÉSZLETES NYITVATARTÁST!</details>
+- **[Ár] Rudas Gyógyfürdő és Uszoda** (I.): [Árak](https://www.rudasfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ Törökfürdő<br>+ Wellness és panorámamedence<br>+ Uszoda<br>+ Miért a Rudas?<br>+ Galéria<br>+ Kapcsolat<br>- Medencék és szaunák<br>- Páros masszázsok<br>- Hasznos</details>
+- **[Nyitvatartás] Császár-Komjádi Béla Sportuszoda** (II.): [Nyitóoldal](https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ FIGYELEM!<br>+ DECEMBER 22-én TECHNIKAI PROBLÉMA MIATT A NAGYKÖZÖNSÉG SZÁMÁRA AZ USZODA 06:00-12:00-ig ZÁRVA TART!<br>+ TERVEZETT NYITÁS 12:00.</details>
+- **[Új oldal] Császár-Komjádi Béla Sportuszoda** (II.): [Ár-és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/15_Csaszar-Komjadi-Uszoda_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Császár-Komjádi Béla Sportuszoda** (II.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Nyitvatartás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ péntek<br>+ Létesítmény zárva tart<br>- Tomorrow<br>- 2025</details>
+- **[Ár] Vasas uszoda** (II.): [Árak](https://pasaretsport.hu/arak/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [Hírek](https://pasaretsport.hu/hirek/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/](https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/6695/](https://pasaretsport.hu/hirek/6695/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/](https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Jelentkezési lap egyesületi tagok részére](https://tve1887.hu/wp-content/uploads/2026/03/Jelentkezesi-lap-Egyesuleti-Tagok-reszere_uszotabor_2026.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Online fürdőbelépő](https://www.aquaworldresort.hu/hu/aquaworld/online_jegyvasarlas)
+  <details><summary>Részletek</summary>- Vizes osztálykirándulás a legnagyobb buli!</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Árak, nyitvatartás](https://www.aquaworldresort.hu/hu/aquaworld/elmenyfurdo_informaciok)
+  <details><summary>Részletek</summary>- Vizes osztálykirándulás a legnagyobb buli!</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Kőér utcai uszoda** (X.): [Ár-és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/18_Koer-Utcai-Uszoda-20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Kőér utcai uszoda** (X.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Gazdagréti Tanuszoda** (XI.): [Ár-és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/26_Gazdagreti-Tanuszoda_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Gazdagréti Tanuszoda** (XI.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Egyéb változás] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ https://nsu.hu/wp-content/uploads/2026/12/25m-palyabeosztas-2026.12.21.-12.27.jpg<br>- Árlista 2026. szeptember 16-tól<br>- 25m medence pályabeosztás</details>
+- **[Új oldal] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Ár- és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/17_Dagaly-Furdo_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Ár] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ KARÁCSONYKOR, SZILVESZTER- és ÚJÉV NAPJÁN 2026.12.24-25-26 és 2026.12.31 – 2027.01.01. AZ USZODA ZÁRVA TART!<br>+ Kellemes Ünnepeket és Nagyon Boldog új évet kívánunk!<br>+ Szeretnénk felhívni a figyelmüket, hogy a téli szünet ideje alatt: 2026.12.21 – 2027.01.04. nem árulunk kedvezményes napi jegyeket!<br>+ Kedves vendégeink!<br>+ A Hajós Fedett 33m-es medence 2026.12.21.-től 2027.01.04.-ig karbantartás miatt zárva tart.<br>+ Technikai okok miatt (beléptető rendszer karbantartása) december 22-én (kedd) az uszoda 6:00 – 13:00 között átmenetileg ZÁRVA tart.<br>+ Az uszoda 13:00-től fogadja a lakosságot.<br>- Műszaki okok miatt 2026. november 25-én (szerda) 8:00 – 10:00 között a női oldali zuhanyzóban és a mosdókban átmenetileg nem lesz melegvíz szolgáltatás.<br>- Kérjük, ennek ismeretében vásárolják meg ill. használják fel belépőjegyüket!<br>- Uszodavezetés<br>- ATTENTION!<br>- Due to technical reasons, there will be a temporary interruption in the hot water supply in the women’s showers and restrooms on November 25 (Wednesday), 2026, between 8:00 and 10:00.<br>- Please be aware of this when purchasing or use their entrance ticket!<br>- Management</details>
+- **[Új oldal] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Ár-és díjszabás Hajós](https://nsu.hu/wp-content/uploads/2026/12/14_Hajos-Alfred-Nemzeti-Sportuszoda_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Ár-és díjszabás Széchy (átnevezés alatt)](https://nsu.hu/wp-content/uploads/2026/12/36_EB-Uszoda_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Új oldal] Duna Aréna** (XIII.): [Ár-és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/16_Duna-Arena_20270104.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Akció, hír] Duna Aréna** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ ÚJ KONCERTHELYSZÍN INDUL A NAK-BAN – DJ OTI DUPLAKONCERTTEL NYITJA A SORT!<br>+ Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választotta a NAK-ot! Az új<br>- Új koncerthelyszín indul a NAK-ban – DJ Oti nyitja a sort!<br>- Új fejezet kezdődik a Zsivotzky Gyula Nemzeti Atlétikai Központ életében: elindul a koncerthelyszín bevezetése, amelynek első jelentős eseményeként DJ Oti választott minket! Az új koncepciónk</details>
+- **[Ár] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Árak](https://www.szechenyifurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>Új ár: 600 Ft<br>Új ár: 950 Ft<br>Megszűnt ár: 500 Ft<br>+ Műanyag kanna 3liter</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2695<br>+ Találatok: 2695<br>+ Találatok: 2695<br>- Találatok: 2686<br>- Találatok: 2686<br>- Találatok: 2686</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3246<br>+ Találatok: 3246<br>+ Találatok: 3246<br>- Találatok: 3233<br>- Találatok: 3233<br>- Találatok: 3233</details>
+- **[Szolgáltatás] Kastélydombi Uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/kastelydombi-uszoda/)
+  <details><summary>Részletek</summary>+ Uszoda oktatás-sávbérlés – december 14. – január 3.<br>+ Uszoda oktatás-sávbérlés – január 4-10<br>- Uszoda oktatás-sávbérlés</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Uszoda oktatás-sávbérlés – január 4-10](https://www.varosgazda18.hu/wp-content/uploads/2026/12/2027-HL-KU-2027-JANUAR-4-10-SATUKOR.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Szolgáltatás] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/vilmos-endre-sportcentrum/)
+  <details><summary>Részletek</summary>+ Tájékoztatjuk Önöket, hogy<br>+ 2027. január 4<br>+ -től az uszoda szauna szolgáltatása módosul.<br>+ A szauna a jövőben minden nap<br>+ 7:00 órától<br>+ áll vendégeink rendelkezésére.<br>+ Kérjük, hogy látogatásuk tervezésekor vegyék figyelembe a megváltozott igénybevételi időpontot.<br>+ Megértésüket és együttműködésüket köszönjük!</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Uszoda oktatás-sávbérlés 2027 január 4-10](https://www.varosgazda18.hu/wp-content/uploads/2026/12/2027-HL-2027-VE-JANUAR-4-10-SAVTUKOR.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Nyitvatartás] Park Uszoda (Városház u. 40.)** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/park-uszoda-es-strand/)
+  <details><summary>Részletek</summary>+ Tájékoztatjuk Önöket az uszoda ünnepi nyitvatartásáról:<br>+ 2026. december 24. ZÁRVA<br>+ 2026. december 25. ZÁRVA<br>+ 2026. december 26. ZÁRVA<br>+ 2026. december 30. NYITVA<br>+ 2026. december 31. 6:00-12:30<br>+ 2027. január 1. ZÁRVA<br>+ 2027. január 2. NYITVA<br>- Tájékoztatjuk Önöket, hogy a Park uszodában „<br>- DIÁKOLIMPIA<br>- ” megrendezésére kerül sor:<br>- 2026 december 4./péntek/: 13:00-18:00<br>- A zártkörű rendezvény miatt ebben az időszakban az uszoda a lakosság részére<br>- Zárva tart.<br>- Megértésüket köszönjük!<br>- Tájékoztatjuk Önöket, hogy az uszoda</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Uszoda oktatás-sávbérlés január 4-10](https://www.varosgazda18.hu/wp-content/uploads/2026/12/2027-HL-PU-2027-JANUAR-4-10-SAVTUKOR.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Budapest XVIII. kerület<br>+ Dunakeszi<br>+ Győr<br>- Erdőkertes<br>- Diósd<br>- Ecser</details>
 
 ## 2026-12-18
 
