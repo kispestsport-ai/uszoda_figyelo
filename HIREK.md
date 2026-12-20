@@ -1,8 +1,61 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-19 06:55. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-20 06:54. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-20
+
+- **[Egyéb változás] Veli Bej Fürdő** (II.): [Nyitóoldal](https://www.velibej.hu/)
+  <details><summary>Részletek</summary>+ 19.12.2026<br>- 02.12.2026</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ Tomorrow<br>+ szombat<br>- vasárnap<br>- hétfő</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Nyitóoldal](https://www.aquaworldresort.hu/)
+  <details><summary>Részletek</summary>Megszűnt ár: 36.875 HUF fő/éjtől<br>- Chill out - Wellnesspihenés Aquaworld-élményekkel<br>- 2 nap / 1 éjszaka</details>
+- **[Szolgáltatás] V.30 Belvárosi Sportközpont** (V.): [Nyitóoldal](https://v30sportkozpont.hu/)
+  <details><summary>Részletek</summary>+ Szeptember 7-én indulnak a V.30 Belvárosi Úszóiskola oktatásai<br>+ A nyári vakációt követően visszavárjuk úszóiskolánk régi diákjait, valamint várunk minden gyermeket, aki szeretne úszni tanulni.<br>- Legyél Te is egy gyermek karácsonyi Jótevője!<br>- Kedves Jótevő! Az idei évben ismét a Te segítségeddel tehetjük még szebbé az Anyaoltalmazó Alapítvány gondviselésében jelenleg élő 59 gyermek és szüleik karácsonyát.</details>
+- **[Akció, hír] V.30 Belvárosi Sportközpont** (V.): [Híreink](https://www.v30sportkozpont.hu/aktualis-hireink/)
+  <details><summary>Részletek</summary>+ Rajzfoglalkozások átmozgató tornával nyugdíjasoknak!<br>+ A közösségépítő, átmozgató tornával egybekötött foglalkozást minden héten kedden 10-12 óráig tartjuk. Csatlakozni folyamatosan lehet.<br>- Legyél Te is egy gyermek karácsonyi Jótevője!<br>- Kedves Jótevő! Az idei évben ismét a Te segítségeddel tehetjük még szebbé az Anyaoltalmazó Alapítvány gondviselésében jelenleg élő 59 gyermek és szüleik karácsonyát.</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ Elhunyt Tatár Mihály<br>+ dec. 19, 2026<br>+ Meccslabdát hárítva győztük le a Vasast az év utolsó mérkőzésén!<br>+ dec. 19, 2026<br>+ Elhunyt Tatár Mihály<br>+ dec. 19, 2026<br>+ Meccslabdát hárítva győztük le a Vasast az év utolsó mérkőzésén!<br>+ dec. 19, 2026<br>- A BVSC nyerte a veretlenek csatáját!<br>- Bajnoki rangadó a tabella első helyéért</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2700<br>+ Találatok: 2700<br>+ Találatok: 2700<br>- Találatok: 2695<br>- Találatok: 2695<br>- Találatok: 2695</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3254<br>+ Találatok: 3254<br>+ Találatok: 3254<br>- Találatok: 3246<br>- Találatok: 3246<br>- Találatok: 3246</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Híreink](https://bvsc.hu/hireink)
+  <details><summary>Részletek</summary>+ 2026. december 19.<br>+ Elhunyt Tatár Mihály<br>+ Gyászol a BVSC-s család és a hazai röplabda társadalom, ugyanis 89 éves korában elhunyt Tatár Mihály, az elmúlt évszázad egyik legjobb magyar férfi röplabdázója, aki klubunkhoz is több szállal kötődött.<br>+ 2026. december 19.<br>+ Meccslabdát hárítva győztük le a Vasast az év utolsó mérkőzésén!<br>+ Elképesztő izgalmakat követően öt szettben győzött női röplabdacsapatunk a Vasas otthonában a női NB I Liga 8. fordulójában! A 3:2-es sikerrel ugyan elvesztettük első pontunkat a bajnokságban, de veretlenségünk továbbra is megmaradt, így listavezetőként tölthetik az ünnepeket a lányok! Az év utolsó összecsapását követően centerünk, Hegyi Emese valamint vezetőedzőnk, Daróczi Gergely értékelt.<br>+ 2026. december 19.<br>- Fleischer Dóra megnyerte a Ljubljana Opent, és kvalifikálta magát a felnőtt Európa-bajnokságra<br>- Újabb értékes sikert ért el a BVSC-Zugló karatékája, Fleischer Dóra, aki első helyen végzett a Ljubljana Openen. A szlovéniai viadal egyben az utolsó kvalifikációs állomás volt a 2027-es felnőtt Európa-bajnokságra, válogatott sportolónk a győzelmével a kontinensviadalon is kivívta a részvétel jogát. Dóra emellett az Év Egyetemi Sportolója elismerés ezüst fokozatát is átvehette.<br>- Karate<br>- Újabb ezüstérem a világbajnokságon<br>- Kós Hubert második számában is ezüstérmet szerzett a Pekingben zajló rövid pályás úszó-világbajnokságon! Sportolónk ezúttal 100 méteren állhatott fel a dobogó második fokára, ahol nagy csatában, a dél-afrikai Pieter Coetze diadalmaskodott világcsúccsal.<br>- 2026. december 02.</details>
+- **[Nyitvatartás] Újlak utcai Uszoda** (XVII.): [Nyitóoldal](https://www.ujlakuszoda.hu/)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Ár] Újlak utcai Uszoda** (XVII.): [Árlista](https://www.ujlakuszoda.hu/arlista)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Ár] Újlak utcai Uszoda** (XVII.): [Karácsonyi bérlet akció Ajándék alkalmak a 12 és 25 alkalmas bérleteinkhez](https://www.ujlakuszoda.hu/hirek/karacsonyi-berlet-akcio)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Akció, hír] Újlak utcai Uszoda** (XVII.): [Hírek](https://www.ujlakuszoda.hu/hirek)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Akció, hír] Újlak utcai Uszoda** (XVII.): [Vizes lebegő hangfürdő 2026. augusztus 26-án kipróbálható egy újfajta fürdőzés: ](https://www.ujlakuszoda.hu/hirek/vizes-lebego-hangfurdo)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Akció, hír] Újlak utcai Uszoda** (XVII.): [Kínai harcművészet az Újlak strandon WING TSUN KUNG-FU BEMUTATÓ A STRANDON!](https://www.ujlakuszoda.hu/hirek/wing-tsun-kung-fu-kitelepules-a-strandon)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Szolgáltatás] Újlak utcai Uszoda** (XVII.): [Szolgáltatások](https://www.ujlakuszoda.hu/szolgaltatasok)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>+ Kedves Vendégeink!<br>+ Ünnepi nyitvatartás:<br>+ december 24-26. ZÁRVA<br>+ december 27. 7-19 óráig<br>+ december 28-30. 6-22 óráig<br>+ december 31. ZÁRVA<br>+ 2027. január 01. ZÁRVA</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Budapest XVI. kerület<br>+ Budapest XV. kerület<br>+ Szigetszentmiklós<br>- Budapest XVIII. kerület<br>- Dunakeszi<br>- Győr</details>
 
 ## 2026-12-19
 
