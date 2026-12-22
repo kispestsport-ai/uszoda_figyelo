@@ -1,8 +1,95 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-21 07:16. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-22 07:07. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-22
+
+- **[Akció, hír] Császár-Komjádi Béla Sportuszoda** (II.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ hétfő<br>- szerda<br>- Létesítmény zárva tart</details>
+- **[Ár] Vasas uszoda** (II.): [Árak](https://pasaretsport.hu/arak/)
+  <details><summary>Részletek</summary>+ BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [Hírek](https://pasaretsport.hu/hirek/)
+  <details><summary>Részletek</summary>+ BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/](https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/)
+  <details><summary>Részletek</summary>+ BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/6695/](https://pasaretsport.hu/hirek/6695/)
+  <details><summary>Részletek</summary>+ BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/](https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/)
+  <details><summary>Részletek</summary>+ BEZÁR</details>
+- **[Szolgáltatás] Csillaghegyi Strand- és Élményfürdő** (III.): [Nyitóoldal](https://csillaghegyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Őszi aquamaze edzésprogramok<br>+ Víz. Mozgás. Egészség. Közösség.<br>- Adventi szaunamaraton<br>- Különleges ünnepi szaunaprogramokkal vár a Csillaghegyi fürdő!</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajánlataink](https://csillaghegyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>- Adventi szaunamaraton<br>- Különleges ünnepi szaunaprogramokkal vár a Csillaghegyi fürdő!</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Privát fürdőzés](https://csillaghegyifurdo.hu/ajanlataink/privat-furdozes)
+  <details><summary>Részletek</summary>- Adventi szaunamaraton</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajándékozz egészséget! Ajándékkártya és utalvány](https://csillaghegyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>- Adventi szaunamaraton</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] V.30 Belvárosi Sportközpont** (V.): [Nyitóoldal](https://v30sportkozpont.hu/)
+  <details><summary>Részletek</summary>+ Megérkeztek az ajándékok a gyermekekhez<br>+ Idén is valóra váltottuk 59 gyermek karácsonyi kívánságát! A V.30 Belvárosi Sportközpont karácsonyi összefogása ma elérkezett a legszebb pillanatához: átadhattuk az Anyaoltalmazó Alapítvány által támogatott<br>- Szeptember 7-én indulnak a V.30 Belvárosi Úszóiskola oktatásai<br>- A nyári vakációt követően visszavárjuk úszóiskolánk régi diákjait, valamint várunk minden gyermeket, aki szeretne úszni tanulni.</details>
+- **[Akció, hír] V.30 Belvárosi Sportközpont** (V.): [Híreink](https://www.v30sportkozpont.hu/aktualis-hireink/)
+  <details><summary>Részletek</summary>+ Megérkeztek az ajándékok a gyermekekhez<br>+ Idén is valóra váltottuk 59 gyermek karácsonyi kívánságát! A V.30 Belvárosi Sportközpont karácsonyi összefogása ma elérkezett a legszebb pillanatához: átadhattuk az Anyaoltalmazó Alapítvány által támogatott<br>- Rajzfoglalkozások átmozgató tornával nyugdíjasoknak!<br>- A közösségépítő, átmozgató tornával egybekötött foglalkozást minden héten kedden 10-12 óráig tartjuk. Csatlakozni folyamatosan lehet.</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Kőér utcai uszoda** (X.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Gazdagréti Tanuszoda** (XI.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Egyéb változás] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Nyitóoldal](https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ Medencebeosztás (2026.12.21 - 2026.12.27)<br>+ Medencebeosztás (2026.12.28 - 2027.01.03)<br>+ Medencebeosztás (2027.01.04 - 2027.01.10)<br>+ 25m medence pályabeosztás (2026.12.21 - 2026.12.27)<br>+ 50m medence pályabeosztás (2026.12.21 - 2026.12.27)<br>+ 25m medence pályabeosztás (2026.12.28 - 2027.01.03)<br>+ 50m medence pályabeosztás (2026.12.28 - 2027.01.03)<br>+ 25m medence pályabeosztás (2027.01.04 - 2027.01.10)<br>- Medencebeosztás<br>- https://nsu.hu/wp-content/uploads/2026/12/25m-palyabeosztas-2026.12.21.-12.27.jpg<br>- 50m medence pályabeosztás</details>
+- **[Akció, hír] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Akció, hír] Hajós Alfréd Nemzeti Sportuszoda** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Akció, hír] Duna Aréna** (XIII.): [Híreink](https://nsu.hu/nsu/hirek/)
+  <details><summary>Részletek</summary>+ Új ár- és díjszabás 2027. január 4-től<br>+ Tájékoztatjuk kedves Vendégeinket és Partnereinket, hogy 2027. január 4. napján új ár- és díjszabás lép hatályba a Nemzeti Sportügynökség létesítményeiben. A teljes ár- és díjszabás<br>- Magyarország–Brazília: 70 év közös futballtörténete<br>- Szeretettel várunk mindenkit egy izgalmas, a magyar–brazil futballkapcsolatot körüljáró pódiumbeszélgetésre, ahol legendák, személyes történetek és kulisszatitkok idézik meg két futballnemzet találkozásait. A gólokról maguk a</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2721<br>+ Találatok: 2721<br>+ Találatok: 2721<br>- Találatok: 2709<br>- Találatok: 2709<br>- Találatok: 2709</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3274<br>+ Találatok: 3274<br>+ Találatok: 3274<br>- Találatok: 3264<br>- Találatok: 3264<br>- Találatok: 3264</details>
+- **[Egyéb változás] Kastélydombi Uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/kastelydombi-uszoda/)
+  <details><summary>Részletek</summary>+ 2026. december (2)</details>
+- **[Akció, hír] Kastélydombi Uszoda** (XVIII.): [Hírek](https://www.varosgazda18.hu/hirek/)
+  <details><summary>Részletek</summary>+ 2026. december (2)</details>
+- **[Akció, hír] Kastélydombi Uszoda** (XVIII.): [Karrier, álláshirdetések](https://www.varosgazda18.hu/karrier/)
+  <details><summary>Részletek</summary>+ Villanyszerelő<br>+ Vízvezeték-szerelő<br>+ 2026. december (2)<br>- Gépkezelő<br>- Intézménytakarító<br>- Nehézgépkezelő<br>- Parkgondozó<br>- Uszodamester</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/vilmos-endre-sportcentrum/)
+  <details><summary>Részletek</summary>+ 2026. december 19. és 2027. január 16.<br>+ Várható nyitás: 2027. január 16.<br>+ 2026. december (2)<br>- Tisztelt Vendégeink!<br>- Tájékoztatjuk Önöket, hogy a Vilmos Endre (Malév) Uszoda az alábbi időpontokban:<br>- 2026 december 18. / péntek / 18:00-20:00 óra között<br>- zártkörű rendezvény miatt a lakosság részére<br>- 2026. december 19. és 2027. január 3.<br>- Várható nyitás: 2027. január 4.</details>
+- **[Akció, hír] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Hírek](https://www.varosgazda18.hu/hirek/)
+  <details><summary>Részletek</summary>+ 2026. december (2)</details>
+- **[Akció, hír] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Karrier, álláshirdetések](https://www.varosgazda18.hu/karrier/)
+  <details><summary>Részletek</summary>+ Villanyszerelő<br>+ Vízvezeték-szerelő<br>+ 2026. december (2)<br>- Gépkezelő<br>- Intézménytakarító<br>- Nehézgépkezelő<br>- Parkgondozó<br>- Uszodamester</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Park Uszoda (Városház u. 40.)** (XVIII.): [Nyitóoldal](https://varosgazda18.hu/park-uszoda-es-strand/)
+  <details><summary>Részletek</summary>+ 2026. december (2)</details>
+- **[Akció, hír] Park Uszoda (Városház u. 40.)** (XVIII.): [Hírek](https://www.varosgazda18.hu/hirek/)
+  <details><summary>Részletek</summary>+ 2026. december (2)</details>
+- **[Akció, hír] Park Uszoda (Városház u. 40.)** (XVIII.): [Karrier, álláshirdetések](https://www.varosgazda18.hu/karrier/)
+  <details><summary>Részletek</summary>+ Villanyszerelő<br>+ Vízvezeték-szerelő<br>+ 2026. december (2)<br>- Gépkezelő<br>- Intézménytakarító<br>- Nehézgépkezelő<br>- Parkgondozó<br>- Uszodamester</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Székesfehérvár<br>+ Pécs<br>- Debrecen<br>- Szigetszentmiklós</details>
 
 ## 2026-12-21
 
