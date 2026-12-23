@@ -1,8 +1,99 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-22 07:07. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-23 07:08. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-23
+
+- **[Szolgáltatás] BGYH Zrt. (12 fürdő közös honlapja)** (): [Nyitóoldal](https://www.budapestgyogyfurdoi.hu/)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!<br>- Fürdőzés este 10 óráig<br>- Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Kedvezményes bérletek](https://www.budapestgyogyfurdoi.hu/ajanlataink/kedvezmenyes-berletek)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Téli ajánlatok</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Reggeli Budapest bérlet](https://www.budapestgyogyfurdoi.hu/ajanlataink/reggeli-budapest-berlet)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Téli ajánlatok</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Nyugdíjas szerda](https://www.budapestgyogyfurdoi.hu/ajanlataink/nyugdijas-szerda)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Téli ajánlatok</details>
+- **[Akció, hír] BGYH Zrt. (12 fürdő közös honlapja)** (): [Ajánlataink](https://www.budapestgyogyfurdoi.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!<br>+ Téli ajánlatok<br>+ Menekülj el a téli hideg elől és fedezd fel a Széchenyi fürdő ünnepi világát!</details>
+- **[Ár] Lukács Gyógyfürdő és Uszoda** (II.): [Árak](https://www.lukacsfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi árakkal üzemel.<br>+ és üzemi baleset esetén<br>- és üzemi ellátás esetén</details>
+- **[Akció, hír] Császár-Komjádi Béla Sportuszoda** (II.): [Nyitóoldal](https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/)
+  <details><summary>Részletek</summary>+ Technikai probléma miatt a<br>+ Császár 50m-es medence 2026.12.27.-2027.01.03-ig zárva tart.<br>+ Tervezett nyitás: 2026.01.04. Hétfő<br>+ Ezen időszakban a szabad sávok függvényében, előre meghirdetett időpontokban a Császár 25m-es és Komjádi 50m-es medencét is lehet használni!<br>- FIGYELEM!<br>- DECEMBER 22-én TECHNIKAI PROBLÉMA MIATT A NAGYKÖZÖNSÉG SZÁMÁRA AZ USZODA 06:00-12:00-ig ZÁRVA TART!<br>- TERVEZETT NYITÁS 12:00.</details>
+- **[Nyitvatartás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ kedd<br>+ Létesítmény zárva tart<br>- csütörtök</details>
+- **[Ár] Vasas uszoda** (II.): [Árak](https://pasaretsport.hu/arak/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [Hírek](https://pasaretsport.hu/hirek/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/](https://pasaretsport.hu/hirek/hip-hop-orak-szeptembertol/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/6695/](https://pasaretsport.hu/hirek/6695/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Akció, hír] Vasas uszoda** (II.): [https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/](https://pasaretsport.hu/hirek/kerjuk-ajanlja-fel-adoja-1-szazalekat/)
+  <details><summary>Részletek</summary>- BEZÁR</details>
+- **[Szolgáltatás] Csillaghegyi Strand- és Élményfürdő** (III.): [Nyitóoldal](https://csillaghegyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Téli AQUAMAZE edzésprogramok<br>- Őszi aquamaze edzésprogramok</details>
+- **[Ár] Csillaghegyi Strand- és Élményfürdő** (III.): [Árak](https://csillaghegyifurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi árakkal üzemel. Ebben az időszakban a kerületi nyugdíjas kedvezményes belépőjegy nem vásárolható.<br>- 2026. december 18. - 2027. január 6. között a kerületi nyugdíjas kedvezményes belépőjegy nem vásárolható.</details>
+- **[Ár] Csillaghegyi Strand- és Élményfürdő** (III.): [Árak](https://www.csillaghegyifurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi árakkal üzemel. Ebben az időszakban a kerületi nyugdíjas kedvezményes belépőjegy nem vásárolható.<br>- 2026. december 18. - 2027. január 6. között a kerületi nyugdíjas kedvezményes belépőjegy nem vásárolható.</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajánlataink](https://csillaghegyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Téli AQUAMAZE edzésprogramok<br>- Őszi aquamaze edzésprogramok</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Privát fürdőzés](https://csillaghegyifurdo.hu/ajanlataink/privat-furdozes)
+  <details><summary>Részletek</summary>+ Téli AQUAMAZE edzésprogramok<br>- Őszi aquamaze edzésprogramok</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajándékozz egészséget! Ajándékkártya és utalvány](https://csillaghegyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>+ Téli AQUAMAZE edzésprogramok<br>- Őszi aquamaze edzésprogramok</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Jelentkezési lap egyesületi tagok részére](https://tve1887.hu/wp-content/uploads/2026/03/Jelentkezesi-lap-Egyesuleti-Tagok-reszere_uszotabor_2026.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Dandár Gyógyfürdő** (IX.): [Árak](https://dandarfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi árakkal üzemel.</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Dagály Termálfürdő, Strandfürdő és Uszoda** (XIII.): [Ár- és díjszabás](https://nsu.hu/wp-content/uploads/2026/12/17_Dagaly-Furdo_20270104.pdf)
+  <details><summary>Részletek</summary>Új ár: (1.) Letét: 2000 Ft. A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül. A délutáni úszójegyhez nincs letét.<br>Új ár: Úszójegy ( 4.) (2 óra időtartamban) +2000 Ft letéti díj ( 1.) ellenében váltható 2 283,46 Ft 2 900,00 Ft<br>Megszűnt ár: (1.) Letét: 1600 Ft. A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül. A délutáni úszójegyhez nincs letét.<br>Megszűnt ár: Úszójegy ( 4.) (2 óra időtartamban) +1600 Ft letéti díj ( 1.) ellenében váltható 2 283,46 Ft 2 900,00 Ft<br>+ 5 alkalmas masszázs ( Frissítő, Stresszoldó) bérlet 20 &#x27; (5.) 17 007,87 Ft 21 600,00 Ft<br>+ 10 alkalmas Masszázs (Frissítő, Stressoldó )bérlet 20 &#x27; ( 5.) 34 015,75 Ft 43 200,00 Ft<br>+ 5 alkalmas masszázs ( Frissítő, Stresszoldó) bérlet 45 &#x27; ( 5.) 31 456,69 Ft 39 950,00 Ft<br>+ 10 alkalmas masszázs ( frissítő, Stresszoldó ) bérlet 45 &#x27; (5.) 62 952,76 Ft 79 950,00 Ft<br>+ Gyógyvizes gyógymedence (30 perc) ( 6.) 2 598,43 Ft 3 300,00 Ft<br>+ Orvosi gyógymasszázs (20 perc) (6.) 2 440,94 Ft 3 100,00 Ft<br>+ A NEAK által igénybevehető szolgáltatások hétfőtől-péntekig 7:00-tól 17:00-ig vehetők igénybe!<br>- 5 alkalmas masszázs ( Frissítő, Aroma) bérlet 20 &#x27; (5.) 17 007,87 Ft 21 600,00 Ft<br>- 10 alkalmas Masszázs (Frissítő, Aroma )bérlet 20 &#x27; ( 5.) 34 015,75 Ft 43 200,00 Ft<br>- 5 alkalmas masszázs ( Frissítő, Aroma) bérlet 45 &#x27; ( 5.) 31 456,69 Ft 39 950,00 Ft<br>- 10 alkalmas masszázs ( frissítő, Aroma ) bérlet 45 &#x27; (5.) 62 952,76 Ft 79 950,00 Ft<br>- Gyógyvizes gyógymedence (30 perc) ( 6.) 2 440,94 Ft 3 100,00 Ft<br>- Orvosi gyógymasszázs (20 perc) (6.) 2 598,43 Ft 3 300,00 Ft</details>
+- **[Szolgáltatás] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Nyitóoldal](https://www.szechenyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!<br>- Fürdőzés este 10 óráig<br>- Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Karácsonyi ajánlataink](https://www.szechenyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton<br>+ Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Ajándékozz egészséget](https://www.szechenyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Zsigmondy Klubkártya](https://www.szechenyifurdo.hu/ajanlataink/zsigmondy-klubkartya)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Budapesti kedvezmények](https://www.szechenyifurdo.hu/ajanlataink/kedvezmenyes-furdobelepo-a-budapestgo-alkalmazasban-vasarolt-kozossegi-kozlekedesi-berlettel)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Kézműves Szappan](https://www.szechenyifurdo.hu/ajanlataink/budapest-spas-kezmuves-szappan)
+  <details><summary>Részletek</summary>+ Évzáró szaunamaraton</details>
+- **[Ár] Paskál Gyógy- és Strandfürdő** (XIV.): [Árak](https://paskalfurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. és 2027. január 6. közötti időszakban a fürdő 8 és 20 óra között hétvégi árakkal üzemel.</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2730<br>+ Találatok: 2730<br>+ Találatok: 2730<br>- Találatok: 2721<br>- Találatok: 2721<br>- Találatok: 2721</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3288<br>+ Találatok: 3288<br>+ Találatok: 3288<br>- Találatok: 3274<br>- Találatok: 3274<br>- Találatok: 3274</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Pesterzsébeti Gyógy- és Strandfürdő** (XX.): [Árak](https://pesterzsebetifurdo.hu/arak-2026)
+  <details><summary>Részletek</summary>+ 2026. december 18. (péntek) és 2027. január 6. (szerda) közötti időszakban a fürdő hétvégi árakkal üzemel.</details>
+- **[Szolgáltatás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Budapest III. ker., Táborhegy<br>+ Budapest XI. ker., Citadella<br>- Ecser<br>- Székesfehérvár</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-22
 

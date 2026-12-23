@@ -3,7 +3,7 @@ Felnőtt belépő 3 543,31 Ft 4 500,00 Ft 3 858,27 Ft 4 900,00 Ft
 Gyermek (3-14 éves korig), nyugdíjas, diák belépő (2.) 2 322,83 Ft 2 950,00 Ft 2 992,13 Ft 3 800,00 Ft
 Sportolói belépő 748,03 Ft 950,00 Ft 826,77 Ft 1 050,00 Ft
 984,25 Ft 1 250,00 Ft 984,25 Ft 1 250,00 Ft
-Úszójegy ( 4.) (2 óra időtartamban) +1600 Ft letéti díj ( 1.) ellenében váltható 2 283,46 Ft 2 900,00 Ft
+Úszójegy ( 4.) (2 óra időtartamban) +2000 Ft letéti díj ( 1.) ellenében váltható 2 283,46 Ft 2 900,00 Ft
 Családi jegy l. (1 felnőtt, 2 gyermek) 4 488,19 Ft 5 700,00 Ft 5 157,48 Ft 6 550,00 Ft
 Családi jegy ll. (2 felnőtt, 2 gyermek) 7 559,06 Ft 9 600,00 Ft 8 700,79 Ft 11 050,00 Ft
 Családi jegy lll. (1 felnőtt, 3 gyermek) 5 944,88 Ft 7 550,00 Ft 6 889,76 Ft 8 750,00 Ft
@@ -29,10 +29,10 @@ Stresszoldó masszázs (45 perc) 6 968,50 Ft 8 850,00 Ft
 Prémium relax masszázs ( 20 ') 5 393,70 Ft 6 850,00 Ft
 Prémium relax masszázs ( 45') 8 622,05 Ft 10 950,00 Ft
 Páros masszázs 45 ' 14 133,86 Ft 17 950,00 Ft
-5 alkalmas masszázs ( Frissítő, Aroma) bérlet 20 ' (5.) 17 007,87 Ft 21 600,00 Ft
-10 alkalmas Masszázs (Frissítő, Aroma )bérlet 20 ' ( 5.) 34 015,75 Ft 43 200,00 Ft
-5 alkalmas masszázs ( Frissítő, Aroma) bérlet 45 ' ( 5.) 31 456,69 Ft 39 950,00 Ft
-10 alkalmas masszázs ( frissítő, Aroma ) bérlet 45 ' (5.) 62 952,76 Ft 79 950,00 Ft
+5 alkalmas masszázs ( Frissítő, Stresszoldó) bérlet 20 ' (5.) 17 007,87 Ft 21 600,00 Ft
+10 alkalmas Masszázs (Frissítő, Stressoldó )bérlet 20 ' ( 5.) 34 015,75 Ft 43 200,00 Ft
+5 alkalmas masszázs ( Frissítő, Stresszoldó) bérlet 45 ' ( 5.) 31 456,69 Ft 39 950,00 Ft
+10 alkalmas masszázs ( frissítő, Stresszoldó ) bérlet 45 ' (5.) 62 952,76 Ft 79 950,00 Ft
 Frissítő masszázs (20 perc) 3 779,53 Ft 4 800,00 Ft
 Frissítő masszázs (45 perc) 6 968,50 Ft 8 850,00 Ft
 Úszósapka (db) 2 047,24 Ft 2 600,00 Ft
@@ -64,12 +64,50 @@ vizilabda Ft/óra 14 015,75 Ft 17 800,00 Ft
 25 m-es medence medence fele - vizilabda Ft/óra 11 181,10 Ft 14 200,00 Ft
 Tanmenence úszósáv bérlés Ft/óra 3 740,16 Ft 4 750,00 Ft
 Tanmenence teljes medence Ft/óra 22 440,94 Ft 28 500,00 Ft
-Gyógyvizes gyógymedence (30 perc) ( 6.) 2 440,94 Ft 3 100,00 Ft
-Orvosi gyógymasszázs (20 perc) (6.) 2 598,43 Ft 3 300,00 Ft
+Gyógyvizes gyógymedence (30 perc) ( 6.) 2 598,43 Ft 3 300,00 Ft
+Orvosi gyógymasszázs (20 perc) (6.) 2 440,94 Ft 3 100,00 Ft
 Víz alatti sugármasszázs - tangentor kád (15 perc) (6.) 1 068,66 Ft 1 350,00 Ft
 nem jogosít.
+A jegy, illetve bérlet vásárlásával elfogadják a fürdő házirendjében foglaltakat!
+Értékmegőrző: 1200,- Ft, értékmegőrző letéti díj: 500,- Ft
+Fürdőnk által elfogadott kártyák, utalványok: AYCM 3XL, MVM
+SZÉP Kártya elfogadóhely
+Az esetleges technikai hibából eredő kártya elutasításáért Társaságunk nem vállal felelősséget.
+a 01-es gyógyvizes gyógymedence ellátást.
+A NEAK által igénybevehető szolgáltatások hétfőtől-péntekig 7:00-tól 17:00-ig vehetők igénybe!
+Nyitva tartás: hétfő - vasárnap 6:00-20:00. A medencéket, illetve a medencetereket legkésőbb 19.30-kor szíveskedjenek elhagyni.
+Az úszómedencéket kizárólag úszósapkával lehet igénybe venni!
+(7.) Szauna felöntés jegy a megváltott wellnes napijeggyel együtt érvényes. Bérletes vendégek esetében is szükséges a jegytípus megváltása, a szolgáltatást igénybe vétele esetén.
+(6.) NEAK finanszírozások esetében a letét összege, az alábbiak szerint változik:
+Gyógyvizes gyógymedence és masszázs letéti díj: 1400 Ft
+Tangentor letéti díj: 3100 Ft
+A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül.
+Amennyiben 01-es gyógyvizes gyógymedence szerepel a kezelőlapon, annak kifizetése minden esetben kötelező akkor is, ha nem kívánja igénybe venni
+A masszázs szolgáltatások csak 14 éves kortól vehetőek igénybe.
+Csak masszázs szolgáltatás igénybevétele esetén 5000 Ft kauciós díjat szükséges fizetni. Ez a jegytípus időkorlátokhoz kötött:
+20 perces csak masszázs jegy időkorlát: 55 perc bent tartózkodás
+45 perces csak masszázs jegy időkorlát: 75 perc bent tartózkodás
+60 perces csak masszázs jegy időkorlát: 90 perc bent tartózkodás. Amennyiben az időkorlát túllépésre kerül, a kauciós díj nem visszatéríthető.
+Bérletek letéti díja: 2900 Ft. A letét kizárólag készpénzben lehetséges. A letét a bérlet utolsó alkalma felhasználása után visszafizetésre kerül.
+(4.) Úszójegy használati feltételek: Tárgyév január 1 - december 31-ig hétfőtől-péntekig reggel 6:00 - 8:00 és 17:30 - 19:30 között vehetők igénybe.
+A 10, 15 és 50 alkalmas úszóbérletek érvényessége tárgyév december 31-e.
+Bérletek letéti díja: 2900 Ft. A letét kizárólag készpénzben lehetséges. A letét a bérlet utolsó alkalma felhasználása után visszafizetésre kerül.
+(5.) A masszázsbérlet a vásárlástól számított 6 hónapig érvényes. A bérlet nem névre szóló, fürdőbelépő megváltására, illetve fürdőszolgáltatás igénybevételére
+(2.) Gyermek belépőjegy: 3-14 éves kor közötti gyermekek részére. Nyugdíjas belépőjegyet nyugdíjas igazolás,
+65 éven felül személyi igazolvány, diák belépőjegyet érvényes, nappali tagozatos diákigazolvány felmutatásával biztosítunk.
+14 éven aluli gyermekek csak felnőtt kíséretében léphetnek a Fürdő területére.
+(3.) A 15, 50 és 180 alkalmas bérletek érvényessége tárgyév december 31-e.
+A csoportos bérletek kivételével, egy alkalomra egy belépő váltható.
+Egyéb
+Medence bérlés
+NEAK (TB) finanszírozott szolgáltatások
+NEAK (TB) finanszírozott
+szolgáltatások
+Dagály Gyógy- és Strandfürdő ár- és díjszabás
+Cím: 1138 Budapest, Népfürdő utca 28-30.
+Hétköznap Hétvége és munkaszüneti nap
 17.
-(1.) Letét: 1600 Ft. A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül. A délutáni úszójegyhez nincs letét.
+(1.) Letét: 2000 Ft. A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül. A délutáni úszójegyhez nincs letét.
 Egyéb
 Dagály Gyógy- és Strandfürdő ár- és díjszabás
 Cím: 1138 Budapest, Népfürdő utca 28-30.
@@ -83,41 +121,3 @@ Wellness részleg (14 éves kor felett használható) használatához napi jegy 
 szükséges
 Hétköznap
 Érvényes: 2027. január 4. napjától
-Egyéb
-Medence bérlés
-NEAK (TB) finanszírozott szolgáltatások
-NEAK (TB) finanszírozott
-szolgáltatások
-Dagály Gyógy- és Strandfürdő ár- és díjszabás
-Cím: 1138 Budapest, Népfürdő utca 28-30.
-Hétköznap Hétvége és munkaszüneti nap
-(2.) Gyermek belépőjegy: 3-14 éves kor közötti gyermekek részére. Nyugdíjas belépőjegyet nyugdíjas igazolás,
-65 éven felül személyi igazolvány, diák belépőjegyet érvényes, nappali tagozatos diákigazolvány felmutatásával biztosítunk.
-14 éven aluli gyermekek csak felnőtt kíséretében léphetnek a Fürdő területére.
-(3.) A 15, 50 és 180 alkalmas bérletek érvényessége tárgyév december 31-e.
-A csoportos bérletek kivételével, egy alkalomra egy belépő váltható.
-Bérletek letéti díja: 2900 Ft. A letét kizárólag készpénzben lehetséges. A letét a bérlet utolsó alkalma felhasználása után visszafizetésre kerül.
-(4.) Úszójegy használati feltételek: Tárgyév január 1 - december 31-ig hétfőtől-péntekig reggel 6:00 - 8:00 és 17:30 - 19:30 között vehetők igénybe.
-A 10, 15 és 50 alkalmas úszóbérletek érvényessége tárgyév december 31-e.
-Bérletek letéti díja: 2900 Ft. A letét kizárólag készpénzben lehetséges. A letét a bérlet utolsó alkalma felhasználása után visszafizetésre kerül.
-(5.) A masszázsbérlet a vásárlástól számított 6 hónapig érvényes. A bérlet nem névre szóló, fürdőbelépő megváltására, illetve fürdőszolgáltatás igénybevételére
-A masszázs szolgáltatások csak 14 éves kortól vehetőek igénybe.
-Csak masszázs szolgáltatás igénybevétele esetén 5000 Ft kauciós díjat szükséges fizetni. Ez a jegytípus időkorlátokhoz kötött:
-20 perces csak masszázs jegy időkorlát: 55 perc bent tartózkodás
-45 perces csak masszázs jegy időkorlát: 75 perc bent tartózkodás
-60 perces csak masszázs jegy időkorlát: 90 perc bent tartózkodás. Amennyiben az időkorlát túllépésre kerül, a kauciós díj nem visszatéríthető.
-(6.) NEAK finanszírozások esetében a letét összege, az alábbiak szerint változik:
-Gyógyvizes gyógymedence és masszázs letéti díj: 1400 Ft
-Tangentor letéti díj: 3100 Ft
-A letét fizetése kizárólag készpénzben lehetséges. A letét 2 órán belüli távozás esetén visszafizetésre kerül.
-Amennyiben 01-es gyógyvizes gyógymedence szerepel a kezelőlapon, annak kifizetése minden esetben kötelező akkor is, ha nem kívánja igénybe venni
-a 01-es gyógyvizes gyógymedence ellátást.
-A NEAK által igénybevehető szolgáltatások hétfőtől-péntekig 7:00-tól 16:30-ig vehetők igénybe!
-Nyitva tartás: hétfő - vasárnap 6:00-20:00. A medencéket, illetve a medencetereket legkésőbb 19.30-kor szíveskedjenek elhagyni.
-Az úszómedencéket kizárólag úszósapkával lehet igénybe venni!
-(7.) Szauna felöntés jegy a megváltott wellnes napijeggyel együtt érvényes. Bérletes vendégek esetében is szükséges a jegytípus megváltása, a szolgáltatást igénybe vétele esetén.
-A jegy, illetve bérlet vásárlásával elfogadják a fürdő házirendjében foglaltakat!
-Értékmegőrző: 1200,- Ft, értékmegőrző letéti díj: 500,- Ft
-Fürdőnk által elfogadott kártyák, utalványok: AYCM 3XL, MVM
-SZÉP Kártya elfogadóhely
-Az esetleges technikai hibából eredő kártya elutasításáért Társaságunk nem vállal felelősséget.
