@@ -1,8 +1,65 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-23 07:08. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-24 07:08. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-24
+
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ szerda<br>- péntek</details>
+- **[Szolgáltatás] Csillaghegyi Strand- és Élményfürdő** (III.): [Nyitóoldal](https://csillaghegyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Évindító Szaunamaraton<br>+ Indítsd az új évet feltöltődve<br>- Fürdőzés este 10 óráig<br>- Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajánlataink](https://csillaghegyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>+ Évindító Szaunamaraton<br>+ Indítsd az új évet feltöltődve</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Privát fürdőzés](https://csillaghegyifurdo.hu/ajanlataink/privat-furdozes)
+  <details><summary>Részletek</summary>+ Évindító Szaunamaraton</details>
+- **[Akció, hír] Csillaghegyi Strand- és Élményfürdő** (III.): [Ajándékozz egészséget! Ajándékkártya és utalvány](https://csillaghegyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>+ Évindító Szaunamaraton</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Online fürdőbelépő](https://www.aquaworldresort.hu/hu/aquaworld/online_jegyvasarlas)
+  <details><summary>Részletek</summary>+ SZILVESTERI AQUA PARTY<br>+ SOLD OUT! - Minden jegy elkelt!</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Nyéki Imre Uszoda** (XI.): [Híreink](https://sport.ujbuda.hu/Hireink)
+  <details><summary>Részletek</summary>+ Jégre fel! A Bikás-parki korcsolyapálya ünnepi nyitvatartási rendje<br>- Tájékoztatás a Nyéki Imre Uszoda vízminőségéről és működéséről</details>
+- **[Egyéb változás] Tüskecsarnok uszodakomplexum** (XI.): [Nyitóoldal](https://tuskecsarnok.hu/sportuszoda/)
+  <details><summary>Részletek</summary>+ 2027. január 4-10<br>+ Kedd: 6:00–16:00 között 2 sáv szabad.<br>+ Hétfő: 8:00–14:00 között 10 sáv szabad.<br>+ Kedd: 8:00–14:00 között 10 sáv szabad, kivéve 12:00–13:00 között 8 sáv szabad.<br>+ Szerda: 8:00–14:00 között 10 sáv szabad.<br>+ Csütörtök: 8:00–14:00 között 10 sáv szabad, kivéve 11:00-12:00 között 8 sáv szabad.<br>+ 6:00–17:30 között 4 sáv szabad, kivéve szombaton 9:00–10:00 között, amikor 3 sáv szabad.<br>+ 6:00–17:30 között 15 sáv szabad, kivéve 9:00–10:00 között 10 sáv, 10:00–11:00 között 4 sáv szabad.<br>- 2026. december 7–13<br>- Kedd: 6:00–16:00 között 2 sáv szabad, 12:00-14:00 között 1 sáv szabad.<br>- Hétfő: 8:00–14:00 között 5 sáv szabad.<br>- Kedd: 8:00–14:00 között 5 sáv szabad, kivéve 12:00–13:00 között 4 sáv szabad.<br>- Szerda: 8:00–14:00 között 5 sáv szabad, kivéve 11:00-13:00 között 4 sáv szabad.<br>- Csütörtök: 8:00–14:00 között 10 sáv szabad.<br>- 6:00–17:30 között 4 sáv szabad, kivéve szombaton 14:00–17:00 között, amikor nincs szabad sáv.<br>- 6:00–17:30 között 15 sáv szabad, kivéve 9:00–10:00 között 8 sáv, 10:00–11:00 között 4 sáv szabad.</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Akció, hír] Sport11** (XI.): [Híreink](https://sport.ujbuda.hu/Hireink)
+  <details><summary>Részletek</summary>+ Jégre fel! A Bikás-parki korcsolyapálya ünnepi nyitvatartási rendje<br>- Tájékoztatás a Nyéki Imre Uszoda vízminőségéről és működéséről</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ Híreink<br>+ Áldott, békés karácsonyt kívánunk!<br>+ dec. 24, 2026<br>+ Elhunyt dr. Szilágyi György<br>+ dec. 24, 2026<br>+ Elhunyt dr. Szilágyi György<br>+ dec. 24, 2026<br>+ Híreink<br>- Béres Gergely: &quot;Az ősz végére kovácsolódott össze igazán a csapat&quot;</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2739<br>+ Találatok: 2739<br>+ Találatok: 2739<br>- Találatok: 2730<br>- Találatok: 2730<br>- Találatok: 2730</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3301<br>+ Találatok: 3301<br>+ Találatok: 3301<br>- Találatok: 3288<br>- Találatok: 3288<br>- Találatok: 3288</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Híreink](https://bvsc.hu/hireink)
+  <details><summary>Részletek</summary>+ 2026. december 24.<br>+ Áldott, békés karácsonyt kívánunk!<br>+ A BVSC-Zugló vezetősége, Szatmáry Kristóf elnök, Szentpáli Gábor ügyvezető elnök, valamint Tóth Sándor alelnök nevében szeretnénk minden sportolónknak, edzőnknek, szurkolónknak áldott, békés karácsonyt kívánni!<br>+ 2026. december 24.<br>+ Elhunyt dr. Szilágyi György<br>+ 84 éves korában elhunyt dr. Szilágyi György, a magyar labdarúgó-válogatott és a BVSC korábbi csapatorvosa.<br>+ 2026. december 24.<br>- Bajnoki rangadó a tabella első helyéért<br>- Két hét után újra bajnoki mérkőzés vár női röplabdázóinkra! Daróczi Gergely tanítványai szombaton az UTE U23-as csapatát fogadják hazai pályán a női NB I Liga 7. fordulójában. A rangadó előtt vezetőedzőnk mellett szélső ütőnk, Botyánszki Fanni mesélt várakozásairól.<br>- 2026. december 03.<br>- Saját kezünkben a sorsunk<br>- A férfi vízilabda Eurokupa csoportkörének 5. fordulója komoly téttel bírt a BVSC-Manna ABC szempontjából, Varga Dániel tanítványai pedig óriásit harcolva, legyőzték otthon a Budvát. A mieink 14-12-re diadalmaskodtak a montenegróiak ellen!<br>- 2026. december 03.</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Diósd<br>- Pécs</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Úszásoktatás | 4+ év |](https://stilianos.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-23
 
