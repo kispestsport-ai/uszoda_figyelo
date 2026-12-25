@@ -1,8 +1,45 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-24 07:08. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-25 07:11. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-25
+
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ csütörtök<br>- szombat</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Jelentkezési lap egyesületi tagok részére](https://tve1887.hu/wp-content/uploads/2026/03/Jelentkezesi-lap-Egyesuleti-Tagok-reszere_uszotabor_2026.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Nyitvatartás] MOM Sport** (XII.): [Nyitóoldal](https://www.momsport.hu/)
+  <details><summary>Részletek</summary>+ Ünnepi nyitvatartás<br>- Karbantartási munkálatok wellness részlegünkön</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2747<br>+ Találatok: 2747<br>+ Találatok: 2747<br>- Találatok: 2739<br>- Találatok: 2739<br>- Találatok: 2739</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3311<br>+ Találatok: 3311<br>+ Találatok: 3311<br>- Találatok: 3301<br>- Találatok: 3301<br>- Találatok: 3301</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Debrecen<br>+ Budapest XV. kerület<br>+ Szigetszentmiklós<br>- Diósd<br>- Budapest III. ker., Táborhegy<br>- Budapest XI. ker., Citadella</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-24
 
