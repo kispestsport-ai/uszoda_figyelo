@@ -1,8 +1,69 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-28 07:19. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-29 07:45. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-29
+
+- **[Akció, hír] BGYH Zrt. (12 fürdő közös honlapja)** (): [Nyitóoldal](https://www.budapestgyogyfurdoi.hu/)
+  <details><summary>Részletek</summary>+ Téli ajánlatok<br>+ Menekülj el a téli hideg elől és fedezd fel a Széchenyi fürdő ünnepi világát!<br>- Évzáró szaunamaraton<br>- Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Kedvezményes bérletek](https://www.budapestgyogyfurdoi.hu/ajanlataink/kedvezmenyes-berletek)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Reggeli Budapest bérlet](https://www.budapestgyogyfurdoi.hu/ajanlataink/reggeli-budapest-berlet)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Ár] BGYH Zrt. (12 fürdő közös honlapja)** (): [Nyugdíjas szerda](https://www.budapestgyogyfurdoi.hu/ajanlataink/nyugdijas-szerda)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Akció, hír] BGYH Zrt. (12 fürdő közös honlapja)** (): [Ajánlataink](https://www.budapestgyogyfurdoi.hu/ajanlataink)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton<br>- Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ hétfő<br>- szerda</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Nyitóoldal](https://www.aquaworldresort.hu/)
+  <details><summary>Részletek</summary>Új ár: 36.875 HUF fő/éjtől<br>+ Chill out - Wellnesspihenés Aquaworld-élményekkel<br>+ 2 nap / 1 éjszaka</details>
+- **[Ár] V.30 Belvárosi Sportközpont** (V.): [Árlista](https://www.v30sportkozpont.hu/arlista/)
+  <details><summary>Részletek</summary>+ TRAIN &amp; GO ÁRLISTA<br>+ MASSZÁZS ÁRLISTA<br>+ MASSAGE PRICELIST<br>+ SWIM &amp; GO USZODA, ÚSZÁSOKTATÁS, BABAÚSZÁS, AQUAFITNESZ ÁRLISTA<br>+ Érdekel a falmászás is!<br>+ A wellnessrészlegben 14 éves kor alatti vendégek nem tartózkodhatnak, 16 éves kor alatti vendégek pedig szülői felügyelettel vehetik igénybe.<br>+ Érdekel a falmászás is!<br>+ TRAIN &amp; GO EDZŐTEREM, FITNESZ, PRAMA, KISCSOPORTOS ÓRA ÁRLISTA<br>- TRAIN &amp; GO EDZŐTEREM, FITNESZ, PRAMA, CSOPORTOS ÓRA BEVEZETŐ ÁRLISTA<br>- WELLNESS &amp; GO BEVEZETŐ ÁRLISTA<br>- A wellness részlegben 14 éves kor alatti vendégek nem tartózkodhatnak, 16 éves kor alatti vendégek pedig szülői felügyelettel vehetik igénybe.<br>- SWIM &amp; GO USZODA, ÚSZÁSOKTATÁS, BABAÚSZÁS, AQUAFITNESZ BEVEZETŐ ÁRLISTA<br>- ¹Láncbérlet: Azon vendégek számára, akik rendelkeznek érvényes csoportos úszásoktatás bérlettel.<br>- TRAIN &amp; GO GYM, FITNESS, PRAMA, GROUP TRAINING INTRODUCTORY PRICELIST<br>- *For visitors holding a registered permanent address from district V. exclusively.<br>- The price are in HUF and include the respective VAT. There is no possibility of accepting claims related to payment or invoicing once the visitor has left the cash desk.</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Nyitvatartás] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Nyitóoldal](https://www.szechenyifurdo.hu/)
+  <details><summary>Részletek</summary>+ Fürdőzés este 10 óráig<br>+ Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig<br>- Évzáró szaunamaraton<br>- Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Karácsonyi ajánlataink](https://www.szechenyifurdo.hu/ajanlataink)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton<br>- Hangolódj velünk az ünnepekre, és élj át egy igazán különleges téli élményt!</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Ajándékozz egészséget](https://www.szechenyifurdo.hu/ajanlataink/ajandekozz-egeszseget)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Zsigmondy Klubkártya](https://www.szechenyifurdo.hu/ajanlataink/zsigmondy-klubkartya)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Budapesti kedvezmények](https://www.szechenyifurdo.hu/ajanlataink/kedvezmenyes-furdobelepo-a-budapestgo-alkalmazasban-vasarolt-kozossegi-kozlekedesi-berlettel)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Akció, hír] Széchenyi Gyógyfürdő és Uszoda** (XIV.): [Kézműves Szappan](https://www.szechenyifurdo.hu/ajanlataink/budapest-spas-kezmuves-szappan)
+  <details><summary>Részletek</summary>- Évzáró szaunamaraton</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2786<br>+ Találatok: 2786<br>+ Találatok: 2786<br>- Találatok: 2780<br>- Találatok: 2780<br>- Találatok: 2780</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3352<br>+ Találatok: 3352<br>+ Találatok: 3352<br>- Találatok: 3341<br>- Találatok: 3341<br>- Találatok: 3341</details>
+- **[Új oldal] Kastélydombi Uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Vilmos Endre Sportcentrum uszoda** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Park Uszoda (Városház u. 40.)** (XVIII.): [Úszásoktatás](https://varosgazda18.hu/uszasoktatas/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Győr<br>+ Diósd<br>+ Erdőkertes<br>- Ecser<br>- Budapest III. ker., Táborhegy<br>- Székesfehérvár</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-28
 
