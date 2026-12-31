@@ -1,8 +1,39 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-30 07:09. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2026-12-31 07:11. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2026-12-31
+
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ szerda<br>- péntek</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Egyéb változás] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Nyitóoldal](https://bvsc.hu/)
+  <details><summary>Részletek</summary>+ Daróczi Gergely: Ez egy nagyon jó év volt, jó élményekkel, jó emberekkel<br>+ dec. 30, 2026<br>+ Daróczi Gergely: Ez egy nagyon jó év volt, jó élményekkel, jó emberekkel<br>+ dec. 30, 2026<br>+ Daróczi Gergely: Ez egy nagyon jó év volt, jó élményekkel, jó emberekkel<br>+ dec. 30, 2026<br>- NB II-es és NB III-as csapatokkal találkozunk a felkészülés során<br>- dec. 16, 2026</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2806<br>+ Találatok: 2806<br>+ Találatok: 2806<br>- Találatok: 2796<br>- Találatok: 2796<br>- Találatok: 2796</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3379<br>+ Találatok: 3379<br>+ Találatok: 3379<br>- Találatok: 3364<br>- Találatok: 3364<br>- Találatok: 3364</details>
+- **[Akció, hír] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Híreink](https://bvsc.hu/hireink)
+  <details><summary>Részletek</summary>+ 2026. december 30.<br>+ Daróczi Gergely: Ez egy nagyon jó év volt, jó élményekkel, jó emberekkel<br>+ Hamarosan 2026 végére érünk, így női röplabdacsapatunk vezetőedzőjével, Daróczi Gergellyel vetettünk számot az idei évvel kapcsolatban. Szó esett az előző szezonban szerzett ezüstéremről, az esztendő tanításairól illetve a 2027-es célokról és kívánságokról is.<br>+ 2026. december 30.<br>- A BVSC nyerte a veretlenek csatáját!<br>- Női röplabdázóink kiélezett mérkőzésen tartották itthon mind a három pontot az UTE U23-as csapata ellen, miután 3:1-re legyőzték a lila-fehér alakulatot a női NB I Liga 7. fordulójában. A mieink ezzel továbbra is százszázalékos mérleggel állnak a tabella élén! A fővárosi rangadó után feladóátlónk, Puskás Sára és vezetőedzőnk, Daróczi Gergely értékelte a látottakat.</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Pécs<br>+ Győr<br>+ Budapest XVIII. kerület<br>- Budapest III. ker., Táborhegy<br>- Biatorbágy<br>- Tura</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-30
 
