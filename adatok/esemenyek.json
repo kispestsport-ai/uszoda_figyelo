@@ -14370,5 +14370,424 @@
   "torolt_sorok": [],
   "uj_arak": [],
   "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Szilveszter a fürdőben",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/szilveszter-a-rudas-furdoben",
+  "uj_sorok": [
+   "A PROGRAMRA MINDEN JEGY ELKELT."
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "vasas",
+  "nev": "Vasas uszoda",
+  "kerulet": "II.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://pasaretsport.hu/",
+  "uj_sorok": [
+   "csütörtök"
+  ],
+  "torolt_sorok": [
+   "szombat"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Heti program",
+  "url": "https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Öltözői házirend",
+  "url": "https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "aquaworld",
+  "nev": "Aquaworld Resort Budapest",
+  "kerulet": "IV.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.aquaworldresort.hu/",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "SZILVESZTERI ajánlat Aqua Partyval",
+   "3 nap / 2 éjszaka",
+   "112.450 HUF fő / éjtől",
+   "✓ Aqua Party belépő"
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "112.450 HUF fő / éjtől"
+  ]
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "aquaworld",
+  "nev": "Aquaworld Resort Budapest",
+  "kerulet": "IV.",
+  "kategoria": "ar",
+  "oldal": "Online fürdőbelépő",
+  "url": "https://www.aquaworldresort.hu/hu/aquaworld/online_jegyvasarlas",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Animációs programok minden hétvégén és tanítási szünetekben."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "aquaworld",
+  "nev": "Aquaworld Resort Budapest",
+  "kerulet": "IV.",
+  "kategoria": "ar",
+  "oldal": "Árak, nyitvatartás",
+  "url": "https://www.aquaworldresort.hu/hu/aquaworld/elmenyfurdo_informaciok",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Animációs programok minden hétvégén és tanítási szünetekben."
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Pályázati felhívás Megyery Tamás Emlékdíjra",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Testnevelési és Küzdősportok Tanszék munkatársai",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgyi követelmények",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgy pótlása",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Órarend",
+  "url": "https://tuskecsarnok.hu/fitness/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "uj_oldal",
+  "oldal": "Foglalkozások",
+  "url": "https://tuskecsarnok.hu/fitness/foglalkozasok/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "nover",
+  "nev": "Nővér utcai tanuszoda",
+  "kerulet": "XIII.",
+  "kategoria": "szolgaltatas",
+  "oldal": "programnaptár",
+  "url": "https://sport13.hu/programnaptar",
+  "uj_sorok": [
+   "2027. január",
+   "február",
+   "08:30",
+   "Óvodás torna",
+   "T(r)ollas Tollaslabda edzés",
+   "08:30",
+   "Óvodás torna",
+   "08:30",
+   "Óvodás torna",
+   "T(r)ollas Tollaslabda edzés",
+   "SU karate edzés",
+   "Óbudai RKSE frizbi edzés",
+   "Kocsis Lili táncoktatás",
+   "08:30",
+   "Óvodás torna"
+  ],
+  "torolt_sorok": [
+   "2026. december",
+   "január",
+   "Budapesti Honvéd labdarúgó edzés",
+   "XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes",
+   "Budapesti Honvéd labdarúgó edzés",
+   "17:00",
+   "Kölyökatlétika",
+   "Margitszigeti Atlétikai Centrum",
+   "Budapesti Honvéd labdarúgó edzés",
+   "Óbudai Ultimate frizbi edzés",
+   "Budapest Wolves Flag foci edzés",
+   "Erőd FC labdarúgó edzés",
+   "Budapesti Honvéd labdarúgó edzés",
+   "09:00",
+   "Asztalitenisz"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "radnoti",
+  "nev": "Radnóti utcai tanuszoda",
+  "kerulet": "XIII.",
+  "kategoria": "szolgaltatas",
+  "oldal": "programnaptár",
+  "url": "https://sport13.hu/programnaptar",
+  "uj_sorok": [
+   "2027. január",
+   "február",
+   "08:30",
+   "Óvodás torna",
+   "T(r)ollas Tollaslabda edzés",
+   "08:30",
+   "Óvodás torna",
+   "08:30",
+   "Óvodás torna",
+   "T(r)ollas Tollaslabda edzés",
+   "SU karate edzés",
+   "Óbudai RKSE frizbi edzés",
+   "Kocsis Lili táncoktatás",
+   "08:30",
+   "Óvodás torna"
+  ],
+  "torolt_sorok": [
+   "2026. december",
+   "január",
+   "Budapesti Honvéd labdarúgó edzés",
+   "XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes",
+   "Budapesti Honvéd labdarúgó edzés",
+   "17:00",
+   "Kölyökatlétika",
+   "Margitszigeti Atlétikai Centrum",
+   "Budapesti Honvéd labdarúgó edzés",
+   "Óbudai Ultimate frizbi edzés",
+   "Budapest Wolves Flag foci edzés",
+   "Erőd FC labdarúgó edzés",
+   "Budapesti Honvéd labdarúgó edzés",
+   "09:00",
+   "Asztalitenisz"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Átvettük a legeredményesebb egyesületnek járó díjat",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat",
+  "uj_sorok": [
+   "Találatok: 2814",
+   "Találatok: 2814",
+   "Találatok: 2814"
+  ],
+  "torolt_sorok": [
+   "Találatok: 2806",
+   "Találatok: 2806",
+   "Találatok: 2806"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "ar",
+  "oldal": "Díjat kapott a BVSC",
+  "url": "https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc",
+  "uj_sorok": [
+   "Találatok: 3388",
+   "Találatok: 3388",
+   "Találatok: 3388"
+  ],
+  "torolt_sorok": [
+   "Találatok: 3379",
+   "Találatok: 3379",
+   "Találatok: 3379"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "erzsebetliget_strand",
+  "nev": "Erzsébetligeti Strand",
+  "kerulet": "XVI.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://uszodak16.hu/erzsebetligeti-strand/",
+  "uj_sorok": [
+   "2027. Január"
+  ],
+  "torolt_sorok": [
+   "2026. December"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "erzsebetliget_strand",
+  "nev": "Erzsébetligeti Strand",
+  "kerulet": "XVI.",
+  "kategoria": "akcio",
+  "oldal": "AKTUÁLIS",
+  "url": "https://uszodak16.hu/erzsebetligeti-strand/?content=dct&did=25",
+  "uj_sorok": [
+   "2027. Január"
+  ],
+  "torolt_sorok": [
+   "2026. December"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "erzsebetliget_strand",
+  "nev": "Erzsébetligeti Strand",
+  "kerulet": "XVI.",
+  "kategoria": "akcio",
+  "oldal": "HIRDESSEN NÁLUNK!",
+  "url": "https://uszodak16.hu/erzsebetligeti-strand/?content=dct&did=28",
+  "uj_sorok": [
+   "2027. Január"
+  ],
+  "torolt_sorok": [
+   "2026. December"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://stilianos.hu/",
+  "uj_sorok": [
+   "Diósd",
+   "Biatorbágy"
+  ],
+  "torolt_sorok": [
+   "Győr",
+   "Budapest XVIII. kerület"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-01",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "uj_oldal",
+  "oldal": "Vízhez szoktatás képességfejlesztés | 1-3 év |",
+  "url": "https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
  }
 ]

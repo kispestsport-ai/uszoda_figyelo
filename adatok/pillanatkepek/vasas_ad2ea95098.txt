@@ -40,20 +40,11 @@ részletek
 - Aerobik órarendünk napi bontásban -
 Today
 Tomorrow
-szombat
 vasárnap
 hétfő
 kedd
 szerda
-08:00 - 09:00
-Beach Bum
-With Miski Vanessa
-10:00 - 11:00
-Alakformáló
-With Ross Andi
-18:00 - 19:00
-Zsírégető
-With Miski Vanessa
+csütörtök
 08:00 - 09:00
 Alakformáló
 With Ottília
@@ -84,6 +75,15 @@ With Miski Vanessa
 08:00 - 09:00
 Alakformáló
 With Ross Andi
+08:00 - 09:00
+Beach Bum
+With Miski Vanessa
+10:00 - 11:00
+Alakformáló
+With Ross Andi
+18:00 - 19:00
+Zsírégető
+With Miski Vanessa
 AKTUALITÁSOK
 hírek, információk, akciók
 Hip-Hop órák szeptembertől

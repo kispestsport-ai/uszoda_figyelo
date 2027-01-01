@@ -1,8 +1,55 @@
 # Budapesti uszodák és fürdők: hírfal
 
-Utolsó frissítés: 2026-12-31 07:11. Az elmúlt 60 nap változásai, a legfrissebb elöl.
+Utolsó frissítés: 2027-01-01 07:13. Az elmúlt 60 nap változásai, a legfrissebb elöl.
 A teljes, kereshető nézet: `docs/index.html`, a források állapota: [ALLAPOT.md](ALLAPOT.md).
 
+
+## 2027-01-01
+
+- **[Akció, hír] Rudas Gyógyfürdő és Uszoda** (I.): [Szilveszter a fürdőben](https://www.rudasfurdo.hu/ajanlataink/szilveszter-a-rudas-furdoben)
+  <details><summary>Részletek</summary>+ A PROGRAMRA MINDEN JEGY ELKELT.</details>
+- **[Egyéb változás] Vasas uszoda** (II.): [Nyitóoldal](https://pasaretsport.hu/)
+  <details><summary>Részletek</summary>+ csütörtök<br>- szombat</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Heti program](https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] TVE Sportuszoda** (III.): [Öltözői házirend](https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Nyitóoldal](https://www.aquaworldresort.hu/)
+  <details><summary>Részletek</summary>Megszűnt ár: 112.450 HUF fő / éjtől<br>- SZILVESZTERI ajánlat Aqua Partyval<br>- 3 nap / 2 éjszaka<br>- ✓ Aqua Party belépő</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Online fürdőbelépő](https://www.aquaworldresort.hu/hu/aquaworld/online_jegyvasarlas)
+  <details><summary>Részletek</summary>- Animációs programok minden hétvégén és tanítási szünetekben.</details>
+- **[Ár] Aquaworld Resort Budapest** (IV.): [Árak, nyitvatartás](https://www.aquaworldresort.hu/hu/aquaworld/elmenyfurdo_informaciok)
+  <details><summary>Részletek</summary>- Animációs programok minden hétvégén és tanítási szünetekben.</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Pályázati felhívás Megyery Tamás Emlékdíjra](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Ár)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Testnevelési és Küzdősportok Tanszék munkatársai](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgyi követelmények](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] NKE Uszoda (Ludovika)** (VIII.): [Tantárgy pótlása](https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Órarend](https://tuskecsarnok.hu/fitness/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Új oldal] Tüskecsarnok uszodakomplexum** (XI.): [Foglalkozások](https://tuskecsarnok.hu/fitness/foglalkozasok/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
+- **[Szolgáltatás] Nővér utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ 2027. január<br>+ február<br>+ 08:30<br>+ Óvodás torna<br>+ T(r)ollas Tollaslabda edzés<br>+ 08:30<br>+ Óvodás torna<br>+ 08:30<br>- 2026. december<br>- január<br>- Budapesti Honvéd labdarúgó edzés<br>- XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes<br>- Budapesti Honvéd labdarúgó edzés<br>- 17:00<br>- Kölyökatlétika<br>- Margitszigeti Atlétikai Centrum</details>
+- **[Szolgáltatás] Radnóti utcai tanuszoda** (XIII.): [programnaptár](https://sport13.hu/programnaptar)
+  <details><summary>Részletek</summary>+ 2027. január<br>+ február<br>+ 08:30<br>+ Óvodás torna<br>+ T(r)ollas Tollaslabda edzés<br>+ 08:30<br>+ Óvodás torna<br>+ 08:30<br>- 2026. december<br>- január<br>- Budapesti Honvéd labdarúgó edzés<br>- XIII. Kerületi Diáksport Kupa – Partizánlabda bajnokság I. és II. korcsoport vegyes<br>- Budapesti Honvéd labdarúgó edzés<br>- 17:00<br>- Kölyökatlétika<br>- Margitszigeti Atlétikai Centrum</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Átvettük a legeredményesebb egyesületnek járó díjat](https://bvsc.hu/hireink/emlekezetes-pillanatok/atvettuk-a-legeredmenyesebb-egyesuletnek-jaro-dijat)
+  <details><summary>Részletek</summary>+ Találatok: 2814<br>+ Találatok: 2814<br>+ Találatok: 2814<br>- Találatok: 2806<br>- Találatok: 2806<br>- Találatok: 2806</details>
+- **[Ár] Laky Károly Sportuszoda (BVSC-Zugló)** (XIV.): [Díjat kapott a BVSC](https://bvsc.hu/hireink/emlekezetes-pillanatok/dijat-kapott-a-bvsc)
+  <details><summary>Részletek</summary>+ Találatok: 3388<br>+ Találatok: 3388<br>+ Találatok: 3388<br>- Találatok: 3379<br>- Találatok: 3379<br>- Találatok: 3379</details>
+- **[Egyéb változás] Erzsébetligeti Strand** (XVI.): [Nyitóoldal](https://uszodak16.hu/erzsebetligeti-strand/)
+  <details><summary>Részletek</summary>+ 2027. Január<br>- 2026. December</details>
+- **[Akció, hír] Erzsébetligeti Strand** (XVI.): [AKTUÁLIS](https://uszodak16.hu/erzsebetligeti-strand/?content=dct&did=25)
+  <details><summary>Részletek</summary>+ 2027. Január<br>- 2026. December</details>
+- **[Akció, hír] Erzsébetligeti Strand** (XVI.): [HIRDESSEN NÁLUNK!](https://uszodak16.hu/erzsebetligeti-strand/?content=dct&did=28)
+  <details><summary>Részletek</summary>+ 2027. Január<br>- 2026. December</details>
+- **[Egyéb változás] Stilianos Tanuszoda (babaúszás)** (): [Nyitóoldal](https://stilianos.hu/)
+  <details><summary>Részletek</summary>+ Diósd<br>+ Biatorbágy<br>- Győr<br>- Budapest XVIII. kerület</details>
+- **[Új oldal] Stilianos Tanuszoda (babaúszás)** (): [Vízhez szoktatás képességfejlesztés | 1-3 év |](https://stilianos.hu/vizhez-szoktatas-kepessegfejlesztes/)
+  <details><summary>Részletek</summary>+ Új aloldal jelent meg (Szolgáltatás)</details>
 
 ## 2026-12-31
 
