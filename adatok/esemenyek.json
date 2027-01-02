@@ -14789,5 +14789,780 @@
   "torolt_sorok": [],
   "uj_arak": [],
   "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bgyh",
+  "nev": "BGYH Zrt. (12 fürdő közös honlapja)",
+  "kerulet": "",
+  "kategoria": "nyitvatartas",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.budapestgyogyfurdoi.hu/",
+  "uj_sorok": [
+   "Fürdőzés este 10 óráig",
+   "Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig"
+  ],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Fürdőzz az óévben, pezsegj az újévben!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bgyh",
+  "nev": "BGYH Zrt. (12 fürdő közös honlapja)",
+  "kerulet": "",
+  "kategoria": "ar",
+  "oldal": "Kedvezményes bérletek",
+  "url": "https://www.budapestgyogyfurdoi.hu/ajanlataink/kedvezmenyes-berletek",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bgyh",
+  "nev": "BGYH Zrt. (12 fürdő közös honlapja)",
+  "kerulet": "",
+  "kategoria": "ar",
+  "oldal": "Reggeli Budapest bérlet",
+  "url": "https://www.budapestgyogyfurdoi.hu/ajanlataink/reggeli-budapest-berlet",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bgyh",
+  "nev": "BGYH Zrt. (12 fürdő közös honlapja)",
+  "kerulet": "",
+  "kategoria": "ar",
+  "oldal": "Nyugdíjas szerda",
+  "url": "https://www.budapestgyogyfurdoi.hu/ajanlataink/nyugdijas-szerda",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bgyh",
+  "nev": "BGYH Zrt. (12 fürdő közös honlapja)",
+  "kerulet": "",
+  "kategoria": "akcio",
+  "oldal": "Ajánlataink",
+  "url": "https://www.budapestgyogyfurdoi.hu/ajanlataink",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Fürdőzz az óévben, pezsegj az újévben!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.rudasfurdo.hu/",
+  "uj_sorok": [
+   "Fürdőzés este 10 óráig",
+   "Használd ki a meghosszabbított nyitvatartást és élvezd a budapesti fürdők egyedülálló hangulatát este 10 óráig!",
+   "Zsigmondy Klubkártya",
+   "Élvezd a fürdőzést kedvezményesen - Igényeld Zsigmondy kártyádat online!"
+  ],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Fürdőzz az óévben, pezsegj az újévben!",
+   "Indítsd az évet stílusosan!",
+   "Január elsején különleges élménnyel várja vendégeit a budapesti Rudas Gyógyfürdő!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Ajánlataink",
+  "url": "https://www.rudasfurdo.hu/ajanlataink",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Fürdőzz az óévben, pezsegj az újévben!",
+   "Indítsd az évet stílusosan!",
+   "Január elsején különleges élménnyel várja vendégeit a budapesti Rudas Gyógyfürdő!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Éjszaka a város felett",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/ejszaka-a-varos-felett",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Indítsd az évet stílusosan!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "akcio",
+  "oldal": "Zsigmondy Klubkártya",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/zsigmondy-klubkartya",
+  "uj_sorok": [],
+  "torolt_sorok": [
+   "Szilveszter a Rudas fürdőben",
+   "Indítsd az évet stílusosan!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "rudas",
+  "nev": "Rudas Gyógyfürdő és Uszoda",
+  "kerulet": "I.",
+  "kategoria": "uj_oldal",
+  "oldal": "Rudas Sky Terrace & Spa",
+  "url": "https://www.rudasfurdo.hu/ajanlataink/rudas-sky-terrace--spa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Akció, hír)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "komjadi",
+  "nev": "Császár-Komjádi Béla Sportuszoda",
+  "kerulet": "II.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/csaszar-komjadi-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Császár – Komjádi Sportuszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ",
+   "Kedves Vendégeink!",
+   "Technikai probléma miatt a",
+   "Császár 50m-es medence 2026.12.27.-2027.01.03-ig zárva tart.",
+   "Tervezett nyitás: 2026.01.04. Hétfő",
+   "Ezen időszakban a szabad sávok függvényében, előre meghirdetett időpontokban a Császár 25m-es és Komjádi 50m-es medencét is lehet használni!",
+   "Megértésüket köszönjük!",
+   "Kedves Vendégeink!",
+   "2026.12.27-én és 2027.01.02 és 01.03-án az uszoda 19:00 óráig tart nyitva.",
+   "Megértésüket köszönjük!",
+   "Kedves Vendégeink!",
+   "Az Uszoda az ünnepek alatt az alábbi napokon"
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "1.000 Ft",
+   "1.200 Ft",
+   "1.400 Ft",
+   "1.500 Ft",
+   "11.500 Ft",
+   "13.000 Ft",
+   "19.000 Ft",
+   "2.200 Ft",
+   "2.700 Ft",
+   "37.000 Ft"
+  ]
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "vasas",
+  "nev": "Vasas uszoda",
+  "kerulet": "II.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://pasaretsport.hu/",
+  "uj_sorok": [
+   "péntek"
+  ],
+  "torolt_sorok": [
+   "Tomorrow"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Heti program",
+  "url": "https://tve1887.hu/wp-content/uploads/2026/12/USZODA_HETI-PROGRAM-2026_12_14.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "tve",
+  "nev": "TVE Sportuszoda",
+  "kerulet": "III.",
+  "kategoria": "uj_oldal",
+  "oldal": "Öltözői házirend",
+  "url": "https://tve1887.hu/wp-content/uploads/2025/03/USZODA_HETI-PROGRAM-2024_03_10.pdf",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Pályázati felhívás Megyery Tamás Emlékdíjra",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/palyazati-felhivas-megyery-tamas-emlekdijra",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Ár)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Testnevelési és Küzdősportok Tanszék munkatársai",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/testnevelesi-es-kuzdosportok-tanszek-munkatarsai",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgyi követelmények",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargyi-kovetelmenyek",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "nke",
+  "nev": "NKE Uszoda (Ludovika)",
+  "kerulet": "VIII.",
+  "kategoria": "uj_oldal",
+  "oldal": "Tantárgy pótlása",
+  "url": "https://sportosegyetem.uni-nke.hu/letesitmenyek/testneveles-es-oktatas/kovetelmenyek/rendeszettudomanyi-kar/tantargy-potlasa",
+  "uj_sorok": [
+   "Új aloldal jelent meg (Szolgáltatás)"
+  ],
+  "torolt_sorok": [],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "koer",
+  "nev": "Kőér utcai uszoda",
+  "kerulet": "X.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/koer-utcai-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Kőér utcai uszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ",
+   "Név:",
+   "Kőér utcai uszoda",
+   "Építés/átadás éve:",
+   "1983",
+   "Helyszín (cím):",
+   "1103 Budapest, Kőér u. 2/b",
+   "Befogadóképesség:",
+   "300 néző",
+   "Fizikai jellemzők:",
+   "Fedett medencék:",
+   "33 méteres versenymedence – vízmélység: 1,9 méter, vízhőfok: 25-27 Celsius"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "tuske",
+  "nev": "Tüskecsarnok uszodakomplexum",
+  "kerulet": "XI.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://tuskecsarnok.hu/sportuszoda/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Ünnepi nyitvatartás",
+   "TÜSKECSARNOK",
+   "2026. december 24. (csütörtök): ZÁRVA",
+   "2026. december 25. (péntek): ZÁRVA",
+   "2026. december 26. (szombat): ZÁRVA",
+   "2026. december 27. (vasárnap): 6:00-22:00",
+   "2026. december 28. (hétfő): 6:00-22:00",
+   "2026. december 29. (kedd): 6:00-22:00",
+   "2026. december 30. (szerda): 6:00-22:00",
+   "2026. december 31. (csütörtök): 6:00-14:00",
+   "2027. január 1. (péntek): ZÁRVA",
+   "2027. január 2. (szombat): 6:00-22:00",
+   "A többi napokon, a szokásos nyitvatartási rend szerint várjuk kedves Vendégeinket!",
+   "TÜSKEUSZODA",
+   "2026. december 14. (hétfő) és 2027. január 3. (vasárnap) között: ZÁRVA."
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "1 350 Ft",
+   "1 350 HUF",
+   "1 650 Ft",
+   "1 650 HUF",
+   "107 700 Ft",
+   "107 700 HUF",
+   "11 900 Ft",
+   "11 900 HUF",
+   "14 900 Ft",
+   "14 900 HUF"
+  ]
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "gazdagret",
+  "nev": "Gazdagréti Tanuszoda",
+  "kerulet": "XI.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/gazdagreti-tanuszoda/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Gazdagréti Tanuszoda",
+   "Név:",
+   "Gazdagréti Tanuszoda",
+   "Építés/átadás éve:",
+   "2021.",
+   "Helyszín:",
+   "1112 Budapest XI, Gazdagréti út 12., 1783/7. hrsz.",
+   "Befogadóképesség:",
+   "Az uszoda egyidejű maximális befogadóképessége",
+   "110",
+   "fő.",
+   "Fizikai jellemzők:"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "mom",
+  "nev": "MOM Sport",
+  "kerulet": "XII.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.momsport.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Olvassa el új",
+   "adatvédelmi tájékoztatónkat!",
+   "MOM SPORT",
+   "MINT",
+   "SPORT",
+   "KÖZPONT",
+   "Ismerje meg!",
+   "Úszás, wellness, oktatás az egész",
+   "család számára",
+   "MOM SPORT",
+   "MINT",
+   "rendezvény",
+   "helyszín",
+   "Ismerje meg!",
+   "Családi napok, koncertek vagy több száz fős céges vacsorák"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "dagaly",
+  "nev": "Dagály Termálfürdő, Strandfürdő és Uszoda",
+  "kerulet": "XIII.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/dagaly-gyogyfurdo-strandfurdo-es-uszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Dagály gyógyfürdő strandfürdő és uszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ",
+   "Dagály Gyógyfürdő, Strandfürdő és Uszoda",
+   "1138 Budapest, Népfürdő u. 28-30.",
+   "Átadva:",
+   "1948 (felújítva 2017-2018)",
+   "Kedves Vendégeink!",
+   "Fürdőnkben a NEAK kezelések 7:00-17:00 óra között vehetők igénybe.",
+   "14 éven aluli gyermekek a Wellness részleget nem használhatják",
+   "A Béke-kutat kizárólag a Dagály fürdő nyitvatartási idejében tudják használni, azaz reggel 06:00 és este 20:00 óra között. Az ünnepi nyitvatartások a Béke-kút használhatóságát is befolyásolják. Az intézkedés a Béke-kút állagmegóvása érdekében történt.",
+   "Felnőtt belépőjegy",
+   "3 400 Ft",
+   "(hétköznap)"
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "(2 óra időtartamban + 900 Ft letéti díj)",
+   "1 000 Ft",
+   "11 000 Ft",
+   "126 000 Ft",
+   "138 000 Ft",
+   "2 300 Ft",
+   "2 500 Ft",
+   "2 900 Ft",
+   "230 000 Ft",
+   "3 400 Ft"
+  ]
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "hajos",
+  "nev": "Hajós Alfréd Nemzeti Sportuszoda",
+  "kerulet": "XIII.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/hajos-alfred-nemzeti-sportuszoda-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Hajós Alfréd Nemzeti Sportuszoda – Nemzeti Úszó és Vízilabda Olimpiai Központ",
+   "TÁJÉKOZTATÁS",
+   "Kedves Vendégeink!",
+   "Tájékoztatjuk Önöket, hogy műszaki meghibásodás miatt a",
+   "szaunák használata a hiba elhárításáig szünetel.",
+   "Az okozott kellemetlenségért elnézésüket kérjük, türelmüket és megértésüket köszönjük!",
+   "Kedves Vendégeink!",
+   "KARÁCSONYKOR, SZILVESZTER- és ÚJÉV NAPJÁN 2026.12.24-25-26 és 2026.12.31 – 2027.01.01. AZ USZODA ZÁRVA TART!",
+   "Kellemes Ünnepeket és Nagyon Boldog új évet kívánunk!",
+   "Szeretnénk felhívni a figyelmüket, hogy a téli szünet ideje alatt: 2026.12.21 – 2027.01.04. nem árulunk kedvezményes napi jegyeket!",
+   "Megértésüket köszönjük!",
+   "Kedves vendégeink!"
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "1 000 Ft",
+   "1 200 Ft",
+   "1 400 Ft",
+   "1 500 Ft",
+   "11 500 Ft",
+   "13 000 Ft",
+   "19 000 Ft",
+   "2 200 Ft",
+   "2 700 Ft",
+   "22 000 Ft"
+  ]
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "dunaarena",
+  "nev": "Duna Aréna",
+  "kerulet": "XIII.",
+  "kategoria": "ar",
+  "oldal": "Nyitóoldal",
+  "url": "https://nsu.hu/letesitmeny/duna-arena-nemzeti-uszo-es-vizilabda-olimpiai-kozpont/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Skip to content",
+   "Facebook",
+   "Instagram",
+   "Duna Aréna – Nemzeti Úszó és Vízilabda Olimpiai Központ",
+   "Duna Aréna",
+   "1138 Budapest, Népfürdő utca 28-30.",
+   "Átadva:",
+   "2017",
+   "Ár-és díjszabás:",
+   "Felnőtt belépőjegy",
+   "1 000 Ft",
+   "Felnőtt úszóbérlet",
+   "10 000 Ft",
+   "(10 alkalmas)",
+   "Felnőtt úszó- és szaunabérlet"
+  ],
+  "uj_arak": [],
+  "torolt_arak": [
+   "1 000 Ft",
+   "1 300 Ft",
+   "10 000 Ft",
+   "19 500 Ft",
+   "23 000 Ft",
+   "450 Ft",
+   "6 500 Ft",
+   "650 Ft",
+   "750 Ft"
+  ]
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "eon",
+  "nev": "E.ON Sporttelep",
+  "kerulet": "XIII.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://latorcasport.hu/eon-sporttelep.html",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Főoldalra",
+   "Általános házirend",
+   "Adatkezelési tájékoztató",
+   "Sportcsarnok házirend",
+   "Konditerem házirend",
+   "Uszoda házirend"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "bvsc",
+  "nev": "Laky Károly Sportuszoda (BVSC-Zugló)",
+  "kerulet": "XIV.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://bvsc.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Kiemelt híreink",
+   "Csapatsportok",
+   "Egyéni sportágak",
+   "Egyesületi hírek",
+   "Röplabda",
+   "Daróczi Gergely: Ez egy nagyon jó év volt, jó élményekkel, jó emberekkel",
+   "dec. 30, 2026",
+   "Híreink",
+   "Áldott, békés karácsonyt kívánunk!",
+   "dec. 24, 2026",
+   "Labdarúgás",
+   "Elhunyt dr. Szilágyi György",
+   "dec. 24, 2026",
+   "Röplabda",
+   "Elhunyt Tatár Mihály"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "aranyalkony",
+  "nev": "Arany Alkony, Smile Úszóiskola",
+  "kerulet": "XVI.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://smileuszoiskola.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Ugrás a tartalomhoz",
+   "Facebook",
+   "Instagram",
+   "Tiktok",
+   "Úszásoktatás személyre szabottan a Smile Úszóiskolában",
+   "Úszásoktatás gyerekeknek és felnőtteknek, a kezdőktől a haladókig. Egyéni és csoportos képzés Budapesten a 14., 15. és a 17. kerületben és Gyömrőn.",
+   "Jelentkezz",
+   "Friss hírek",
+   "Óra lemondás",
+   "Mire számíthatsz nálunk?",
+   "Biztonságra épülő szemlélet",
+   "Légy magabiztos a vízben",
+   "Testreszabott",
+   "úszásélmény",
+   "Személyre szabott programokat nyújtunk, amelyek a gyermek képességeihez és tanulási ritmusához igazodnak"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "kispest",
+  "nev": "Kispesti Uszoda (saját, összehasonlításhoz)",
+  "kerulet": "XIX.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://kispestiuszoda.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Tel / Fax : +36 1 280-6095 | Uszoda Tel : +36 20 317 2014",
+   "Főoldal",
+   "Szolgáltatásaink",
+   "Tanfolyamaink",
+   "Sávbeosztás",
+   "Hírek",
+   "Kapcsolat",
+   "Áraink",
+   "Menu",
+   "KISPESTI USZODA",
+   "HÍREK- INFORMÁCIÓK",
+   "dec",
+   "Ünnepi nyitvatartás és téli leállás",
+   "Elolvasom",
+   "dec"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "pesterzsebet",
+  "nev": "Pesterzsébeti Uszoda",
+  "kerulet": "XX.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://www.pesterzsebetiuszoda.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Cím: 1203 Budapest, Zodony utca 1.",
+   "Telefonszám: 06-1-920-01-55",
+   "Mobil: 06-20-352-76-55",
+   "E-mail cím: esmtk.uszoda@gmail.com",
+   "Hétfő - Szerda - Péntek: 6:00 - 19:00",
+   "Kedd - Csütörtök: 6:00 - 18:00",
+   "Szombat: 6:00 - 18.00",
+   "Vasárnap: 8:00 - 18.00",
+   "Pesterzsébeti Uszoda",
+   "Tekintse meg aktuális híreinket!",
+   "Friss Hírek",
+   "Úszóverseny",
+   "TISZTELT VENDÉGEINK! 2026.12.13-án vasárnap úszóverseny lesz. Az uszoda a verseny ideje alatt zárva tart, a versenyt követően 15.00-18.00-ig nyitva lesz a közönség részére.",
+   "Tovább olvasom",
+   "Tánczos Tünde"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "hajos_xxii",
+  "nev": "Hajós Alfréd Tanuszoda",
+  "kerulet": "XXII.",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://hofeherfoka.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "Köszöntjük a Hajós Alfréd Tanuszoda oldalán!",
+   "Áraink",
+   "Pályabeosztás",
+   "Aquafitness",
+   "Buszbérlés"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
+ },
+ {
+  "datum": "2027-01-02",
+  "forras": "stilianos",
+  "nev": "Stilianos Tanuszoda (babaúszás)",
+  "kerulet": "",
+  "kategoria": "egyeb",
+  "oldal": "Nyitóoldal",
+  "url": "https://stilianos.hu/",
+  "uj_sorok": [
+   "Kérjük, várjon, amíg a kérésének ellenőrzése folyik…"
+  ],
+  "torolt_sorok": [
+   "AHOL AZ ÉLMÉNY",
+   "FEJLŐDÉSSÉ VÁLIK",
+   "AHOL AZ ÉLMÉNY",
+   "FEJLŐDÉSSÉ VÁLIK",
+   "Több mint babaúszás – közös élmények, vízhez szoktatás és játékos fejlődés már az első hónapoktól.",
+   "Foglalkozásaink",
+   "Helyszínek",
+   "Ismerd meg foglalkozásainkat",
+   "A Stilianos egyedülálló vízi foglalkozásai",
+   "készség- és képességfejlesztéssel egybekötött baba- és gyermekúszást",
+   "nyújt, melyet szakmai",
+   "csapatunk korosztályokra szabva alakított ki.",
+   "Foglalkozásaink célja, hogy gyermeked biztonságban, élményekkel teli közegben szokjon hozzá a vízhez. A játékos, korosztályra szabott feladatok nemcsak vízbiztossá teszik őt, hanem fejlesztik mozgásos, érzékelési és kognitív képességeit is.",
+   "3-12 hó",
+   "SHD babaúszás"
+  ],
+  "uj_arak": [],
+  "torolt_arak": []
  }
 ]
